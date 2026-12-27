@@ -1,0 +1,69 @@
+2026/12/11 18:50:49 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/11 18:50:49 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/11 18:50:49 INFO  : Synching Path1 "C:\Users\Administrator\Music\" with Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/11 18:50:49 INFO  : Building Path1 and Path2 listings
+2026/12/11 18:50:50 INFO  : Path1 checking for diffs
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/BASS SENTAK 🔥 APANTAT × BAM BAM 🌴 - RADIT MIX 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/BASS SENTAK 🔥 JAGO REMIX KASE POMPA 🌴 - RADIT MIX 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/DENDANG DIKIDENG - PARTY SENTAK🔥 - FAIZ MIX 2026 !!!.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/DENDENG💃 - PARTY SENTAK🌴_PHYTER 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/DJ SA CERITAKAN PADA BINTANG BINTANG (JAUH KO PERGI) REMIX 2026 - BASSGANGGA.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/GANDONG RASA SAYANG E - NOVEN ATULOLON 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/GURU HENTIKAN GURU 🔥 || BASS SENTAK || RIZAL NHARCKY || REMIX TERBARU 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/LAGU TIMUR VIRAL❗❗ LU KENAL VERONICA KO X CURI CURI PANDANG REMIX FULL BASS.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/LAGU VIRAL‼️ ATA KEANG X MANS NOT HOT - PARTY SENTAK FULL BASS - Deon Excotic.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/PARTY SENTAK 🔥 NEW THANG - VINBEATZ.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/SUBWAY SURFERS💃🏻 VIRAL TIKTOK - PARTY SENTAK 2026🌴_YUDZZ EXCOTIC.mp3
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/list.txt
+2026/12/11 18:50:50 INFO  : - Path1             File is new                                 - Sentak/🔥BASS GLER | PARTY BARIBUT🌴LAGU PARTY TERBARU 2026 - DONNY EXCOTIC.mp3
+2026/12/11 18:50:50 INFO  : Path1:   13 changes:   13 new,    0 modified,    0 deleted
+2026/12/11 18:50:50 INFO  : Path2 checking for diffs
+2026/12/11 18:50:50 INFO  : Applying changes
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BASS SENTAK 🔥 APANTAT × BAM BAM 🌴 - RADIT MIX 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BASS SENTAK 🔥 JAGO REMIX KASE POMPA 🌴 - RADIT MIX 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/DENDANG DIKIDENG - PARTY SENTAK🔥 - FAIZ MIX 2026 !!!.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/DENDENG💃 - PARTY SENTAK🌴_PHYTER 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/DJ SA CERITAKAN PADA BINTANG BINTANG (JAUH KO PERGI) REMIX 2026 - BASSGANGGA.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/GANDONG RASA SAYANG E - NOVEN ATULOLON 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/GURU HENTIKAN GURU 🔥 || BASS SENTAK || RIZAL NHARCKY || REMIX TERBARU 2026.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/LAGU TIMUR VIRAL❗❗ LU KENAL VERONICA KO X CURI CURI PANDANG REMIX FULL BASS.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/LAGU VIRAL‼️ ATA KEANG X MANS NOT HOT - PARTY SENTAK FULL BASS - Deon Excotic.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/PARTY SENTAK 🔥 NEW THANG - VINBEATZ.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/SUBWAY SURFERS💃🏻 VIRAL TIKTOK - PARTY SENTAK 2026🌴_YUDZZ EXCOTIC.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/list.txt
+2026/12/11 18:50:50 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/🔥BASS GLER | PARTY BARIBUT🌴LAGU PARTY TERBARU 2026 - DONNY EXCOTIC.mp3
+2026/12/11 18:50:50 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/11 18:50:54 INFO  : Sentak/list.txt: Copied (new)
+2026/12/11 18:51:03 INFO  : Sentak/GURU HENTIKAN GURU 🔥 || BASS SENTAK || RIZAL NHARCKY || REMIX TERBARU 2026.mp3: Copied (new)
+2026/12/11 18:51:03 INFO  : Sentak/GANDONG RASA SAYANG E - NOVEN ATULOLON 2026.mp3: Copied (new)
+2026/12/11 18:51:04 INFO  : Sentak/LAGU VIRAL‼️ ATA KEANG X MANS NOT HOT - PARTY SENTAK FULL BASS - Deon Excotic.mp3: Copied (new)
+2026/12/11 18:51:05 INFO  : Sentak/DENDANG DIKIDENG - PARTY SENTAK🔥 - FAIZ MIX 2026 !!!.mp3: Copied (new)
+2026/12/11 18:51:06 INFO  : Sentak/DENDENG💃 - PARTY SENTAK🌴_PHYTER 2026.mp3: Copied (new)
+2026/12/11 18:51:07 INFO  : Sentak/LAGU TIMUR VIRAL❗❗ LU KENAL VERONICA KO X CURI CURI PANDANG REMIX FULL BASS.mp3: Copied (new)
+2026/12/11 18:51:07 INFO  : Sentak/PARTY SENTAK 🔥 NEW THANG - VINBEATZ.mp3: Copied (new)
+2026/12/11 18:51:08 INFO  : Sentak/DJ SA CERITAKAN PADA BINTANG BINTANG (JAUH KO PERGI) REMIX 2026 - BASSGANGGA.mp3: Copied (new)
+2026/12/11 18:51:08 INFO  : Sentak/BASS SENTAK 🔥 APANTAT × BAM BAM 🌴 - RADIT MIX 2026.mp3: Copied (new)
+2026/12/11 18:51:08 INFO  : Sentak/BASS SENTAK 🔥 JAGO REMIX KASE POMPA 🌴 - RADIT MIX 2026.mp3: Copied (new)
+2026/12/11 18:51:08 INFO  : Sentak/🔥BASS GLER | PARTY BARIBUT🌴LAGU PARTY TERBARU 2026 - DONNY EXCOTIC.mp3: Copied (new)
+2026/12/11 18:51:09 INFO  : Sentak/SUBWAY SURFERS💃🏻 VIRAL TIKTOK - PARTY SENTAK 2026🌴_YUDZZ EXCOTIC.mp3: Copied (new)
+2026/12/11 18:51:09 INFO  : Sentak: Set directory modification time (using DirSetModTime)
+2026/12/11 18:51:09 INFO  : Updating listings
+2026/12/11 18:51:09 INFO  : Validating listings for Path1 "C:\Users\Administrator\Music\" vs Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/11 18:51:09 INFO  : Bisync successful
+2026/12/11 18:51:09 INFO  : 
+Transferred:   	   97.303 MiB / 97.303 MiB, 100%, 5.388 MiB/s, ETA 0s
+Checks:               989 / 989, 100%, Listed 1046
+Transferred:           13 / 13, 100%
+Elapsed time:        20.6s
+

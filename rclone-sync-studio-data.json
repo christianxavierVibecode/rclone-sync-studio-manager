@@ -1,0 +1,26 @@
+{
+    "version":  1,
+    "description":  "Konfigurasi preset Rclone Sync Studio",
+    "presets":  [
+                    {
+                        "name":  "sync-Catatan",
+                        "local":  "C:\\Users\\Administrator\\Desktop\\CATATAN",
+                        "remote":  "GDrive-xavier-vibecode:PersonalFiles/sync-CATATAN"
+                    },
+                    {
+                        "name":  "sync-Kuliah",
+                        "local":  "C:\\CostumFiles\\KULIAH",
+                        "remote":  "GDrive-xavier-student:UTDI/KULIAH"
+                    },
+                    {
+                        "name":  "sync-music",
+                        "local":  "C:\\Users\\Administrator\\Music",
+                        "remote":  "\"GDrive-xavier-student:SHARED FILES/sync-musicMaster\""
+                    },
+                    {
+                        "name":  "sync-presentasi",
+                        "local":  "C:\\Users\\Administrator\\Documents\\FILE PRESENTASI",
+                        "remote":  "\"GDrive-xavier-student:UTDI/sync-File Presentasi\""
+                    }
+                ]
+}

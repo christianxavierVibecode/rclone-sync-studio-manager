@@ -1,0 +1,48 @@
+2026/12/13 20:32:44 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/13 20:32:44 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/13 20:32:44 INFO  : Synching Path1 "C:\Users\Administrator\Videos\MasterVideoSync\" with Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-videoMaster/"
+2026/12/13 20:32:44 INFO  : Building Path1 and Path2 listings
+2026/12/13 20:32:44 INFO  : Path1 checking for diffs
+2026/12/13 20:32:44 INFO  : - Path1             File changed: size (smaller), time (newer)  - note.txt
+2026/12/13 20:32:44 INFO  : Path1:    1 changes:    0 new,    1 modified,    0 deleted
+2026/12/13 20:32:44 INFO  : (Modified:    1 newer,    0 older,    0 larger,    1 smaller)
+2026/12/13 20:32:44 INFO  : Path2 checking for diffs
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - Cougar Mom Dana DeArmond Shows Stepson How She Blows.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - Cum On Her TEEN FACE 🥵.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - Just Enjoy The View POV Mirror.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - Part 2 👀 Can't Keep Your Eyes Off Her ｜ Riding Me and Oral Creampie Pretty Face.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - Tiny PAWG ｜ Morning Sex.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - ✨18yo BIG ASS, Beautiful Face✨.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - ✨18yo BIG ASS, Beautiful Face✨PART 2.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - ✨Ahegao Princess✨ ｜ Doggystyle Ass Up Facing Camera.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - ✨COMPILATION✨ Ass Up Facing Camera Chronicles.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - ✨Lebanese Princess✨ Fucked Doggystyle Facing Camera.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - ✨Petite Ukrainian Roommate✨ Creampied Doggystyle Facing Camera.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - 🌜Exxxtra Small PAWG🌛Icygic Rides and Sucks ｜ Goth Girl Lingerie Creampie.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - 🍑 Exxxtra Small PAWG 🍑 Part 2. Rides Me ｜ Doggystyle and a Facial.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - 👀 POV Cant Keep Yours Eyes Off Her ｜ Missionary BJ Pretty Face @Icygic.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - 👠🫦 Beautiful Teen Icygic Fucks Gives Blowjob and Handjob ｜ Camera Gets Cumshot 🎥.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - 👻 Ghost Face Cums So Hard His Tongue Sticks Out 👅 Doggystyle.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - 🔥 Exxxtra Small PAWG 🔥 Doggystyle and a Facial.mp4
+2026/12/13 20:32:44 INFO  : - Path2             File is new                                 - 🥵 Perfect Body TEEN PAWG Rides Me COMPILATION With @Icygic.mp4
+2026/12/13 20:32:44 INFO  : Path2:   18 changes:   18 new,    0 modified,    0 deleted
+2026/12/13 20:32:44 ERROR : Safety abort: all files were changed on Path1 "C:\Users\Administrator\Videos\MasterVideoSync\". Run with --force if desired.
+2026/12/13 20:32:44 NOTICE: Bisync aborted. Please try again.
+2026/12/13 20:32:44 INFO  : 
+Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Errors:                 1 (retrying may help)
+Checks:                20 / 20, 100%, Listed 20
+Elapsed time:         0.6s
+
+2026/12/13 20:32:44 NOTICE: Failed to bisync: all files were changed

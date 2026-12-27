@@ -1,0 +1,110 @@
+2026/11/17 15:39:31 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/11/17 15:39:31 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/11/17 15:39:31 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-student:UTDI/CATATAN/"
+2026/11/17 15:39:31 INFO  : Building Path1 and Path2 listings
+2026/11/17 15:39:33 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/11/17 15:39:33 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/11/17 15:39:33 INFO  : Synching Path1 "C:\CostumFiles\KULIAH\" with Path2 "GDrive-xavier-student:UTDI/KULIAH/"
+2026/11/17 15:39:33 INFO  : Building Path1 and Path2 listings
+2026/11/17 15:39:38 INFO  : Path1 checking for diffs
+2026/11/17 15:39:38 INFO  : - Path1             File changed: size (larger), time (newer)   - TEMP NOTE.txt
+2026/11/17 15:39:38 INFO  : Path1:    1 changes:    0 new,    1 modified,    0 deleted
+2026/11/17 15:39:38 INFO  : (Modified:    1 newer,    0 older,    1 larger,    0 smaller)
+2026/11/17 15:39:38 INFO  : Path2 checking for diffs
+2026/11/17 15:39:38 INFO  : Applying changes
+2026/11/17 15:39:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/TEMP NOTE.txt
+2026/11/17 15:39:38 INFO  : - Path1             Do queued copies to                         - Path2
+2026/11/17 15:39:40 INFO  : TEMP NOTE.txt: Copied (replaced existing)
+2026/11/17 15:39:40 INFO  : Updating listings
+2026/11/17 15:39:40 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-student:UTDI/CATATAN/"
+2026/11/17 15:39:40 INFO  : Bisync successful
+2026/11/17 15:39:40 INFO  : 
+Transferred:   	   41.502 KiB / 41.502 KiB, 100%, 41.497 KiB/s, ETA 0s
+Checks:               509 / 509, 100%, Listed 700
+Transferred:            1 / 1, 100%
+Elapsed time:         9.8s
+
+2026/11/17 15:40:54 INFO  : Path1 checking for diffs
+2026/11/17 15:40:54 INFO  : - Path1             File was deleted                            - GenAI Tools/intiLaporan/Penjelasan_Prompt - New.txt
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - GenAI Tools/Penjelasan_Prompt - New.txt
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/Modul utama 8.pdf
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/PBO_LAP8_XAVIER CHRISTIAN RIHI_255410048.docx
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/PBO_LAP8_XAVIER CHRISTIAN RIHI_255410048.pdf
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan/Main.java
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan/Manajer.java
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan/Pegawai.java
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/praktik/TestKucing.java
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/tugas/Kendaraan.java
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/tugas/Mobil.java
+2026/11/17 15:40:54 INFO  : - Path1             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/Tugas_modul 8.docx
+2026/11/17 15:40:54 INFO  : Path1:   12 changes:   11 new,    0 modified,    1 deleted
+2026/11/17 15:40:54 INFO  : Path2 checking for diffs
+2026/11/17 15:40:55 INFO  : Applying changes
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/GenAI Tools/Penjelasan_Prompt - New.txt
+2026/11/17 15:40:55 INFO  : - Path2             Queue delete                                - GDrive-xavier-student:UTDI/KULIAH/GenAI Tools/intiLaporan/Penjelasan_Prompt - New.txt
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/Modul utama 8.pdf
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/PBO_LAP8_XAVIER CHRISTIAN RIHI_255410048.docx
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/PBO_LAP8_XAVIER CHRISTIAN RIHI_255410048.pdf
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan/Main.java
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan/Manajer.java
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan/Pegawai.java
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/praktik/TestKucing.java
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/tugas/Kendaraan.java
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/tugas/Mobil.java
+2026/11/17 15:40:55 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/KULIAH/Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/Tugas_modul 8.docx
+2026/11/17 15:40:55 INFO  : - Path1             Do queued copies to                         - Path2
+2026/11/17 15:40:56 INFO  : GenAI Tools: Set directory modification time (using SetModTime)
+2026/11/17 15:40:57 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/11/17 15:40:57 INFO  : GenAI Tools/intiLaporan: Set directory modification time (using SetModTime)
+2026/11/17 15:40:58 INFO  : GenAI Tools/Penjelasan_Prompt - New.txt: Copied (new)
+2026/11/17 15:41:00 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/Modul utama 8.pdf: Copied (new)
+2026/11/17 15:41:01 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/PBO_LAP8_XAVIER CHRISTIAN RIHI_255410048.pdf: Copied (new)
+2026/11/17 15:41:01 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/Tugas_modul 8.docx: Copied (new)
+2026/11/17 15:41:01 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/PBO_LAP8_XAVIER CHRISTIAN RIHI_255410048.docx: Copied (new)
+2026/11/17 15:41:04 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/praktik/TestKucing.java: Copied (new)
+2026/11/17 15:41:05 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/tugas/Kendaraan.java: Copied (new)
+2026/11/17 15:41:06 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/tugas/Mobil.java: Copied (new)
+2026/11/17 15:41:07 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan/Main.java: Copied (new)
+2026/11/17 15:41:07 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan/Manajer.java: Copied (new)
+2026/11/17 15:41:07 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan/Pegawai.java: Copied (new)
+2026/11/17 15:41:08 INFO  : GenAI Tools/intiLaporan/Penjelasan_Prompt - New.txt: Deleted
+2026/11/17 15:41:08 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/praktik: Set directory modification time (using DirSetModTime)
+2026/11/17 15:41:08 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/latihan: Set directory modification time (using DirSetModTime)
+2026/11/17 15:41:08 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode/tugas: Set directory modification time (using DirSetModTime)
+2026/11/17 15:41:09 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8/SourceCode: Set directory modification time (using DirSetModTime)
+2026/11/17 15:41:10 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 8: Set directory modification time (using DirSetModTime)
+2026/11/17 15:41:10 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/11/17 15:41:11 INFO  : Semester 3: Set directory modification time (using SetModTime)
+2026/11/17 15:41:11 INFO  : GenAI Tools: Set directory modification time (using SetModTime)
+2026/11/17 15:41:11 INFO  : Updating listings
+2026/11/17 15:41:11 INFO  : Validating listings for Path1 "C:\CostumFiles\KULIAH\" vs Path2 "GDrive-xavier-student:UTDI/KULIAH/"
+2026/11/17 15:41:11 INFO  : Bisync successful
+2026/11/17 15:41:11 INFO  : 
+Transferred:   	    1.611 MiB / 1.611 MiB, 100%, 165.005 KiB/s, ETA 0s
+Checks:              6287 / 6287, 100%, Listed 8259
+Deleted:                1 (files), 0 (dirs), 1.422 KiB (freed)
+Transferred:           11 / 11, 100%
+Elapsed time:      1m38.6s
+

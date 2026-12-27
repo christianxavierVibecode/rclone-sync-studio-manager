@@ -1,0 +1,517 @@
+2026/12/09 09:11:05 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/09 09:11:05 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/09 09:11:05 INFO  : Synching Path1 "C:\CostumFiles\KULIAH\" with Path2 "GDrive-xavier-student{OgfZc}:UTDI/KULIAH/"
+2026/12/09 09:11:05 INFO  : Building Path1 and Path2 listings
+2026/12/09 09:11:36 INFO  : Path1 checking for diffs
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/Merged.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/Meringkas materi beberapa file.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/Meringkas materi.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/Penjelasan_Prompt - New.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/SkillsMD/ReviewLaporanPKL/FORMAT LAPORAN PKL.pdf
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/SkillsMD/ReviewLaporanPKL/REFERENSI LAPORAN PKL.pdf
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/SkillsMD/ReviewLaporanPKL/SKILL-ReviewLaporanPKL.md
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/SkillsMD/SKILL-FixPesan.md
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/SkillsMD/SKILL-Word1.md
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/SkillsMD/Skill-penjelasan laporan.md
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/SkillsMD/skiilsMDPrompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/SkillsMD/skills-laporan-css-layout.md
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/SkillsMD/textbox.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/dummyData.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/intiLaporan/DasarTeori_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/intiLaporan/Kesimpulan_prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/intiLaporan/Penjelasan_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/intiLaporan/TujuanPraktikum_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/others/ModulAnalyzerPrompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - GenAI Tools/others/tanyaPenyebabErrorPrompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File changed: size (smaller), time (newer)  - OpenGithubPublicLink/.git/COMMIT_EDITMSG
+2026/12/09 09:11:36 INFO  : - Path1             File changed: size (larger), time (newer)   - OpenGithubPublicLink/.git/index
+2026/12/09 09:11:36 INFO  : - Path1             File changed: size (larger), time (newer)   - OpenGithubPublicLink/.git/logs/HEAD
+2026/12/09 09:11:36 INFO  : - Path1             File changed: size (larger), time (newer)   - OpenGithubPublicLink/.git/logs/refs/heads/main
+2026/12/09 09:11:36 INFO  : - Path1             File changed: size (larger), time (newer)   - OpenGithubPublicLink/.git/logs/refs/remotes/origin/main
+2026/12/09 09:11:36 INFO  : - Path1             File changed: time (newer)                  - OpenGithubPublicLink/.git/refs/heads/main
+2026/12/09 09:11:36 INFO  : - Path1             File changed: time (newer)                  - OpenGithubPublicLink/.git/refs/remotes/origin/main
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/dropYourFilesHere.txt
+2026/12/09 09:11:36 INFO  : - Path1             File changed: size (larger), time (newer)   - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/README.md
+2026/12/09 09:11:36 INFO  : - Path1             File changed: size (larger), time (newer)   - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/main/Main.java
+2026/12/09 09:11:36 INFO  : - Path1             File was deleted                            - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/CONTOH FORMAT LAPORAN - Copy.docx
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/DasarTeori_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Kesimpulan_prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Merged.txt
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Meringkas materi beberapa file.txt
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Meringkas materi.txt
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Penjelasan_Prompt - V2.txt
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Penjelasan_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/TujuanPraktikum_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - GenAI Tools/Kumpulan Prompt/Meringkas materi.txt
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/11/03ebaf100a4900ffb7a73b700e53aebd623e99
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/16/0a8546f6f64bd61d401197685fe92c7a7864c9
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/17/ba2d01d16aa488f0743f4a57995267ed2f3c91
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/18/efa533a10936fd100522138cb96114036b5148
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/30/c7ef74adfcc5e81e913eaa5e027470dabcdaa0
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/37/b83c95c41ec39facd32b1e2ca23d79d36ff256
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/39/5ddda4e1ef0b621914d918c867475f26ebf68a
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/3e/d3d17fde150b776ca76bb1a6c99dfab5b3f56d
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/63/89d309e39d88d56f4cc7264700efbd212d7177
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/64/42125f20defd51e4924ba74df375625dd931a7
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/6f/5139acacc1e2fdc9cac9a7d117e49ca8004c64
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/74/28c8cb084551c76d9c4e64c44ce8b24881b2a6
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/77/21e9088ddc366ec1e2b1a05741fef191e33977
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/7d/d2c93cfbb78f6457ca5a60fc8df1b3e2797613
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/80/5fcc13ae33c5ebb90b7cee696e2f65857a6baa
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/82/09437b32d72118fd912adc619328d7ca56aa3e
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/86/d081000aa6ed3245ac73d7ccd125ac6e52d6f7
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/87/999d493f7cbb2a517a8e230af8f37b2a24ccd6
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/8c/4821e0ae8fc8099e756bb68bee92c20b30436f
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/b0/eff85a55ba593e7b8e869ad0d2cb5bf9a4cd1e
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/b8/735827658b2a5df596d9a9ede7fcf08ae5bedb
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/b9/801d45e6e17282e0bf3efad88a290c8dcfaf89
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/c1/e1849b03f46d712bdc951738fcb8666bbe1485
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/c7/81a0de12bef78aa95d0c049be5ce60074b4007
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/d2/e0a634fdbb8902c887125d09bffdf555db5c26
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/dd/0a2d668c1430ef919d0713707fb3be0daec0cb
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/e3/03c58c12307ad17ed73ba589c679fdfa7931ef
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/f0/6412d5f997ee171d302789d44d3fffe6ebe04b
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/f1/c81227b4d2d3300aaf6a2e17611cfbe57948c0
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/f8/4a39be06d3fd9e7f5b245a6fdcc717463465ed
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/fa/4bb4ce2cbb93fa112c4386d85edcae907fbc3d
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/fa/532a5a833e5e720780d054fe121276b1c77b6c
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/fa/fdbebe8bbaf175480db86ca7aa2eebcbaebd52
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/.git/objects/fd/204ef1ca66ceaca25ca1a1c5f9c2222a8c96c0
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.png
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.svg
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.png
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.svg
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/README.md
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/instruktur/Instruktur.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/Kursus.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/KursusBisnis.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/KursusDesain.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/KursusPemrograman.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/Materi.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/main/Main.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/pendaftaran/Pendaftaran.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/penilaian/Penilaian.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/penilaian/Sertifikat.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Karyawan.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Mahasiswa.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Peserta.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Umum.java
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/~WRL1794.tmp
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/Contoh Format lampiran kode.docx
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 11/EXEPTION HANDLING.pptx
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/KELOMPOK 10 LAMPIRAN KODE PROGRAM - PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN.docx
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/KELOMPOK 10 LAMPIRAN KODE PROGRAM - PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN.pdf
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/LAPORAN PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN_KELOMPOK_10.docx
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/LAPORAN PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN_KELOMPOK_10.pdf
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.png
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.svg
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.png
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.svg
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/5. SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/PERTEMUAN 7/Pertemuan_07-Fault Tolerance.pdf
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Lapxxx_255410048_Xavier Christian Rihi.docx
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10/Lap10_255410048_Xavier Christian Rihi.docx
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10/Lap10_255410048_Xavier Christian Rihi.pdf
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10/Modul 10 - Gossip Protocol.pdf
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11/Lap11_255410048_Xavier Christian Rihi.docx
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11/Lap11_255410048_Xavier Christian Rihi.pdf
+2026/12/09 09:11:36 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11/Modul 11 - IPFS.pdf
+2026/12/09 09:11:36 INFO  : Path1:  112 changes:   81 new,    9 modified,   22 deleted
+2026/12/09 09:11:36 INFO  : (Modified:    9 newer,    0 older,    6 larger,    1 smaller)
+2026/12/09 09:11:36 INFO  : Path2 checking for diffs
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/Modul utama 11.pdf
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/PBO_LAP11_XAVIER CHRISTIAN RIHI_255410048.docx
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/PBO_LAP11_XAVIER CHRISTIAN RIHI_255410048.pdf
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/Soal Praktikum Polimorfisme.docx
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan/Main.java
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan/Main2.java
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan/Main3.java
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/BurungTest.java
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/OverloadingKonstruktor.java
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/Penjumlahan.java
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/Test.java
+2026/12/09 09:11:36 INFO  : - Path2             File is new                                 - Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/Test2.java
+2026/12/09 09:11:36 INFO  : Path2:   12 changes:   12 new,    0 modified,    0 deleted
+2026/12/09 09:11:36 INFO  : Applying changes
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/DasarTeori_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Kesimpulan_prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Merged.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Meringkas materi beberapa file.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Meringkas materi.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Penjelasan_Prompt - V2.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Penjelasan_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/TujuanPraktikum_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Kumpulan Prompt/Meringkas materi.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Merged.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Meringkas materi beberapa file.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Meringkas materi.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/Penjelasan_Prompt - New.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/SkillsMD/ReviewLaporanPKL/FORMAT LAPORAN PKL.pdf
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/SkillsMD/ReviewLaporanPKL/REFERENSI LAPORAN PKL.pdf
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/SkillsMD/ReviewLaporanPKL/SKILL-ReviewLaporanPKL.md
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/SkillsMD/SKILL-FixPesan.md
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/SkillsMD/SKILL-Word1.md
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/SkillsMD/Skill-penjelasan laporan.md
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/SkillsMD/skiilsMDPrompt.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/SkillsMD/skills-laporan-css-layout.md
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/SkillsMD/textbox.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/dummyData.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/intiLaporan/DasarTeori_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/intiLaporan/Kesimpulan_prompt.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/intiLaporan/Penjelasan_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/intiLaporan/TujuanPraktikum_Prompt.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/others/ModulAnalyzerPrompt.txt
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/GenAI Tools/others/tanyaPenyebabErrorPrompt.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/COMMIT_EDITMSG
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/index
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/logs/HEAD
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/logs/refs/heads/main
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/logs/refs/remotes/origin/main
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/11/03ebaf100a4900ffb7a73b700e53aebd623e99
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/16/0a8546f6f64bd61d401197685fe92c7a7864c9
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/17/ba2d01d16aa488f0743f4a57995267ed2f3c91
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/18/efa533a10936fd100522138cb96114036b5148
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/30/c7ef74adfcc5e81e913eaa5e027470dabcdaa0
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/37/b83c95c41ec39facd32b1e2ca23d79d36ff256
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/39/5ddda4e1ef0b621914d918c867475f26ebf68a
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/3e/d3d17fde150b776ca76bb1a6c99dfab5b3f56d
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/63/89d309e39d88d56f4cc7264700efbd212d7177
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/64/42125f20defd51e4924ba74df375625dd931a7
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/6f/5139acacc1e2fdc9cac9a7d117e49ca8004c64
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/74/28c8cb084551c76d9c4e64c44ce8b24881b2a6
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/77/21e9088ddc366ec1e2b1a05741fef191e33977
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/7d/d2c93cfbb78f6457ca5a60fc8df1b3e2797613
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/80/5fcc13ae33c5ebb90b7cee696e2f65857a6baa
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/82/09437b32d72118fd912adc619328d7ca56aa3e
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/86/d081000aa6ed3245ac73d7ccd125ac6e52d6f7
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/87/999d493f7cbb2a517a8e230af8f37b2a24ccd6
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/8c/4821e0ae8fc8099e756bb68bee92c20b30436f
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/b0/eff85a55ba593e7b8e869ad0d2cb5bf9a4cd1e
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/b8/735827658b2a5df596d9a9ede7fcf08ae5bedb
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/b9/801d45e6e17282e0bf3efad88a290c8dcfaf89
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/c1/e1849b03f46d712bdc951738fcb8666bbe1485
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/c7/81a0de12bef78aa95d0c049be5ce60074b4007
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/d2/e0a634fdbb8902c887125d09bffdf555db5c26
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/dd/0a2d668c1430ef919d0713707fb3be0daec0cb
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/e3/03c58c12307ad17ed73ba589c679fdfa7931ef
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/f0/6412d5f997ee171d302789d44d3fffe6ebe04b
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/f1/c81227b4d2d3300aaf6a2e17611cfbe57948c0
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/f8/4a39be06d3fd9e7f5b245a6fdcc717463465ed
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/fa/4bb4ce2cbb93fa112c4386d85edcae907fbc3d
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/fa/532a5a833e5e720780d054fe121276b1c77b6c
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/fa/fdbebe8bbaf175480db86ca7aa2eebcbaebd52
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/objects/fd/204ef1ca66ceaca25ca1a1c5f9c2222a8c96c0
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/refs/heads/main
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/.git/refs/remotes/origin/main
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.png
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.svg
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.png
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.svg
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/README.md
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/instruktur/Instruktur.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/Kursus.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/KursusBisnis.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/KursusDesain.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/KursusPemrograman.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/Materi.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/main/Main.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/pendaftaran/Pendaftaran.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/penilaian/Penilaian.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/penilaian/Sertifikat.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Karyawan.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Mahasiswa.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Peserta.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Umum.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/~WRL1794.tmp
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/dropYourFilesHere.txt
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/Contoh Format lampiran kode.docx
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 11/EXEPTION HANDLING.pptx
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/KELOMPOK 10 LAMPIRAN KODE PROGRAM - PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN.docx
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/KELOMPOK 10 LAMPIRAN KODE PROGRAM - PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN.pdf
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/LAPORAN PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN_KELOMPOK_10.docx
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/LAPORAN PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN_KELOMPOK_10.pdf
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.png
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.svg
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.png
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.svg
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/README.md
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/main/Main.java
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/5. SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/PERTEMUAN 7/Pertemuan_07-Fault Tolerance.pdf
+2026/12/09 09:11:36 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/CONTOH FORMAT LAPORAN - Copy.docx
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Lapxxx_255410048_Xavier Christian Rihi.docx
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10/Lap10_255410048_Xavier Christian Rihi.docx
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10/Lap10_255410048_Xavier Christian Rihi.pdf
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10/Modul 10 - Gossip Protocol.pdf
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11/Lap11_255410048_Xavier Christian Rihi.docx
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11/Lap11_255410048_Xavier Christian Rihi.pdf
+2026/12/09 09:11:36 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11/Modul 11 - IPFS.pdf
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/Modul utama 11.pdf
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/PBO_LAP11_XAVIER CHRISTIAN RIHI_255410048.docx
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/PBO_LAP11_XAVIER CHRISTIAN RIHI_255410048.pdf
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/Soal Praktikum Polimorfisme.docx
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan/Main.java
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan/Main2.java
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan/Main3.java
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/BurungTest.java
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/OverloadingKonstruktor.java
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/Penjumlahan.java
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/Test.java
+2026/12/09 09:11:36 INFO  : - Path2             Queue copy to Path1                         - C:\CostumFiles\KULIAH\Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/Test2.java
+2026/12/09 09:11:36 INFO  : - Path2             Do queued copies to                         - Path1
+2026/12/09 09:11:39 INFO  : Semester 3: Set directory modification time (using SetModTime)
+2026/12/09 09:11:39 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/12/09 09:11:39 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan/Main2.java: Copied (new)
+2026/12/09 09:11:39 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan/Main3.java: Copied (new)
+2026/12/09 09:11:39 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/BurungTest.java: Copied (new)
+2026/12/09 09:11:39 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/Soal Praktikum Polimorfisme.docx: Copied (new)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/Test2.java: Copied (new)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/Penjumlahan.java: Copied (new)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/Test.java: Copied (new)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan/Main.java: Copied (new)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/Modul utama 11.pdf: Copied (new)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik/OverloadingKonstruktor.java: Copied (new)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/PBO_LAP11_XAVIER CHRISTIAN RIHI_255410048.docx: Copied (new)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/PBO_LAP11_XAVIER CHRISTIAN RIHI_255410048.pdf: Copied (new)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/praktik: Set directory modification time (using DirSetModTime)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode/latihan: Set directory modification time (using DirSetModTime)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11/SourceCode: Set directory modification time (using DirSetModTime)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN/Pertemuan 11: Set directory modification time (using DirSetModTime)
+2026/12/09 09:11:40 INFO  : Semester 3/4. PRAKTIKUM PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/12/09 09:11:40 INFO  : Semester 3: Set directory modification time (using SetModTime)
+2026/12/09 09:11:40 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/09 09:11:44 INFO  : GenAI Tools: Set directory modification time (using SetModTime)
+2026/12/09 09:11:44 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/12/09 09:11:45 INFO  : OpenGithubPublicLink/.git: Set directory modification time (using SetModTime)
+2026/12/09 09:11:45 INFO  : Semester 3/5. SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI: Set directory modification time (using SetModTime)
+2026/12/09 09:11:46 INFO  : OpenGithubPublicLink/.git/objects: Set directory modification time (using SetModTime)
+2026/12/09 09:11:46 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI: Set directory modification time (using SetModTime)
+2026/12/09 09:11:46 INFO  : OpenGithubPublicLink/.git/refs/heads: Set directory modification time (using SetModTime)
+2026/12/09 09:11:46 INFO  : OpenGithubPublicLink/.git/objects/16: Set directory modification time (using SetModTime)
+2026/12/09 09:11:46 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/12/09 09:11:46 INFO  : Semester 3/5. SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/PERTEMUAN 7: Set directory modification time (using SetModTime)
+2026/12/09 09:11:46 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8: Set directory modification time (using SetModTime)
+2026/12/09 09:11:46 INFO  : OpenGithubPublicLink/.git/index: Copied (replaced existing)
+2026/12/09 09:11:46 INFO  : OpenGithubPublicLink/.git/COMMIT_EDITMSG: Copied (replaced existing)
+2026/12/09 09:11:47 INFO  : OpenGithubPublicLink/.git/objects/17: Set directory modification time (using SetModTime)
+2026/12/09 09:11:47 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode: Set directory modification time (using SetModTime)
+2026/12/09 09:11:47 INFO  : OpenGithubPublicLink/.git/refs/remotes/origin: Set directory modification time (using SetModTime)
+2026/12/09 09:11:47 INFO  : OpenGithubPublicLink/.git/logs/refs/remotes/origin/main: Copied (replaced existing)
+2026/12/09 09:11:47 INFO  : OpenGithubPublicLink/.git/logs/refs/heads/main: Copied (replaced existing)
+2026/12/09 09:11:47 INFO  : OpenGithubPublicLink/.git/logs/HEAD: Copied (replaced existing)
+2026/12/09 09:11:47 INFO  : OpenGithubPublicLink/.git/objects/18: Set directory modification time (using SetModTime)
+2026/12/09 09:11:47 INFO  : GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Meringkas materi beberapa file.txt: Copied (new)
+2026/12/09 09:11:48 INFO  : GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Meringkas materi.txt: Copied (new)
+2026/12/09 09:11:48 INFO  : GenAI Tools/Kumpulan Prompt/Meringkas materi.txt: Copied (new)
+2026/12/09 09:11:48 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Lapxxx_255410048_Xavier Christian Rihi.docx: Copied (new)
+2026/12/09 09:11:48 INFO  : GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/DasarTeori_Prompt.txt: Copied (new)
+2026/12/09 09:11:48 INFO  : GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Penjelasan_Prompt - V2.txt: Copied (new)
+2026/12/09 09:11:48 INFO  : OpenGithubPublicLink/.git/objects/30: Set directory modification time (using SetModTime)
+2026/12/09 09:11:48 INFO  : GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Merged.txt: Copied (new)
+2026/12/09 09:11:48 INFO  : GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Penjelasan_Prompt.txt: Copied (new)
+2026/12/09 09:11:48 INFO  : GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/TujuanPraktikum_Prompt.txt: Copied (new)
+2026/12/09 09:11:48 INFO  : OpenGithubPublicLink/.git/objects/77: Set directory modification time (using SetModTime)
+2026/12/09 09:11:49 INFO  : OpenGithubPublicLink/.git/objects/7d: Set directory modification time (using SetModTime)
+2026/12/09 09:11:49 INFO  : GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah/Kesimpulan_prompt.txt: Copied (new)
+2026/12/09 09:11:49 INFO  : OpenGithubPublicLink/.git/refs/heads/main: Copied (replaced existing)
+2026/12/09 09:11:49 INFO  : OpenGithubPublicLink/.git/objects/86: Set directory modification time (using SetModTime)
+2026/12/09 09:11:50 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/Contoh Format lampiran kode.docx: Copied (new)
+2026/12/09 09:11:50 INFO  : OpenGithubPublicLink/.git/objects/8c: Set directory modification time (using SetModTime)
+2026/12/09 09:11:51 INFO  : OpenGithubPublicLink/.git/objects/b0: Set directory modification time (using SetModTime)
+2026/12/09 09:11:52 INFO  : OpenGithubPublicLink/.git/objects/b8: Set directory modification time (using SetModTime)
+2026/12/09 09:11:52 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10/Lap10_255410048_Xavier Christian Rihi.docx: Copied (new)
+2026/12/09 09:11:52 INFO  : OpenGithubPublicLink/.git/objects/c7: Set directory modification time (using SetModTime)
+2026/12/09 09:11:53 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10/Modul 10 - Gossip Protocol.pdf: Copied (new)
+2026/12/09 09:11:53 INFO  : OpenGithubPublicLink/.git/objects/dd: Set directory modification time (using SetModTime)
+2026/12/09 09:11:54 INFO  : OpenGithubPublicLink/.git/objects/f1: Set directory modification time (using SetModTime)
+2026/12/09 09:11:54 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11/Modul 11 - IPFS.pdf: Copied (new)
+2026/12/09 09:11:54 INFO  : OpenGithubPublicLink/.git/objects/f8: Set directory modification time (using SetModTime)
+2026/12/09 09:11:55 INFO  : OpenGithubPublicLink/.git/objects/fa: Set directory modification time (using SetModTime)
+2026/12/09 09:11:56 INFO  : OpenGithubPublicLink/.git/objects/fd: Set directory modification time (using SetModTime)
+2026/12/09 09:11:56 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/README.md: Copied (new)
+2026/12/09 09:11:58 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11/Lap11_255410048_Xavier Christian Rihi.pdf: Copied (new)
+2026/12/09 09:11:58 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11/Lap11_255410048_Xavier Christian Rihi.docx: Copied (new)
+2026/12/09 09:11:58 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.svg: Copied (new)
+2026/12/09 09:11:59 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.svg: Copied (new)
+2026/12/09 09:11:59 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10/Lap10_255410048_Xavier Christian Rihi.pdf: Copied (new)
+2026/12/09 09:12:01 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/~WRL1794.tmp: Copied (new)
+2026/12/09 09:12:01 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.png: Copied (new)
+2026/12/09 09:12:01 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.png: Copied (new)
+2026/12/09 09:12:01 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/pendaftaran/Pendaftaran.java: Copied (new)
+2026/12/09 09:12:03 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Karyawan.java: Copied (new)
+2026/12/09 09:12:04 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/penilaian/Penilaian.java: Copied (new)
+2026/12/09 09:12:04 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Mahasiswa.java: Copied (new)
+2026/12/09 09:12:06 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Peserta.java: Copied (new)
+2026/12/09 09:12:06 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta/Umum.java: Copied (new)
+2026/12/09 09:12:07 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/README.md: Copied (replaced existing)
+2026/12/09 09:12:07 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/main/Main.java: Copied (new)
+2026/12/09 09:12:08 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/instruktur/Instruktur.java: Copied (new)
+2026/12/09 09:12:09 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/penilaian/Sertifikat.java: Copied (new)
+2026/12/09 09:12:09 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/Kursus.java: Copied (new)
+2026/12/09 09:12:09 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/KursusBisnis.java: Copied (new)
+2026/12/09 09:12:09 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/KursusDesain.java: Copied (new)
+2026/12/09 09:12:09 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/KursusPemrograman.java: Copied (new)
+2026/12/09 09:12:10 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus/Materi.java: Copied (new)
+2026/12/09 09:12:10 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/main/Main.java: Copied (replaced existing)
+2026/12/09 09:12:11 INFO  : OpenGithubPublicLink/.git/refs/remotes/origin/main: Copied (replaced existing)
+2026/12/09 09:12:11 INFO  : Semester 3/5. SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/PERTEMUAN 7/Pertemuan_07-Fault Tolerance.pdf: Copied (new)
+2026/12/09 09:12:11 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/KELOMPOK 10 LAMPIRAN KODE PROGRAM - PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN.pdf: Copied (new)
+2026/12/09 09:12:12 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/KELOMPOK 10 LAMPIRAN KODE PROGRAM - PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN.docx: Copied (new)
+2026/12/09 09:12:12 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 11/EXEPTION HANDLING.pptx: Copied (new)
+2026/12/09 09:12:13 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/LAPORAN PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN_KELOMPOK_10.pdf: Copied (new)
+2026/12/09 09:12:13 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.svg: Copied (new)
+2026/12/09 09:12:13 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.svg: Copied (new)
+2026/12/09 09:12:15 INFO  : OpenGithubPublicLink/.git/objects/39/5ddda4e1ef0b621914d918c867475f26ebf68a: Copied (new)
+2026/12/09 09:12:16 INFO  : OpenGithubPublicLink/.git/objects/30/c7ef74adfcc5e81e913eaa5e027470dabcdaa0: Copied (new)
+2026/12/09 09:12:16 INFO  : OpenGithubPublicLink/.git/objects/16/0a8546f6f64bd61d401197685fe92c7a7864c9: Copied (new)
+2026/12/09 09:12:16 INFO  : OpenGithubPublicLink/.git/objects/11/03ebaf100a4900ffb7a73b700e53aebd623e99: Copied (new)
+2026/12/09 09:12:17 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Sequence Diagram.png: Copied (new)
+2026/12/09 09:12:17 INFO  : OpenGithubPublicLink/.git/objects/37/b83c95c41ec39facd32b1e2ca23d79d36ff256: Copied (new)
+2026/12/09 09:12:18 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences/Class Diagram.png: Copied (new)
+2026/12/09 09:12:18 INFO  : OpenGithubPublicLink/.git/objects/3e/d3d17fde150b776ca76bb1a6c99dfab5b3f56d: Copied (new)
+2026/12/09 09:12:18 INFO  : OpenGithubPublicLink/.git/objects/18/efa533a10936fd100522138cb96114036b5148: Copied (new)
+2026/12/09 09:12:19 INFO  : OpenGithubPublicLink/.git/objects/17/ba2d01d16aa488f0743f4a57995267ed2f3c91: Copied (new)
+2026/12/09 09:12:20 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/LAPORAN PROJEK UTS MATA KULIAH PARADIGMA PEMROGRAMAN_KELOMPOK_10.docx: Copied (new)
+2026/12/09 09:12:20 INFO  : OpenGithubPublicLink/.git/objects/80/5fcc13ae33c5ebb90b7cee696e2f65857a6baa: Copied (new)
+2026/12/09 09:12:21 INFO  : OpenGithubPublicLink/.git/objects/b9/801d45e6e17282e0bf3efad88a290c8dcfaf89: Copied (new)
+2026/12/09 09:12:24 INFO  : OpenGithubPublicLink/.git/objects/74/28c8cb084551c76d9c4e64c44ce8b24881b2a6: Copied (new)
+2026/12/09 09:12:24 INFO  : OpenGithubPublicLink/.git/objects/77/21e9088ddc366ec1e2b1a05741fef191e33977: Copied (new)
+2026/12/09 09:12:26 INFO  : OpenGithubPublicLink/.git/objects/c1/e1849b03f46d712bdc951738fcb8666bbe1485: Copied (new)
+2026/12/09 09:12:27 INFO  : OpenGithubPublicLink/.git/objects/64/42125f20defd51e4924ba74df375625dd931a7: Copied (new)
+2026/12/09 09:12:28 INFO  : OpenGithubPublicLink/.git/objects/63/89d309e39d88d56f4cc7264700efbd212d7177: Copied (new)
+2026/12/09 09:12:29 INFO  : OpenGithubPublicLink/.git/objects/7d/d2c93cfbb78f6457ca5a60fc8df1b3e2797613: Copied (new)
+2026/12/09 09:12:29 INFO  : OpenGithubPublicLink/.git/objects/d2/e0a634fdbb8902c887125d09bffdf555db5c26: Copied (new)
+2026/12/09 09:12:30 INFO  : OpenGithubPublicLink/.git/objects/82/09437b32d72118fd912adc619328d7ca56aa3e: Copied (new)
+2026/12/09 09:12:31 INFO  : OpenGithubPublicLink/.git/objects/6f/5139acacc1e2fdc9cac9a7d117e49ca8004c64: Copied (new)
+2026/12/09 09:12:32 INFO  : OpenGithubPublicLink/.git/objects/e3/03c58c12307ad17ed73ba589c679fdfa7931ef: Copied (new)
+2026/12/09 09:12:32 INFO  : OpenGithubPublicLink/.git/objects/86/d081000aa6ed3245ac73d7ccd125ac6e52d6f7: Copied (new)
+2026/12/09 09:12:33 INFO  : OpenGithubPublicLink/.git/objects/b8/735827658b2a5df596d9a9ede7fcf08ae5bedb: Copied (new)
+2026/12/09 09:12:33 INFO  : OpenGithubPublicLink/.git/objects/c7/81a0de12bef78aa95d0c049be5ce60074b4007: Copied (new)
+2026/12/09 09:12:33 INFO  : OpenGithubPublicLink/.git/objects/f0/6412d5f997ee171d302789d44d3fffe6ebe04b: Copied (new)
+2026/12/09 09:12:33 INFO  : OpenGithubPublicLink/.git/objects/dd/0a2d668c1430ef919d0713707fb3be0daec0cb: Copied (new)
+2026/12/09 09:12:33 INFO  : OpenGithubPublicLink/.git/objects/b0/eff85a55ba593e7b8e869ad0d2cb5bf9a4cd1e: Copied (new)
+2026/12/09 09:12:33 INFO  : OpenGithubPublicLink/.git/objects/8c/4821e0ae8fc8099e756bb68bee92c20b30436f: Copied (new)
+2026/12/09 09:12:33 INFO  : OpenGithubPublicLink/.git/objects/fd/204ef1ca66ceaca25ca1a1c5f9c2222a8c96c0: Copied (new)
+2026/12/09 09:12:34 INFO  : OpenGithubPublicLink/.git/objects/fa/532a5a833e5e720780d054fe121276b1c77b6c: Copied (new)
+2026/12/09 09:12:34 INFO  : OpenGithubPublicLink/.git/objects/fa/fdbebe8bbaf175480db86ca7aa2eebcbaebd52: Copied (new)
+2026/12/09 09:12:34 INFO  : OpenGithubPublicLink/.git/objects/f8/4a39be06d3fd9e7f5b245a6fdcc717463465ed: Copied (new)
+2026/12/09 09:12:34 INFO  : OpenGithubPublicLink/.git/objects/f1/c81227b4d2d3300aaf6a2e17611cfbe57948c0: Copied (new)
+2026/12/09 09:12:40 INFO  : OpenGithubPublicLink/.git/objects/87/999d493f7cbb2a517a8e230af8f37b2a24ccd6: Copied (new)
+2026/12/09 09:12:40 INFO  : OpenGithubPublicLink/.git/objects/fa/4bb4ce2cbb93fa112c4386d85edcae907fbc3d: Copied (new)
+2026/12/09 09:12:41 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/CONTOH FORMAT LAPORAN - Copy.docx: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/dummyData.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/Penjelasan_Prompt - New.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/Merged.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/SkillsMD/ReviewLaporanPKL/SKILL-ReviewLaporanPKL.md: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/intiLaporan/DasarTeori_Prompt.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/SkillsMD/SKILL-FixPesan.md: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/others/ModulAnalyzerPrompt.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/SkillsMD/ReviewLaporanPKL/REFERENSI LAPORAN PKL.pdf: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/SkillsMD/ReviewLaporanPKL/FORMAT LAPORAN PKL.pdf: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/Meringkas materi beberapa file.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/SkillsMD/skiilsMDPrompt.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/Meringkas materi.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/SkillsMD/textbox.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/others/tanyaPenyebabErrorPrompt.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/intiLaporan/Penjelasan_Prompt.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/SkillsMD/SKILL-Word1.md: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/SkillsMD/skills-laporan-css-layout.md: Deleted
+2026/12/09 09:12:41 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/dropYourFilesHere.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/intiLaporan/Kesimpulan_prompt.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/intiLaporan/TujuanPraktikum_Prompt.txt: Deleted
+2026/12/09 09:12:41 INFO  : GenAI Tools/SkillsMD/Skill-penjelasan laporan.md: Deleted
+2026/12/09 09:12:42 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/penilaian: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:42 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/pendaftaran: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:42 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/instruktur: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:42 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/kursus: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:42 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/peserta: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:42 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/main: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:43 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src/main: Set directory modification time (using SetModTime)
+2026/12/09 09:12:43 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:43 INFO  : OpenGithubPublicLink/.git/logs/refs/remotes/origin: Set directory modification time (using SetModTime)
+2026/12/09 09:12:43 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:43 INFO  : OpenGithubPublicLink/.git/refs/remotes/origin: Set directory modification time (using SetModTime)
+2026/12/09 09:12:43 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:43 INFO  : OpenGithubPublicLink/.git/logs/refs/heads: Set directory modification time (using SetModTime)
+2026/12/09 09:12:43 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/DevReferences: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:43 INFO  : OpenGithubPublicLink/.git/logs/refs/remotes: Set directory modification time (using SetModTime)
+2026/12/09 09:12:43 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode/src: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/17: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/64: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/dd: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/18: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/11: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/e3: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/63: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/37: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/16: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/c7: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/logs/refs: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/refs/heads: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/39: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/d2: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/30: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/refs/remotes: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/b0: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/b8: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/7d: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/77: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/8c: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/c1: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/b9: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/86: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/74: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/80: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/82: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/fa: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/3e: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/f1: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/f0: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8/sourceCode: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/87: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/6f: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/fd: Set directory modification time (using SetModTime)
+2026/12/09 09:12:44 INFO  : OpenGithubPublicLink/.git/objects/f8: Set directory modification time (using SetModTime)
+2026/12/09 09:12:45 INFO  : OpenGithubPublicLink/.git/logs: Set directory modification time (using SetModTime)
+2026/12/09 09:12:45 INFO  : Semester 3/5. SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/PERTEMUAN 7: Set directory modification time (using SetModTime)
+2026/12/09 09:12:45 INFO  : OpenGithubPublicLink/.git/refs: Set directory modification time (using SetModTime)
+2026/12/09 09:12:45 INFO  : OpenGithubPublicLink/.git/objects: Set directory modification time (using SetModTime)
+2026/12/09 09:12:45 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 11: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:45 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 10: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:45 INFO  : GenAI Tools/Kumpulan Prompt/Laporan Praktikum Kuliah: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:45 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 11: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:45 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 8: Set directory modification time (using SetModTime)
+2026/12/09 09:12:45 INFO  : OpenGithubPublicLink/S3/3. PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/12/09 09:12:46 INFO  : OpenGithubPublicLink/.git: Set directory modification time (using SetModTime)
+2026/12/09 09:12:46 INFO  : GenAI Tools/Kumpulan Prompt: Set directory modification time (using DirSetModTime)
+2026/12/09 09:12:46 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/12/09 09:12:46 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI: Set directory modification time (using SetModTime)
+2026/12/09 09:12:46 INFO  : Semester 3/5. SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI: Set directory modification time (using SetModTime)
+2026/12/09 09:12:46 INFO  : OpenGithubPublicLink/S3: Set directory modification time (using SetModTime)
+2026/12/09 09:12:46 INFO  : GenAI Tools: Set directory modification time (using SetModTime)
+2026/12/09 09:12:46 INFO  : OpenGithubPublicLink: Set directory modification time (using SetModTime)
+2026/12/09 09:12:46 INFO  : Semester 3: Set directory modification time (using SetModTime)
+2026/12/09 09:12:46 INFO  : GenAI Tools/others: Removing directory
+2026/12/09 09:12:47 INFO  : GenAI Tools/intiLaporan: Removing directory
+2026/12/09 09:12:49 INFO  : GenAI Tools/SkillsMD/ReviewLaporanPKL: Removing directory
+2026/12/09 09:12:49 INFO  : GenAI Tools/SkillsMD: Removing directory
+2026/12/09 09:12:51 INFO  : Updating listings
+2026/12/09 09:12:51 INFO  : Validating listings for Path1 "C:\CostumFiles\KULIAH\" vs Path2 "GDrive-xavier-student{OgfZc}:UTDI/KULIAH/"
+2026/12/09 09:12:51 INFO  : Bisync successful
+2026/12/09 09:12:51 INFO  : 
+Transferred:   	   28.383 MiB / 28.383 MiB, 100%, 315.615 KiB/s, ETA 0s
+Checks:             12452 / 12452, 100%, Listed 16700
+Deleted:               22 (files), 4 (dirs), 2.916 MiB (freed)
+Transferred:          102 / 102, 100%
+Elapsed time:      1m46.0s
+

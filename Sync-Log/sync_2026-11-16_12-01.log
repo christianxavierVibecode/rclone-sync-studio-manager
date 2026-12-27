@@ -1,0 +1,33 @@
+2026/11/16 12:01:35 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/11/16 12:01:35 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/11/16 12:01:35 INFO  : Synching Path1 "C:\CostumFiles\KULIAH\" with Path2 "GDrive-xavier-student:UTDI/KULIAH/"
+2026/11/16 12:01:35 INFO  : Building Path1 and Path2 listings
+2026/11/16 12:03:40 INFO  : Path1 checking for diffs
+2026/11/16 12:03:40 INFO  : - Path1             File was deleted                            - test.docx
+2026/11/16 12:03:40 INFO  : Path1:    1 changes:    0 new,    0 modified,    1 deleted
+2026/11/16 12:03:40 INFO  : Path2 checking for diffs
+2026/11/16 12:03:41 INFO  : Applying changes
+2026/11/16 12:03:41 INFO  : - Path2             Queue delete                                - GDrive-xavier-student:UTDI/KULIAH/test.docx
+2026/11/16 12:03:41 INFO  : - Path1             Do queued copies to                         - Path2
+2026/11/16 12:03:43 INFO  : test.docx: Deleted
+2026/11/16 12:03:43 INFO  : There was nothing to transfer
+2026/11/16 12:03:43 INFO  : Updating listings
+2026/11/16 12:03:43 INFO  : Validating listings for Path1 "C:\CostumFiles\KULIAH\" vs Path2 "GDrive-xavier-student:UTDI/KULIAH/"
+2026/11/16 12:03:43 INFO  : Bisync successful
+2026/11/16 12:03:43 INFO  : 
+Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Checks:              6278 / 6278, 100%, Listed 8188
+Deleted:                1 (files), 0 (dirs), 0 B (freed)
+Elapsed time:       2m8.1s
+

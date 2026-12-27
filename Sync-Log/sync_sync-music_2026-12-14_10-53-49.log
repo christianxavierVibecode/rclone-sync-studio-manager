@@ -1,0 +1,216 @@
+2026/12/14 10:53:52 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/14 10:53:52 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/14 10:53:52 INFO  : Synching Path1 "C:\Users\Administrator\Music\" with Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/14 10:53:52 INFO  : Building Path1 and Path2 listings
+2026/12/14 10:53:54 INFO  : Path1 checking for diffs
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - .thumbnails/.database_uuid
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - .thumbnails/.nomedia
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Aura/02 - REVENGE ( Super Slowed ) -1HXSX,wnorg17.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Aura/Legend Struct – Gozaka - Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Aura/MONTAGEM ALQUIMIA [CQZ-XIgyEUg].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 | Most Viral Phonk Songs 2026 | AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 ｜ Most Viral Phonk Songs 2026 ｜ AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Aura/bxkq - TE CONOCÍ -  (Super Slowed) [mZuY4Hrwwms].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Chill House Music/20b712da458748a68fb04040670c0f10.ini
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - English Mix/Indila - Love Story (Slowed-Reverb).mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - English Mix/Playlist TikTok 2024 Yang Kamu Cari -  Denger Playlist Sambil Ngelamunin Masa Lalu 🌴🌴🌴 [1KyHieynanU].webm
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - English Mix/Z - Arctic Monkeys - No. 1 Party Anthem (Lyrics) [zjZD-ibfhnU].webm
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - English Mix/guilty as sin x about you || taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - English Mix/guilty as sin x about you ｜｜ taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - English Mix/let down — radiohead (slowed + reverb).mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Mix/JAKARTA HARI INI X SERANA || FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Mix/JAKARTA HARI INI X SERANA ｜｜ FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Mix/LAST CHILD X FOR REVENGE -- DUKA X SERANA BY FOR (PRINCE FER) [jzLN5gpR-Ac].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Mix/Last Child X For Revenge - Duka X Serana | Mashup (Lirik) [J8GZdWTIlII].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Mix/Last Child X For Revenge - Duka X Serana ｜ Mashup (Lirik) [J8GZdWTIlII].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/BASS SENTAK 🔥 APANTAT × BAM BAM 🌴 - RADIT MIX 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/BASS SENTAK 🔥 JAGO REMIX KASE POMPA 🌴 - RADIT MIX 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/BETA GAYA GAYA_PARTY SENTAK 🌴 RIZAL NHARCKY 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/DENDANG DIKIDENG - PARTY SENTAK🔥 - FAIZ MIX 2026 !!!.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/DENDENG💃 - PARTY SENTAK🌴_PHYTER 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/GURU HENTIKAN GURU 🔥 || BASS SENTAK || RIZAL NHARCKY || REMIX TERBARU 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/LAGU TIMUR VIRAL❗❗ LU KENAL VERONICA KO X CURI CURI PANDANG REMIX FULL BASS.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/LAGU VIRAL‼️ ATA KEANG X MANS NOT HOT - PARTY SENTAK FULL BASS - Deon Excotic.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/PARTY SENTAK 🔥 NEW THANG - VINBEATZ.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/SUBWAY SURFERS💃🏻 VIRAL TIKTOK - PARTY SENTAK 2026🌴_YUDZZ EXCOTIC.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - Sentak/🔥BASS GLER | PARTY BARIBUT🌴LAGU PARTY TERBARU 2026 - DONNY EXCOTIC.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - au_uu_SzH34yR2.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - remix/DJ EST CE VOC X DRIVE X CLOSED DOORS X JOANNA X MELODY KANE JJ SLOW FULL SONG TIKTOK TERBARU [dRG-7UVOkGM].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File was deleted                            - remix/DJ MELODY TANTE CULIK AKU DONG X MELODY GOYANG DUMANG BY DITSKY RMX FT NESS FX VIRAL TIKTOK MENGKANE [5ImUwZT9-o8].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Aura/02 - REVENGE ( Super Slowed ) - 1HXSX,wnorg17.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Aura/Legend Struct - Gozaka - Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Aura/MONTAGEM ALQUIMIA [CQZ - XIgyEUg].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Aura/REVENGE ( Super Slowed ) - 1HXSX,wnorg17 Most Viral Phonk Songs 2026 AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Aura/bxkq - TE CONOC - (Super Slowed) [mZuY4Hrwwms].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - English Mix/Indila - Love Story (Slowed - Reverb).mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - English Mix/Playlist TikTok 2024 Yang Kamu Cari - Denger Playlist Sambil Ngelamunin Masa Lalu [1KyHieynanU].webm
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - English Mix/Z - Arctic Monkeys - No. 1 Party Anthem (Lyrics) [zjZD - ibfhnU].webm
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - English Mix/let down - radiohead (slowed + reverb).mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Mix/JAKARTA HARI INI X SERANA FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Mix/LAST CHILD X FOR REVENGE - - DUKA X SERANA BY FOR (PRINCE FER) [jzLN5gpR - Ac].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/BASS GLER PARTY BARIBUTLAGU PARTY TERBARU 2026 - DONNY EXCOTIC.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/BASS SENTAK APANTAT x BAM BAM - RADIT MIX 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/BASS SENTAK JAGO REMIX KASE POMPA - RADIT MIX 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/BETA GAYA GAYA_PARTY SENTAK RIZAL NHARCKY 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/DENDANG DIKIDENG - PARTY SENTAK - FAIZ MIX 2026 !!!.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/DENDENG - PARTY SENTAK_PHYTER 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/GURU HENTIKAN GURU BASS SENTAK RIZAL NHARCKY REMIX TERBARU 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/LAGU TIMUR VIRAL LU KENAL VERONICA KO X CURI CURI PANDANG REMIX FULL BASS.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/LAGU VIRAL!! ATA KEANG X MANS NOT HOT - PARTY SENTAK FULL BASS - Deon Excotic.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/PARTY SENTAK NEW THANG - VINBEATZ.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - Sentak/SUBWAY SURFERS VIRAL TIKTOK - PARTY SENTAK 2026_YUDZZ EXCOTIC.mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - remix/DJ EST CE VOC X DRIVE X CLOSED DOORS X JOANNA X MELODY KANE JJ SLOW FULL SONG TIKTOK TERBARU [dRG - 7UVOkGM].mp3
+2026/12/14 10:53:54 INFO  : - Path1             File is new                                 - remix/DJ MELODY TANTE CULIK AKU DONG X MELODY GOYANG DUMANG BY DITSKY RMX FT NESS FX VIRAL TIKTOK MENGKANE [5ImUwZT9 - o8].mp3
+2026/12/14 10:53:54 INFO  : Path1:   58 changes:   24 new,    0 modified,   34 deleted
+2026/12/14 10:53:54 INFO  : Path2 checking for diffs
+2026/12/14 10:53:54 INFO  : Applying changes
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/.thumbnails/.database_uuid
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/.thumbnails/.nomedia
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/02 - REVENGE ( Super Slowed ) - 1HXSX,wnorg17.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/02 - REVENGE ( Super Slowed ) -1HXSX,wnorg17.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/Legend Struct - Gozaka - Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/Legend Struct – Gozaka - Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/MONTAGEM ALQUIMIA [CQZ - XIgyEUg].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/MONTAGEM ALQUIMIA [CQZ-XIgyEUg].mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/REVENGE ( Super Slowed ) - 1HXSX,wnorg17 Most Viral Phonk Songs 2026 AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 | Most Viral Phonk Songs 2026 | AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 ｜ Most Viral Phonk Songs 2026 ｜ AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/bxkq - TE CONOC - (Super Slowed) [mZuY4Hrwwms].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/bxkq - TE CONOCÍ -  (Super Slowed) [mZuY4Hrwwms].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Chill House Music/20b712da458748a68fb04040670c0f10.ini
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/Indila - Love Story (Slowed - Reverb).mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/Indila - Love Story (Slowed-Reverb).mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/Playlist TikTok 2024 Yang Kamu Cari -  Denger Playlist Sambil Ngelamunin Masa Lalu 🌴🌴🌴 [1KyHieynanU].webm
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/Playlist TikTok 2024 Yang Kamu Cari - Denger Playlist Sambil Ngelamunin Masa Lalu [1KyHieynanU].webm
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/Z - Arctic Monkeys - No. 1 Party Anthem (Lyrics) [zjZD - ibfhnU].webm
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/Z - Arctic Monkeys - No. 1 Party Anthem (Lyrics) [zjZD-ibfhnU].webm
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/guilty as sin x about you || taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/guilty as sin x about you ｜｜ taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/let down - radiohead (slowed + reverb).mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/let down — radiohead (slowed + reverb).mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Mix/JAKARTA HARI INI X SERANA FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Mix/JAKARTA HARI INI X SERANA || FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Mix/JAKARTA HARI INI X SERANA ｜｜ FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Mix/LAST CHILD X FOR REVENGE - - DUKA X SERANA BY FOR (PRINCE FER) [jzLN5gpR - Ac].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Mix/LAST CHILD X FOR REVENGE -- DUKA X SERANA BY FOR (PRINCE FER) [jzLN5gpR-Ac].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Mix/Last Child X For Revenge - Duka X Serana | Mashup (Lirik) [J8GZdWTIlII].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Mix/Last Child X For Revenge - Duka X Serana ｜ Mashup (Lirik) [J8GZdWTIlII].mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BASS GLER PARTY BARIBUTLAGU PARTY TERBARU 2026 - DONNY EXCOTIC.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BASS SENTAK APANTAT x BAM BAM - RADIT MIX 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BASS SENTAK JAGO REMIX KASE POMPA - RADIT MIX 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BASS SENTAK 🔥 APANTAT × BAM BAM 🌴 - RADIT MIX 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BASS SENTAK 🔥 JAGO REMIX KASE POMPA 🌴 - RADIT MIX 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BETA GAYA GAYA_PARTY SENTAK RIZAL NHARCKY 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BETA GAYA GAYA_PARTY SENTAK 🌴 RIZAL NHARCKY 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/DENDANG DIKIDENG - PARTY SENTAK - FAIZ MIX 2026 !!!.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/DENDANG DIKIDENG - PARTY SENTAK🔥 - FAIZ MIX 2026 !!!.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/DENDENG - PARTY SENTAK_PHYTER 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/DENDENG💃 - PARTY SENTAK🌴_PHYTER 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/GURU HENTIKAN GURU BASS SENTAK RIZAL NHARCKY REMIX TERBARU 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/GURU HENTIKAN GURU 🔥 || BASS SENTAK || RIZAL NHARCKY || REMIX TERBARU 2026.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/LAGU TIMUR VIRAL LU KENAL VERONICA KO X CURI CURI PANDANG REMIX FULL BASS.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/LAGU TIMUR VIRAL❗❗ LU KENAL VERONICA KO X CURI CURI PANDANG REMIX FULL BASS.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/LAGU VIRAL!! ATA KEANG X MANS NOT HOT - PARTY SENTAK FULL BASS - Deon Excotic.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/LAGU VIRAL‼️ ATA KEANG X MANS NOT HOT - PARTY SENTAK FULL BASS - Deon Excotic.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/PARTY SENTAK NEW THANG - VINBEATZ.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/PARTY SENTAK 🔥 NEW THANG - VINBEATZ.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/SUBWAY SURFERS VIRAL TIKTOK - PARTY SENTAK 2026_YUDZZ EXCOTIC.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/SUBWAY SURFERS💃🏻 VIRAL TIKTOK - PARTY SENTAK 2026🌴_YUDZZ EXCOTIC.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/🔥BASS GLER | PARTY BARIBUT🌴LAGU PARTY TERBARU 2026 - DONNY EXCOTIC.mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/au_uu_SzH34yR2.mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/remix/DJ EST CE VOC X DRIVE X CLOSED DOORS X JOANNA X MELODY KANE JJ SLOW FULL SONG TIKTOK TERBARU [dRG - 7UVOkGM].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/remix/DJ EST CE VOC X DRIVE X CLOSED DOORS X JOANNA X MELODY KANE JJ SLOW FULL SONG TIKTOK TERBARU [dRG-7UVOkGM].mp3
+2026/12/14 10:53:54 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/remix/DJ MELODY TANTE CULIK AKU DONG X MELODY GOYANG DUMANG BY DITSKY RMX FT NESS FX VIRAL TIKTOK MENGKANE [5ImUwZT9 - o8].mp3
+2026/12/14 10:53:54 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/remix/DJ MELODY TANTE CULIK AKU DONG X MELODY GOYANG DUMANG BY DITSKY RMX FT NESS FX VIRAL TIKTOK MENGKANE [5ImUwZT9-o8].mp3
+2026/12/14 10:53:54 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/14 10:53:56 INFO  : Aura: Set directory modification time (using SetModTime)
+2026/12/14 10:53:57 INFO  : Chill House Music: Set directory modification time (using SetModTime)
+2026/12/14 10:53:58 INFO  : English Mix: Set directory modification time (using SetModTime)
+2026/12/14 10:53:58 INFO  : Mix: Set directory modification time (using SetModTime)
+2026/12/14 10:53:59 INFO  : Sentak: Set directory modification time (using SetModTime)
+2026/12/14 10:54:00 INFO  : remix: Set directory modification time (using SetModTime)
+2026/12/14 10:54:12 INFO  : Aura/REVENGE ( Super Slowed ) - 1HXSX,wnorg17 Most Viral Phonk Songs 2026 AURA FARMING PHONK [mbSp4gsKaU0].mp3: Copied (new)
+2026/12/14 10:54:13 INFO  : Aura/02 - REVENGE ( Super Slowed ) - 1HXSX,wnorg17.mp3: Copied (new)
+2026/12/14 10:54:16 INFO  : Aura/Legend Struct - Gozaka - Space Edit (Official Music Video) [tLyoHbnWXJU].mp3: Copied (new)
+2026/12/14 10:54:23 INFO  : Aura/bxkq - TE CONOC - (Super Slowed) [mZuY4Hrwwms].mp3: Copied (new)
+2026/12/14 10:54:44 INFO  : Mix/LAST CHILD X FOR REVENGE - - DUKA X SERANA BY FOR (PRINCE FER) [jzLN5gpR - Ac].mp3: Copied (new)
+2026/12/14 10:54:51 INFO  : Mix/JAKARTA HARI INI X SERANA FOR REVENGE - LIRIK [vxuds2i657o].mp3: Copied (new)
+2026/12/14 10:54:58 INFO  : English Mix/Z - Arctic Monkeys - No. 1 Party Anthem (Lyrics) [zjZD - ibfhnU].webm: Copied (new)
+2026/12/14 10:55:09 INFO  : Aura/MONTAGEM ALQUIMIA [CQZ - XIgyEUg].mp3: Copied (new)
+2026/12/14 10:55:23 INFO  : English Mix/Indila - Love Story (Slowed - Reverb).mp3: Copied (new)
+2026/12/14 10:55:29 INFO  : remix/DJ MELODY TANTE CULIK AKU DONG X MELODY GOYANG DUMANG BY DITSKY RMX FT NESS FX VIRAL TIKTOK MENGKANE [5ImUwZT9 - o8].mp3: Copied (new)
+2026/12/14 10:55:38 INFO  : English Mix/let down - radiohead (slowed + reverb).mp3: Copied (new)
+2026/12/14 10:55:50 INFO  : Sentak/BASS SENTAK JAGO REMIX KASE POMPA - RADIT MIX 2026.mp3: Copied (new)
+2026/12/14 10:55:52 INFO  : Sentak/BASS SENTAK APANTAT x BAM BAM - RADIT MIX 2026.mp3: Copied (new)
+2026/12/14 10:56:16 INFO  : Sentak/BASS GLER PARTY BARIBUTLAGU PARTY TERBARU 2026 - DONNY EXCOTIC.mp3: Copied (new)
+2026/12/14 10:56:28 INFO  : Sentak/DENDENG - PARTY SENTAK_PHYTER 2026.mp3: Copied (new)
+2026/12/14 10:56:44 INFO  : Sentak/DENDANG DIKIDENG - PARTY SENTAK - FAIZ MIX 2026 !!!.mp3: Copied (new)
+2026/12/14 10:56:53 INFO  : Sentak/BETA GAYA GAYA_PARTY SENTAK RIZAL NHARCKY 2026.mp3: Copied (new)
+2026/12/14 10:56:57 INFO  : remix/DJ EST CE VOC X DRIVE X CLOSED DOORS X JOANNA X MELODY KANE JJ SLOW FULL SONG TIKTOK TERBARU [dRG - 7UVOkGM].mp3: Copied (new)
+2026/12/14 10:56:57 INFO  : Sentak/GURU HENTIKAN GURU BASS SENTAK RIZAL NHARCKY REMIX TERBARU 2026.mp3: Copied (new)
+2026/12/14 10:56:59 INFO  : Sentak/LAGU TIMUR VIRAL LU KENAL VERONICA KO X CURI CURI PANDANG REMIX FULL BASS.mp3: Copied (new)
+2026/12/14 10:57:03 INFO  : Sentak/LAGU VIRAL!! ATA KEANG X MANS NOT HOT - PARTY SENTAK FULL BASS - Deon Excotic.mp3: Copied (new)
+2026/12/14 10:57:05 INFO  : Sentak/PARTY SENTAK NEW THANG - VINBEATZ.mp3: Copied (new)
+2026/12/14 10:57:14 INFO  : Sentak/SUBWAY SURFERS VIRAL TIKTOK - PARTY SENTAK 2026_YUDZZ EXCOTIC.mp3: Copied (new)
+2026/12/14 10:57:38 INFO  : English Mix/Playlist TikTok 2024 Yang Kamu Cari - Denger Playlist Sambil Ngelamunin Masa Lalu [1KyHieynanU].webm: Copied (new)
+2026/12/14 10:57:38 INFO  : Mix/JAKARTA HARI INI X SERANA ｜｜ FOR REVENGE - LIRIK [vxuds2i657o].mp3: Deleted
+2026/12/14 10:57:38 INFO  : English Mix/Indila - Love Story (Slowed-Reverb).mp3: Deleted
+2026/12/14 10:57:38 INFO  : Sentak/PARTY SENTAK 🔥 NEW THANG - VINBEATZ.mp3: Deleted
+2026/12/14 10:57:38 INFO  : Chill House Music/20b712da458748a68fb04040670c0f10.ini: Deleted
+2026/12/14 10:57:38 INFO  : Sentak/🔥BASS GLER | PARTY BARIBUT🌴LAGU PARTY TERBARU 2026 - DONNY EXCOTIC.mp3: Deleted
+2026/12/14 10:57:38 INFO  : English Mix/Playlist TikTok 2024 Yang Kamu Cari -  Denger Playlist Sambil Ngelamunin Masa Lalu 🌴🌴🌴 [1KyHieynanU].webm: Deleted
+2026/12/14 10:57:39 INFO  : English Mix/Z - Arctic Monkeys - No. 1 Party Anthem (Lyrics) [zjZD-ibfhnU].webm: Deleted
+2026/12/14 10:57:39 INFO  : remix/DJ MELODY TANTE CULIK AKU DONG X MELODY GOYANG DUMANG BY DITSKY RMX FT NESS FX VIRAL TIKTOK MENGKANE [5ImUwZT9-o8].mp3: Deleted
+2026/12/14 10:57:39 INFO  : Mix/LAST CHILD X FOR REVENGE -- DUKA X SERANA BY FOR (PRINCE FER) [jzLN5gpR-Ac].mp3: Deleted
+2026/12/14 10:57:39 INFO  : Sentak/BASS SENTAK 🔥 JAGO REMIX KASE POMPA 🌴 - RADIT MIX 2026.mp3: Deleted
+2026/12/14 10:57:39 INFO  : Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 ｜ Most Viral Phonk Songs 2026 ｜ AURA FARMING PHONK [mbSp4gsKaU0].mp3: Deleted
+2026/12/14 10:57:39 INFO  : Sentak/DENDANG DIKIDENG - PARTY SENTAK🔥 - FAIZ MIX 2026 !!!.mp3: Deleted
+2026/12/14 10:57:39 INFO  : Sentak/BETA GAYA GAYA_PARTY SENTAK 🌴 RIZAL NHARCKY 2026.mp3: Deleted
+2026/12/14 10:57:39 INFO  : Sentak/SUBWAY SURFERS💃🏻 VIRAL TIKTOK - PARTY SENTAK 2026🌴_YUDZZ EXCOTIC.mp3: Deleted
+2026/12/14 10:57:39 INFO  : English Mix/guilty as sin x about you || taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm: Deleted
+2026/12/14 10:57:39 INFO  : Sentak/LAGU TIMUR VIRAL❗❗ LU KENAL VERONICA KO X CURI CURI PANDANG REMIX FULL BASS.mp3: Deleted
+2026/12/14 10:57:39 INFO  : au_uu_SzH34yR2.mp3: Deleted
+2026/12/14 10:57:39 INFO  : English Mix/let down — radiohead (slowed + reverb).mp3: Deleted
+2026/12/14 10:57:39 INFO  : Aura/Legend Struct – Gozaka - Space Edit (Official Music Video) [tLyoHbnWXJU].mp3: Deleted
+2026/12/14 10:57:39 INFO  : Mix/Last Child X For Revenge - Duka X Serana | Mashup (Lirik) [J8GZdWTIlII].mp3: Deleted
+2026/12/14 10:57:39 INFO  : Mix/JAKARTA HARI INI X SERANA || FOR REVENGE - LIRIK [vxuds2i657o].mp3: Deleted
+2026/12/14 10:57:39 INFO  : .thumbnails/.database_uuid: Deleted
+2026/12/14 10:57:39 INFO  : Sentak/BASS SENTAK 🔥 APANTAT × BAM BAM 🌴 - RADIT MIX 2026.mp3: Deleted
+2026/12/14 10:57:39 INFO  : Aura/MONTAGEM ALQUIMIA [CQZ-XIgyEUg].mp3: Deleted
+2026/12/14 10:57:39 INFO  : Aura/bxkq - TE CONOCÍ -  (Super Slowed) [mZuY4Hrwwms].mp3: Deleted
+2026/12/14 10:57:39 INFO  : Sentak/GURU HENTIKAN GURU 🔥 || BASS SENTAK || RIZAL NHARCKY || REMIX TERBARU 2026.mp3: Deleted
+2026/12/14 10:57:39 INFO  : Aura/02 - REVENGE ( Super Slowed ) -1HXSX,wnorg17.mp3: Deleted
+2026/12/14 10:57:39 INFO  : Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 | Most Viral Phonk Songs 2026 | AURA FARMING PHONK [mbSp4gsKaU0].mp3: Deleted
+2026/12/14 10:57:39 INFO  : English Mix/guilty as sin x about you ｜｜ taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm: Deleted
+2026/12/14 10:57:39 INFO  : .thumbnails/.nomedia: Deleted
+2026/12/14 10:57:39 INFO  : remix/DJ EST CE VOC X DRIVE X CLOSED DOORS X JOANNA X MELODY KANE JJ SLOW FULL SONG TIKTOK TERBARU [dRG-7UVOkGM].mp3: Deleted
+2026/12/14 10:57:39 INFO  : Mix/Last Child X For Revenge - Duka X Serana ｜ Mashup (Lirik) [J8GZdWTIlII].mp3: Deleted
+2026/12/14 10:57:39 INFO  : Sentak/LAGU VIRAL‼️ ATA KEANG X MANS NOT HOT - PARTY SENTAK FULL BASS - Deon Excotic.mp3: Deleted
+2026/12/14 10:57:39 INFO  : Sentak/DENDENG💃 - PARTY SENTAK🌴_PHYTER 2026.mp3: Deleted
+2026/12/14 10:57:40 INFO  : English Mix: Set directory modification time (using SetModTime)
+2026/12/14 10:57:40 INFO  : Mix: Set directory modification time (using SetModTime)
+2026/12/14 10:57:40 INFO  : Sentak: Set directory modification time (using SetModTime)
+2026/12/14 10:57:40 INFO  : Aura: Set directory modification time (using SetModTime)
+2026/12/14 10:57:40 INFO  : remix: Set directory modification time (using SetModTime)
+2026/12/14 10:57:40 INFO  : .thumbnails: Removing directory
+2026/12/14 10:57:41 INFO  : Updating listings
+2026/12/14 10:57:41 INFO  : Validating listings for Path1 "C:\Users\Administrator\Music\" vs Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/14 10:57:41 INFO  : Bisync successful
+2026/12/14 10:57:41 INFO  : 
+Transferred:   	  163.494 MiB / 163.494 MiB, 100%, 354.162 KiB/s, ETA 0s
+Checks:              1038 / 1038, 100%, Listed 2041
+Deleted:               34 (files), 1 (dirs), 197.016 MiB (freed)
+Transferred:           24 / 24, 100%
+Elapsed time:      3m48.7s
+

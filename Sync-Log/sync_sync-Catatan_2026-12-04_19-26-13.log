@@ -1,0 +1,121 @@
+2026/12/04 19:26:14 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/04 19:26:14 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/04 19:26:14 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/04 19:26:14 INFO  : Building Path1 and Path2 listings
+2026/12/04 19:26:18 INFO  : Path1 checking for diffs
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/1. ANGKA 1 SAMPAI 100 UNTUK PRINT HALAMAN WORD.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/10. Cara BYPASS wifi W11.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/11. CARA FILE SHARING.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/12. Cara membuat shortcut sleep.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/13. Cara memunculkan copy as path.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/2. Cek Product Key.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/3. Menghapus dublikat data di excel.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/4. Cek Jenis Licensi.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/5. Cek Product Key.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/6. Cek SSID wifi.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/7. Perbedaan licensi RETAIL dan OEW.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/8. Cek Licensi Office.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - Dokumentasi/RANDOM/9. REGEDIT Untuk Install W11.txt
+2026/12/04 19:26:18 INFO  : - Path1             File was deleted                            - ZINITESTING.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/1. ANGKA 1 SAMPAI 100 UNTUK PRINT HALAMAN WORD.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/10. Cara BYPASS wifi W11.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/11. CARA FILE SHARING.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/12. Cara membuat shortcut sleep.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/13. Cara memunculkan copy as path.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/2. Cek Product Key.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/3. Menghapus dublikat data di excel.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/4. Cek Jenis Licensi.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/5. Cek Product Key.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/6. Cek SSID wifi.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/7. Perbedaan licensi RETAIL dan OEW.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/8. Cek Licensi Office.txt
+2026/12/04 19:26:18 INFO  : - Path1             File is new                                 - others/RANDOM/9. REGEDIT Untuk Install W11.txt
+2026/12/04 19:26:18 INFO  : Path1:   27 changes:   13 new,    0 modified,   14 deleted
+2026/12/04 19:26:18 INFO  : Path2 checking for diffs
+2026/12/04 19:26:18 INFO  : - Path2             File changed: size (larger), time (newer)   - TEMP NOTE.txt
+2026/12/04 19:26:18 INFO  : - Path2             File was deleted                            - ZINITESTING.txt
+2026/12/04 19:26:18 INFO  : Path2:    2 changes:    0 new,    1 modified,    1 deleted
+2026/12/04 19:26:18 INFO  : (Modified:    1 newer,    0 older,    1 larger,    0 smaller)
+2026/12/04 19:26:18 INFO  : Applying changes
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/1. ANGKA 1 SAMPAI 100 UNTUK PRINT HALAMAN WORD.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/10. Cara BYPASS wifi W11.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/11. CARA FILE SHARING.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/12. Cara membuat shortcut sleep.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/13. Cara memunculkan copy as path.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/2. Cek Product Key.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/3. Menghapus dublikat data di excel.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/4. Cek Jenis Licensi.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/5. Cek Product Key.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/6. Cek SSID wifi.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/7. Perbedaan licensi RETAIL dan OEW.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/8. Cek Licensi Office.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/RANDOM/9. REGEDIT Untuk Install W11.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/1. ANGKA 1 SAMPAI 100 UNTUK PRINT HALAMAN WORD.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/10. Cara BYPASS wifi W11.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/11. CARA FILE SHARING.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/12. Cara membuat shortcut sleep.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/13. Cara memunculkan copy as path.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/2. Cek Product Key.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/3. Menghapus dublikat data di excel.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/4. Cek Jenis Licensi.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/5. Cek Product Key.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/6. Cek SSID wifi.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/7. Perbedaan licensi RETAIL dan OEW.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/8. Cek Licensi Office.txt
+2026/12/04 19:26:18 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/others/RANDOM/9. REGEDIT Untuk Install W11.txt
+2026/12/04 19:26:18 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Desktop\CATATAN\TEMP NOTE.txt
+2026/12/04 19:26:18 INFO  : - Path2             Do queued copies to                         - Path1
+2026/12/04 19:26:20 INFO  : TEMP NOTE.txt: Copied (replaced existing)
+2026/12/04 19:26:20 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/04 19:26:22 INFO  : Dokumentasi: Set directory modification time (using SetModTime)
+2026/12/04 19:26:23 INFO  : others: Set directory modification time (using SetModTime)
+2026/12/04 19:26:26 INFO  : others/RANDOM/1. ANGKA 1 SAMPAI 100 UNTUK PRINT HALAMAN WORD.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/7. Perbedaan licensi RETAIL dan OEW.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/8. Cek Licensi Office.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/4. Cek Jenis Licensi.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/13. Cara memunculkan copy as path.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/12. Cara membuat shortcut sleep.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/6. Cek SSID wifi.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/10. Cara BYPASS wifi W11.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/9. REGEDIT Untuk Install W11.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/11. CARA FILE SHARING.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/3. Menghapus dublikat data di excel.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/5. Cek Product Key.txt: Copied (new)
+2026/12/04 19:26:26 INFO  : others/RANDOM/2. Cek Product Key.txt: Copied (new)
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/6. Cek SSID wifi.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/5. Cek Product Key.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/11. CARA FILE SHARING.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/4. Cek Jenis Licensi.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/3. Menghapus dublikat data di excel.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/2. Cek Product Key.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/9. REGEDIT Untuk Install W11.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/10. Cara BYPASS wifi W11.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/8. Cek Licensi Office.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/12. Cara membuat shortcut sleep.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/1. ANGKA 1 SAMPAI 100 UNTUK PRINT HALAMAN WORD.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/13. Cara memunculkan copy as path.txt: Deleted
+2026/12/04 19:26:27 INFO  : Dokumentasi/RANDOM/7. Perbedaan licensi RETAIL dan OEW.txt: Deleted
+2026/12/04 19:26:28 INFO  : others/RANDOM: Set directory modification time (using DirSetModTime)
+2026/12/04 19:26:29 INFO  : others: Set directory modification time (using SetModTime)
+2026/12/04 19:26:29 INFO  : Dokumentasi/RANDOM: Removing directory
+2026/12/04 19:26:30 INFO  : Updating listings
+2026/12/04 19:26:30 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/04 19:26:30 INFO  : Bisync successful
+2026/12/04 19:26:30 INFO  : 
+Transferred:   	   60.669 KiB / 60.669 KiB, 100%, 20.213 KiB/s, ETA 0s
+Checks:               554 / 554, 100%, Listed 859
+Deleted:               13 (files), 1 (dirs), 10.275 KiB (freed)
+Transferred:           14 / 14, 100%
+Elapsed time:        15.6s
+

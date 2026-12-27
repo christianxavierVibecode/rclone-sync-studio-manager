@@ -1,0 +1,55 @@
+2026/12/13 18:45:16 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/13 18:45:16 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/13 18:45:16 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/13 18:45:16 INFO  : Building Path1 and Path2 listings
+2026/12/13 18:45:21 INFO  : Path1 checking for diffs
+2026/12/13 18:45:21 INFO  : - Path1             File changed: size (larger), time (newer)   - TEMP NOTE.txt
+2026/12/13 18:45:21 INFO  : - Path1             File is new                                 - Dokumentasi/2. codespace VPS Setup Commands.txt
+2026/12/13 18:45:21 INFO  : - Path1             File is new                                 - secret/google-cloud-console/christianxavier.vibecode@gmail.com-client_secret_325148463063-92dkhaedecg56tatussah5o3eevku46b.apps.googleusercontent.com.json
+2026/12/13 18:45:21 INFO  : - Path1             File is new                                 - secret/google-cloud-console/xavier.christian25@students.utdi.ac.id-client_secret_710948262767-uldmm3cfg1k4g782gd5rfkg0pbrs6908.apps.googleusercontent.com.json
+2026/12/13 18:45:21 INFO  : - Path1             File is new                                 - secret/rclone.conf
+2026/12/13 18:45:21 INFO  : Path1:    5 changes:    4 new,    1 modified,    0 deleted
+2026/12/13 18:45:21 INFO  : (Modified:    1 newer,    0 older,    1 larger,    0 smaller)
+2026/12/13 18:45:21 INFO  : Path2 checking for diffs
+2026/12/13 18:45:21 INFO  : - Path2             File is new                                 - note.txt
+2026/12/13 18:45:21 INFO  : Path2:    1 changes:    1 new,    0 modified,    0 deleted
+2026/12/13 18:45:21 INFO  : Applying changes
+2026/12/13 18:45:21 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/2. codespace VPS Setup Commands.txt
+2026/12/13 18:45:21 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/TEMP NOTE.txt
+2026/12/13 18:45:21 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/secret/google-cloud-console/christianxavier.vibecode@gmail.com-client_secret_325148463063-92dkhaedecg56tatussah5o3eevku46b.apps.googleusercontent.com.json
+2026/12/13 18:45:21 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/secret/google-cloud-console/xavier.christian25@students.utdi.ac.id-client_secret_710948262767-uldmm3cfg1k4g782gd5rfkg0pbrs6908.apps.googleusercontent.com.json
+2026/12/13 18:45:21 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/secret/rclone.conf
+2026/12/13 18:45:21 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Desktop\CATATAN\note.txt
+2026/12/13 18:45:21 INFO  : - Path2             Do queued copies to                         - Path1
+2026/12/13 18:45:22 INFO  : note.txt: Copied (new)
+2026/12/13 18:45:22 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/13 18:45:24 INFO  : Dokumentasi: Set directory modification time (using SetModTime)
+2026/12/13 18:45:25 INFO  : secret: Set directory modification time (using SetModTime)
+2026/12/13 18:45:26 INFO  : TEMP NOTE.txt: Copied (replaced existing)
+2026/12/13 18:45:27 INFO  : secret/rclone.conf: Copied (new)
+2026/12/13 18:45:29 INFO  : secret/google-cloud-console/xavier.christian25@students.utdi.ac.id-client_secret_710948262767-uldmm3cfg1k4g782gd5rfkg0pbrs6908.apps.googleusercontent.com.json: Copied (new)
+2026/12/13 18:45:29 INFO  : Dokumentasi/2. codespace VPS Setup Commands.txt: Copied (new)
+2026/12/13 18:45:29 INFO  : secret/google-cloud-console/christianxavier.vibecode@gmail.com-client_secret_325148463063-92dkhaedecg56tatussah5o3eevku46b.apps.googleusercontent.com.json: Copied (new)
+2026/12/13 18:45:30 INFO  : secret/google-cloud-console: Set directory modification time (using DirSetModTime)
+2026/12/13 18:45:31 INFO  : secret: Set directory modification time (using SetModTime)
+2026/12/13 18:45:31 INFO  : Dokumentasi: Set directory modification time (using SetModTime)
+2026/12/13 18:45:31 INFO  : Updating listings
+2026/12/13 18:45:31 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/13 18:45:31 INFO  : Bisync successful
+2026/12/13 18:45:31 INFO  : 
+Transferred:   	   82.601 KiB / 82.601 KiB, 100%, 13.767 KiB/s, ETA 0s
+Checks:               550 / 550, 100%, Listed 838
+Transferred:            6 / 6, 100%
+Elapsed time:        14.3s
+

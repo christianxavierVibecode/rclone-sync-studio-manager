@@ -1,0 +1,56 @@
+2026/12/09 09:10:56 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/09 09:10:56 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/09 09:10:56 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/09 09:10:56 INFO  : Building Path1 and Path2 listings
+2026/12/09 09:11:01 INFO  : Path1 checking for diffs
+2026/12/09 09:11:01 INFO  : - Path1             File changed: size (larger), time (newer)   - Dokumentasi/1. Rclone - Perintah Dasar.txt
+2026/12/09 09:11:01 INFO  : - Path1             File changed: size (larger), time (newer)   - TEMP NOTE.txt
+2026/12/09 09:11:01 INFO  : - Path1             File is new                                 - secret/vercel-recovery-codes-christianxavier.vibecode@gmail.com.txt
+2026/12/09 09:11:01 INFO  : Path1:    3 changes:    1 new,    2 modified,    0 deleted
+2026/12/09 09:11:01 INFO  : (Modified:    2 newer,    0 older,    2 larger,    0 smaller)
+2026/12/09 09:11:01 INFO  : Path2 checking for diffs
+2026/12/09 09:11:01 INFO  : - Path2             File changed: size (larger), time (newer)   - TEMP NOTE.txt
+2026/12/09 09:11:01 INFO  : Path2:    1 changes:    0 new,    1 modified,    0 deleted
+2026/12/09 09:11:01 INFO  : (Modified:    1 newer,    0 older,    1 larger,    0 smaller)
+2026/12/09 09:11:01 INFO  : Applying changes
+2026/12/09 09:11:01 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/1. Rclone - Perintah Dasar.txt
+2026/12/09 09:11:01 NOTICE: - WARNING           New or changed in both paths                - TEMP NOTE.txt
+2026/12/09 09:11:01 INFO  : TEMP NOTE.txt: Path1 is newer. Path1: 2026-12-08 09:30:12.8664117 +0700 +07, Path2: 2026-12-04 23:38:53.469 +0700 +07, Difference: 81h51m19.3974117s
+2026/12/09 09:11:01 INFO  : TEMP NOTE.txt: The winner is: Path1
+2026/12/09 09:11:01 NOTICE: - Path1             Not renaming Path1 copy, as it was determined the winner - C:\Users\Administrator\Desktop\CATATAN\TEMP NOTE.txt
+2026/12/09 09:11:01 NOTICE: - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/TEMP NOTE.txt
+2026/12/09 09:11:01 NOTICE: - Path2             Renaming Path2 copy                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/TEMP NOTE.txt.conflict1
+2026/12/09 09:11:03 INFO  : TEMP NOTE.txt: Moved (server-side) to: TEMP NOTE.txt.conflict1
+2026/12/09 09:11:03 NOTICE: - Path2             Queue copy to Path1                         - C:\Users\Administrator\Desktop\CATATAN\TEMP NOTE.txt.conflict1
+2026/12/09 09:11:03 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/secret/vercel-recovery-codes-christianxavier.vibecode@gmail.com.txt
+2026/12/09 09:11:03 INFO  : - Path2             Do queued copies to                         - Path1
+2026/12/09 09:11:04 INFO  : TEMP NOTE.txt.conflict1: Copied (new)
+2026/12/09 09:11:04 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/09 09:11:06 INFO  : secret: Set directory modification time (using SetModTime)
+2026/12/09 09:11:08 INFO  : TEMP NOTE.txt: Copied (new)
+2026/12/09 09:11:08 INFO  : Dokumentasi/1. Rclone - Perintah Dasar.txt: Copied (replaced existing)
+2026/12/09 09:11:09 INFO  : secret/vercel-recovery-codes-christianxavier.vibecode@gmail.com.txt: Copied (new)
+2026/12/09 09:11:09 INFO  : secret: Set directory modification time (using SetModTime)
+2026/12/09 09:11:10 INFO  : Dokumentasi: Set directory modification time (using SetModTime)
+2026/12/09 09:11:10 INFO  : Updating listings
+2026/12/09 09:11:10 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/09 09:11:10 INFO  : Bisync successful
+2026/12/09 09:11:10 INFO  : 
+Transferred:   	  184.244 KiB / 184.244 KiB, 100%, 33.437 KiB/s, ETA 0s
+Checks:               542 / 542, 100%, Listed 816
+Renamed:                1
+Transferred:            5 / 5, 100%
+Server Side Moves:      1 @ 50.496 KiB
+Elapsed time:        13.4s
+

@@ -1,0 +1,52 @@
+2026/12/04 18:14:06 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/04 18:14:06 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/04 18:14:06 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/04 18:14:06 INFO  : Building Path1 and Path2 listings
+2026/12/04 18:14:11 INFO  : Path1 checking for diffs
+2026/12/04 18:14:11 INFO  : - Path1             File changed: size (larger), time (newer)   - ZINITESTING.txt
+2026/12/04 18:14:11 INFO  : Path1:    1 changes:    0 new,    1 modified,    0 deleted
+2026/12/04 18:14:11 INFO  : (Modified:    1 newer,    0 older,    1 larger,    0 smaller)
+2026/12/04 18:14:11 INFO  : Path2 checking for diffs
+2026/12/04 18:14:11 INFO  : - Path2             File changed: size (larger), time (newer)   - ZINITESTING.txt
+2026/12/04 18:14:11 INFO  : Path2:    1 changes:    0 new,    1 modified,    0 deleted
+2026/12/04 18:14:11 INFO  : (Modified:    1 newer,    0 older,    1 larger,    0 smaller)
+2026/12/04 18:14:11 INFO  : Applying changes
+2026/12/04 18:14:11 INFO  : Checking potential conflicts...
+2026/12/04 18:14:11 ERROR : ZINITESTING.txt: md5 differ
+2026/12/04 18:14:11 NOTICE: Google drive root 'PersonalFiles/sync-CATATAN': 1 differences found
+2026/12/04 18:14:11 NOTICE: Google drive root 'PersonalFiles/sync-CATATAN': 1 errors while checking
+2026/12/04 18:14:11 INFO  : Finished checking the potential conflicts. 1 differences found
+2026/12/04 18:14:11 NOTICE: - WARNING           New or changed in both paths                - ZINITESTING.txt
+2026/12/04 18:14:11 INFO  : ZINITESTING.txt: Path2 is newer. Path1: 2026-12-04 18:13:24.9801087 +0700 +07, Path2: 2026-12-04 18:13:33.766 +0700 +07, Difference: 8.7858913s
+2026/12/04 18:14:11 INFO  : ZINITESTING.txt: The winner is: Path2
+2026/12/04 18:14:11 NOTICE: - Path1             Renaming Path1 copy                         - C:\Users\Administrator\Desktop\CATATAN\ZINITESTING.txt.conflict1
+2026/12/04 18:14:11 INFO  : ZINITESTING.txt: Moved (server-side) to: ZINITESTING.txt.conflict1
+2026/12/04 18:14:11 NOTICE: - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/ZINITESTING.txt.conflict1
+2026/12/04 18:14:11 NOTICE: - Path2             Not renaming Path2 copy, as it was determined the winner - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/ZINITESTING.txt
+2026/12/04 18:14:11 NOTICE: - Path2             Queue copy to Path1                         - C:\Users\Administrator\Desktop\CATATAN\ZINITESTING.txt
+2026/12/04 18:14:11 INFO  : - Path2             Do queued copies to                         - Path1
+2026/12/04 18:14:12 INFO  : ZINITESTING.txt: Copied (new)
+2026/12/04 18:14:12 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/04 18:14:15 INFO  : ZINITESTING.txt.conflict1: Copied (new)
+2026/12/04 18:14:15 INFO  : Updating listings
+2026/12/04 18:14:15 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/04 18:14:15 INFO  : Bisync successful
+2026/12/04 18:14:15 INFO  : 
+Transferred:   	        150 B / 150 B, 100%, 50 B/s, ETA 0s
+Checks:               543 / 543, 100%, Listed 847
+Renamed:                1
+Transferred:            3 / 3, 100%
+Server Side Moves:      1 @ 50 B
+Elapsed time:         8.9s
+

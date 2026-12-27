@@ -1,0 +1,150 @@
+2026/12/06 14:59:14 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/06 14:59:14 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/06 14:59:14 INFO  : Synching Path1 "C:\Users\Administrator\Music\" with Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/06 14:59:14 INFO  : Building Path1 and Path2 listings
+2026/12/06 14:59:15 INFO  : Path1 checking for diffs
+2026/12/06 14:59:15 INFO  : Path2 checking for diffs
+2026/12/06 14:59:15 INFO  : - Path2             File changed: time (older)                  - .thumbnails/.database_uuid
+2026/12/06 14:59:15 INFO  : - Path2             File changed: time (older)                  - .thumbnails/.nomedia
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - Aura/Legend Struct – Gozaka ｜ Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - Chill House Music/20b712da458748a68fb04040670c0f10.ini
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - remix/DJ ALIVE KREWELLA X FADED X MELODY CAMPURAN OLD BARAT SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [AYH3Q6Eu470] - Salin.mp3
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - remix/DJ BARAT TERBARU LET ME LOVE YOU X MELODY MENGKANE FULL SONG STYLE TANTE V2 ｜ KHARIS SOPAN [b6RkQdhb7kU].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 - KHARIS SOPAN [Edjm3Jj16WA].webm
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 ｜ KHARIS SOPAN [Edjm3Jj16WA].webm
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - remix/DJ NEVADA X MELODY KANE X MASHUP SUKA PADAKU CAMPURAN BARAT STYLE TANTE V2 ｜ KHARIS SOPAN.mp3
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - remix/DJ SEPI TANPA KO VOC Elga Natasya & Kkz D Blg FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [jstYuQ0K_2E].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 - KHARIS SOPAN [rcNArx0eCjI].webm
+2026/12/06 14:59:15 INFO  : - Path2             File was deleted                            - remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [rcNArx0eCjI].webm
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/01 - Ogryzek - AURA (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/02 - REVENGE ( Super Slowed ) -1HXSX,wnorg17.mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/03 - Ogryzek - EMPIRE (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/04 - Eternxlkz - SLAY! Slowed + Reverb.mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/05 - Ogryzek - GLORY (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/06 - MVSTERIOUS, hxmr, yngastrobeatz - SLAVA FUNK! (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/07 - LONOWN - AVANGARD (SLOWED).mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/08 - FUNK UNIVERSO (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/09 - MVSTERIOUS, bear bear & friends - VILLAGE FUNK!.mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/10 - Vois Sur Ton Chemin - deprezz.mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/11 - HERO! - Slowed.mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/12 - WUYS - GOAT.mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/AVANGARD (Super Slowed + Reverb) [HbuJXPbtrQw].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/Aura Farming [EXTENDED] [Y2_gApid9L4].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/MONTAGEM ALQUIMIA [CQZ-XIgyEUg].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 ｜ Most Viral Phonk Songs 2026 ｜ AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/bxkq - LUZ ROJA - Slowed (Official Audio) [UIuBtl4rz0E].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Aura/bxkq - TE CONOCÍ -  (Super Slowed) [mZuY4Hrwwms].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Mix/JAKARTA HARI INI X SERANA ｜｜ FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Mix/LAST CHILD X FOR REVENGE -- DUKA X SERANA BY FOR (PRINCE FER) [jzLN5gpR-Ac].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Mix/Last Child X For Revenge - Duka X Serana ｜ Mashup (Lirik) [J8GZdWTIlII].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Mix/[TikTok Version] Seandainya X Wish You Were Here - Vierratale ft. Neckdeep (lirik terjemahan) [I_9IgwbgkIQ].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - Mix/cincin X everything u are X where we are X about you X multo X back to friends X payphone [RghJxohzSIc].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 - KHARIS SOPAN [Edjm3Jj16WA].mp3
+2026/12/06 14:59:15 INFO  : - Path2             File is new                                 - remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 - KHARIS SOPAN [rcNArx0eCjI].mp3
+2026/12/06 14:59:15 INFO  : Path2:   37 changes:   25 new,    2 modified,   10 deleted
+2026/12/06 14:59:15 INFO  : (Modified:    0 newer,    2 older)
+2026/12/06 14:59:15 INFO  : Applying changes
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\.thumbnails/.database_uuid
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\.thumbnails/.nomedia
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/01 - Ogryzek - AURA (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/02 - REVENGE ( Super Slowed ) -1HXSX,wnorg17.mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/03 - Ogryzek - EMPIRE (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/04 - Eternxlkz - SLAY! Slowed + Reverb.mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/05 - Ogryzek - GLORY (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/06 - MVSTERIOUS, hxmr, yngastrobeatz - SLAVA FUNK! (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/07 - LONOWN - AVANGARD (SLOWED).mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/08 - FUNK UNIVERSO (Slowed).mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/09 - MVSTERIOUS, bear bear & friends - VILLAGE FUNK!.mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/10 - Vois Sur Ton Chemin - deprezz.mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/11 - HERO! - Slowed.mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/12 - WUYS - GOAT.mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/AVANGARD (Super Slowed + Reverb) [HbuJXPbtrQw].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/Aura Farming [EXTENDED] [Y2_gApid9L4].mp3
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\Aura/Legend Struct – Gozaka ｜ Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/MONTAGEM ALQUIMIA [CQZ-XIgyEUg].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 ｜ Most Viral Phonk Songs 2026 ｜ AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/bxkq - LUZ ROJA - Slowed (Official Audio) [UIuBtl4rz0E].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/bxkq - TE CONOCÍ -  (Super Slowed) [mZuY4Hrwwms].mp3
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\Chill House Music/20b712da458748a68fb04040670c0f10.ini
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Mix/JAKARTA HARI INI X SERANA ｜｜ FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Mix/LAST CHILD X FOR REVENGE -- DUKA X SERANA BY FOR (PRINCE FER) [jzLN5gpR-Ac].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Mix/Last Child X For Revenge - Duka X Serana ｜ Mashup (Lirik) [J8GZdWTIlII].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Mix/[TikTok Version] Seandainya X Wish You Were Here - Vierratale ft. Neckdeep (lirik terjemahan) [I_9IgwbgkIQ].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Mix/cincin X everything u are X where we are X about you X multo X back to friends X payphone [RghJxohzSIc].mp3
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\remix/DJ ALIVE KREWELLA X FADED X MELODY CAMPURAN OLD BARAT SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [AYH3Q6Eu470] - Salin.mp3
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\remix/DJ BARAT TERBARU LET ME LOVE YOU X MELODY MENGKANE FULL SONG STYLE TANTE V2 ｜ KHARIS SOPAN [b6RkQdhb7kU].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 - KHARIS SOPAN [Edjm3Jj16WA].mp3
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 - KHARIS SOPAN [Edjm3Jj16WA].webm
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 ｜ KHARIS SOPAN [Edjm3Jj16WA].webm
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\remix/DJ NEVADA X MELODY KANE X MASHUP SUKA PADAKU CAMPURAN BARAT STYLE TANTE V2 ｜ KHARIS SOPAN.mp3
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\remix/DJ SEPI TANPA KO VOC Elga Natasya & Kkz D Blg FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [jstYuQ0K_2E].mp3
+2026/12/06 14:59:15 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 - KHARIS SOPAN [rcNArx0eCjI].mp3
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 - KHARIS SOPAN [rcNArx0eCjI].webm
+2026/12/06 14:59:15 INFO  : - Path1             Queue delete                                - C:\Users\Administrator\Music\remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [rcNArx0eCjI].webm
+2026/12/06 14:59:15 INFO  : - Path2             Do queued copies to                         - Path1
+2026/12/06 14:59:17 INFO  : .thumbnails: Set directory modification time (using SetModTime)
+2026/12/06 14:59:17 INFO  : Aura: Set directory modification time (using SetModTime)
+2026/12/06 14:59:17 INFO  : Chill House Music: Set directory modification time (using SetModTime)
+2026/12/06 14:59:17 INFO  : remix: Set directory modification time (using SetModTime)
+2026/12/06 14:59:17 INFO  : .thumbnails/.nomedia: Updated modification time in destination
+2026/12/06 14:59:21 INFO  : Aura/03 - Ogryzek - EMPIRE (Slowed).mp3: Copied (new)
+2026/12/06 14:59:22 INFO  : Aura/08 - FUNK UNIVERSO (Slowed).mp3: Copied (new)
+2026/12/06 14:59:23 INFO  : Aura/09 - MVSTERIOUS, bear bear & friends - VILLAGE FUNK!.mp3: Copied (new)
+2026/12/06 14:59:26 INFO  : Aura/01 - Ogryzek - AURA (Slowed).mp3: Copied (new)
+2026/12/06 14:59:26 INFO  : Aura/bxkq - LUZ ROJA - Slowed (Official Audio) [UIuBtl4rz0E].mp3: Copied (new)
+2026/12/06 14:59:27 INFO  : Aura/Aura Farming [EXTENDED] [Y2_gApid9L4].mp3: Copied (new)
+2026/12/06 14:59:29 INFO  : Aura/04 - Eternxlkz - SLAY! Slowed + Reverb.mp3: Copied (new)
+2026/12/06 14:59:29 INFO  : Aura/bxkq - TE CONOCÍ -  (Super Slowed) [mZuY4Hrwwms].mp3: Copied (new)
+2026/12/06 14:59:29 INFO  : .thumbnails/.database_uuid: Copied (replaced existing)
+2026/12/06 14:59:29 INFO  : Aura/AVANGARD (Super Slowed + Reverb) [HbuJXPbtrQw].mp3: Copied (new)
+2026/12/06 14:59:29 INFO  : Aura/05 - Ogryzek - GLORY (Slowed).mp3: Copied (new)
+2026/12/06 14:59:29 INFO  : Aura/10 - Vois Sur Ton Chemin - deprezz.mp3: Copied (new)
+2026/12/06 14:59:29 INFO  : Mix/cincin X everything u are X where we are X about you X multo X back to friends X payphone [RghJxohzSIc].mp3: Copied (new)
+2026/12/06 14:59:30 INFO  : Aura/02 - REVENGE ( Super Slowed ) -1HXSX,wnorg17.mp3: Copied (new)
+2026/12/06 14:59:30 INFO  : Aura/06 - MVSTERIOUS, hxmr, yngastrobeatz - SLAVA FUNK! (Slowed).mp3: Copied (new)
+2026/12/06 14:59:30 INFO  : Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 ｜ Most Viral Phonk Songs 2026 ｜ AURA FARMING PHONK [mbSp4gsKaU0].mp3: Copied (new)
+2026/12/06 14:59:30 INFO  : Mix/JAKARTA HARI INI X SERANA ｜｜ FOR REVENGE - LIRIK [vxuds2i657o].mp3: Copied (new)
+2026/12/06 14:59:31 INFO  : Aura/11 - HERO! - Slowed.mp3: Copied (new)
+2026/12/06 14:59:31 INFO  : Aura/12 - WUYS - GOAT.mp3: Copied (new)
+2026/12/06 14:59:33 INFO  : Aura/MONTAGEM ALQUIMIA [CQZ-XIgyEUg].mp3: Copied (new)
+2026/12/06 14:59:33 INFO  : remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 - KHARIS SOPAN [Edjm3Jj16WA].mp3: Copied (new)
+2026/12/06 14:59:33 INFO  : Aura/07 - LONOWN - AVANGARD (SLOWED).mp3: Copied (new)
+2026/12/06 14:59:34 INFO  : remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 - KHARIS SOPAN [rcNArx0eCjI].mp3: Copied (new)
+2026/12/06 14:59:34 INFO  : Mix/LAST CHILD X FOR REVENGE -- DUKA X SERANA BY FOR (PRINCE FER) [jzLN5gpR-Ac].mp3: Copied (new)
+2026/12/06 14:59:35 INFO  : Mix/[TikTok Version] Seandainya X Wish You Were Here - Vierratale ft. Neckdeep (lirik terjemahan) [I_9IgwbgkIQ].mp3: Copied (new)
+2026/12/06 14:59:35 INFO  : Mix/Last Child X For Revenge - Duka X Serana ｜ Mashup (Lirik) [J8GZdWTIlII].mp3: Copied (new)
+2026/12/06 14:59:35 INFO  : Aura/Legend Struct – Gozaka ｜ Space Edit (Official Music Video) [tLyoHbnWXJU].mp3: Deleted
+2026/12/06 14:59:35 INFO  : remix/DJ BARAT TERBARU LET ME LOVE YOU X MELODY MENGKANE FULL SONG STYLE TANTE V2 ｜ KHARIS SOPAN [b6RkQdhb7kU].mp3: Deleted
+2026/12/06 14:59:35 INFO  : Chill House Music/20b712da458748a68fb04040670c0f10.ini: Deleted
+2026/12/06 14:59:35 INFO  : remix/DJ NEVADA X MELODY KANE X MASHUP SUKA PADAKU CAMPURAN BARAT STYLE TANTE V2 ｜ KHARIS SOPAN.mp3: Deleted
+2026/12/06 14:59:35 INFO  : remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 - KHARIS SOPAN [rcNArx0eCjI].webm: Deleted
+2026/12/06 14:59:35 INFO  : remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 - KHARIS SOPAN [Edjm3Jj16WA].webm: Deleted
+2026/12/06 14:59:35 INFO  : remix/DJ SEPI TANPA KO VOC Elga Natasya & Kkz D Blg FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [jstYuQ0K_2E].mp3: Deleted
+2026/12/06 14:59:35 INFO  : remix/DJ ALIVE KREWELLA X FADED X MELODY CAMPURAN OLD BARAT SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [AYH3Q6Eu470] - Salin.mp3: Deleted
+2026/12/06 14:59:35 INFO  : remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 ｜ KHARIS SOPAN [Edjm3Jj16WA].webm: Deleted
+2026/12/06 14:59:35 INFO  : remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [rcNArx0eCjI].webm: Deleted
+2026/12/06 14:59:35 INFO  : remix: Set directory modification time (using SetModTime)
+2026/12/06 14:59:35 INFO  : .thumbnails: Set directory modification time (using SetModTime)
+2026/12/06 14:59:35 INFO  : Mix: Set directory modification time (using DirSetModTime)
+2026/12/06 14:59:35 INFO  : Aura: Set directory modification time (using SetModTime)
+2026/12/06 14:59:35 INFO  : Updating listings
+2026/12/06 14:59:35 INFO  : Validating listings for Path1 "C:\Users\Administrator\Music\" vs Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/06 14:59:35 INFO  : Bisync successful
+2026/12/06 14:59:35 INFO  : 
+Transferred:   	   74.905 MiB / 74.905 MiB, 100%, 3.965 MiB/s, ETA 0s
+Checks:               973 / 973, 100%, Listed 1905
+Deleted:               10 (files), 0 (dirs), 55.972 MiB (freed)
+Transferred:           26 / 26, 100%
+Elapsed time:        21.8s
+

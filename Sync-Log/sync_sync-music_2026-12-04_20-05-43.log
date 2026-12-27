@@ -1,0 +1,41 @@
+2026/12/04 20:05:45 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/04 20:05:45 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/04 20:05:45 INFO  : Synching Path1 "C:\Users\Administrator\Music\" with Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/04 20:05:45 INFO  : Building Path1 and Path2 listings
+2026/12/04 20:05:47 INFO  : Path1 checking for diffs
+2026/12/04 20:05:47 INFO  : - Path1             File was deleted                            - English Mix/guilty as sin x about you || taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/04 20:05:47 INFO  : - Path1             File was deleted                            - English Mix/guilty as sin x about you ｜｜ taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/04 20:05:47 INFO  : - Path1             File is new                                 - English Mix/guilty as sin x about you - taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/04 20:05:47 INFO  : Path1:    3 changes:    1 new,    0 modified,    2 deleted
+2026/12/04 20:05:47 INFO  : Path2 checking for diffs
+2026/12/04 20:05:47 INFO  : Applying changes
+2026/12/04 20:05:47 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/guilty as sin x about you - taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/04 20:05:47 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/guilty as sin x about you || taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/04 20:05:47 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/English Mix/guilty as sin x about you ｜｜ taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/04 20:05:47 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/04 20:05:48 INFO  : English Mix: Set directory modification time (using SetModTime)
+2026/12/04 20:05:52 INFO  : English Mix/guilty as sin x about you - taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm: Copied (new)
+2026/12/04 20:05:53 INFO  : English Mix/guilty as sin x about you ｜｜ taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm: Deleted
+2026/12/04 20:05:53 INFO  : English Mix/guilty as sin x about you || taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm: Deleted
+2026/12/04 20:05:54 INFO  : English Mix: Set directory modification time (using SetModTime)
+2026/12/04 20:05:54 INFO  : Updating listings
+2026/12/04 20:05:54 INFO  : Validating listings for Path1 "C:\Users\Administrator\Music\" vs Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/04 20:05:54 INFO  : Bisync successful
+2026/12/04 20:05:54 INFO  : 
+Transferred:   	    8.460 MiB / 8.460 MiB, 100%, 2.115 MiB/s, ETA 0s
+Checks:               915 / 915, 100%, Listed 984
+Deleted:                2 (files), 0 (dirs), 16.920 MiB (freed)
+Transferred:            1 / 1, 100%
+Elapsed time:         8.7s
+

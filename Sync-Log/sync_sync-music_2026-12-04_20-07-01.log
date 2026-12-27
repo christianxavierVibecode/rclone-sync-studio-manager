@@ -1,0 +1,41 @@
+2026/12/04 20:07:02 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/04 20:07:02 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/04 20:07:02 INFO  : Synching Path1 "C:\Users\Administrator\Music\" with Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/04 20:07:02 INFO  : Building Path1 and Path2 listings
+2026/12/04 20:07:04 INFO  : Path1 checking for diffs
+2026/12/04 20:07:04 INFO  : - Path1             File was deleted                            - Aura/Legend Struct – Gozaka | Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/04 20:07:04 INFO  : - Path1             File was deleted                            - Aura/Legend Struct – Gozaka ｜ Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/04 20:07:04 INFO  : - Path1             File is new                                 - Aura/Legend Struct – Gozaka - Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/04 20:07:04 INFO  : Path1:    3 changes:    1 new,    0 modified,    2 deleted
+2026/12/04 20:07:04 INFO  : Path2 checking for diffs
+2026/12/04 20:07:04 INFO  : Applying changes
+2026/12/04 20:07:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/Legend Struct – Gozaka - Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/04 20:07:04 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/Legend Struct – Gozaka | Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/04 20:07:04 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Aura/Legend Struct – Gozaka ｜ Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/04 20:07:04 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/04 20:07:05 INFO  : Aura: Set directory modification time (using SetModTime)
+2026/12/04 20:07:08 INFO  : Aura/Legend Struct – Gozaka - Space Edit (Official Music Video) [tLyoHbnWXJU].mp3: Copied (new)
+2026/12/04 20:07:09 INFO  : Aura/Legend Struct – Gozaka | Space Edit (Official Music Video) [tLyoHbnWXJU].mp3: Deleted
+2026/12/04 20:07:09 INFO  : Aura/Legend Struct – Gozaka ｜ Space Edit (Official Music Video) [tLyoHbnWXJU].mp3: Deleted
+2026/12/04 20:07:10 INFO  : Aura: Set directory modification time (using SetModTime)
+2026/12/04 20:07:10 INFO  : Updating listings
+2026/12/04 20:07:10 INFO  : Validating listings for Path1 "C:\Users\Administrator\Music\" vs Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/04 20:07:10 INFO  : Bisync successful
+2026/12/04 20:07:10 INFO  : 
+Transferred:   	    1.871 MiB / 1.871 MiB, 100%, 957.772 KiB/s, ETA 0s
+Checks:               913 / 913, 100%, Listed 948
+Deleted:                2 (files), 0 (dirs), 3.741 MiB (freed)
+Transferred:            1 / 1, 100%
+Elapsed time:         7.1s
+

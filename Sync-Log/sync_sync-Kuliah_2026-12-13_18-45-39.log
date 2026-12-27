@@ -1,0 +1,26 @@
+2026/12/13 18:45:42 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/13 18:45:42 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/13 18:45:42 INFO  : Synching Path1 "C:\CostumFiles\KULIAH\" with Path2 "GDrive-xavier-student{OgfZc}:UTDI/KULIAH/"
+2026/12/13 18:45:42 INFO  : Building Path1 and Path2 listings
+2026/12/13 18:46:13 INFO  : Path1 checking for diffs
+2026/12/13 18:46:13 INFO  : Path2 checking for diffs
+2026/12/13 18:46:13 INFO  : No changes found
+2026/12/13 18:46:13 INFO  : Updating listings
+2026/12/13 18:46:13 INFO  : Validating listings for Path1 "C:\CostumFiles\KULIAH\" vs Path2 "GDrive-xavier-student{OgfZc}:UTDI/KULIAH/"
+2026/12/13 18:46:13 INFO  : Bisync successful
+2026/12/13 18:46:13 INFO  : 
+Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Checks:             13164 / 13164, 100%, Listed 16979
+Elapsed time:        30.9s
+

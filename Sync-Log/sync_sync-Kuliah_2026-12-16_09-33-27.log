@@ -1,0 +1,54 @@
+2026/12/16 09:33:29 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/16 09:33:29 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/16 09:33:29 INFO  : Synching Path1 "C:\CostumFiles\KULIAH\" with Path2 "GDrive-xavier-student{OgfZc}:UTDI/KULIAH/"
+2026/12/16 09:33:29 INFO  : Building Path1 and Path2 listings
+2026/12/16 09:34:03 INFO  : Path1 checking for diffs
+2026/12/16 09:34:03 INFO  : - Path1             File is new                                 - Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 12/INNER CLASS.pptx
+2026/12/16 09:34:03 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Lap12_255410048_Xavier Christian Rihi.docx
+2026/12/16 09:34:03 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Lap12_255410048_Xavier_Christian_Rihi.docx
+2026/12/16 09:34:03 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Lap12_255410048_Xavier_Christian_Rihi.pdf
+2026/12/16 09:34:03 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Modul 12 - Hardhat Blockchain.pdf
+2026/12/16 09:34:03 INFO  : - Path1             File is new                                 - Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Untitled.png
+2026/12/16 09:34:03 INFO  : Path1:    6 changes:    6 new,    0 modified,    0 deleted
+2026/12/16 09:34:03 INFO  : Path2 checking for diffs
+2026/12/16 09:34:03 INFO  : Applying changes
+2026/12/16 09:34:03 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 12/INNER CLASS.pptx
+2026/12/16 09:34:03 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Lap12_255410048_Xavier Christian Rihi.docx
+2026/12/16 09:34:03 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Lap12_255410048_Xavier_Christian_Rihi.docx
+2026/12/16 09:34:03 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Lap12_255410048_Xavier_Christian_Rihi.pdf
+2026/12/16 09:34:03 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Modul 12 - Hardhat Blockchain.pdf
+2026/12/16 09:34:03 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Untitled.png
+2026/12/16 09:34:03 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/16 09:34:05 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/12/16 09:34:06 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI: Set directory modification time (using SetModTime)
+2026/12/16 09:34:10 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Modul 12 - Hardhat Blockchain.pdf: Copied (new)
+2026/12/16 09:34:11 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 12/INNER CLASS.pptx: Copied (new)
+2026/12/16 09:34:11 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Lap12_255410048_Xavier_Christian_Rihi.docx: Copied (new)
+2026/12/16 09:34:11 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Untitled.png: Copied (new)
+2026/12/16 09:34:11 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Lap12_255410048_Xavier Christian Rihi.docx: Copied (new)
+2026/12/16 09:34:12 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12/Lap12_255410048_Xavier_Christian_Rihi.pdf: Copied (new)
+2026/12/16 09:34:12 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI/Pertemuan 12: Set directory modification time (using DirSetModTime)
+2026/12/16 09:34:12 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN/PERTEMUAN 12: Set directory modification time (using DirSetModTime)
+2026/12/16 09:34:13 INFO  : Semester 3/6. PRAKTIKUM SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI: Set directory modification time (using SetModTime)
+2026/12/16 09:34:13 INFO  : Semester 3/3. PARADIGMA PEMOGRAMAN: Set directory modification time (using SetModTime)
+2026/12/16 09:34:14 INFO  : Semester 3: Set directory modification time (using SetModTime)
+2026/12/16 09:34:14 INFO  : Updating listings
+2026/12/16 09:34:14 INFO  : Validating listings for Path1 "C:\CostumFiles\KULIAH\" vs Path2 "GDrive-xavier-student{OgfZc}:UTDI/KULIAH/"
+2026/12/16 09:34:14 INFO  : Bisync successful
+2026/12/16 09:34:14 INFO  : 
+Transferred:   	    5.449 MiB / 5.449 MiB, 100%, 1.090 MiB/s, ETA 0s
+Checks:             13170 / 13170, 100%, Listed 17112
+Transferred:            6 / 6, 100%
+Elapsed time:        45.3s
+

@@ -1,0 +1,37 @@
+2026/12/13 18:47:08 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/13 18:47:08 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/13 18:47:08 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/13 18:47:08 INFO  : Building Path1 and Path2 listings
+2026/12/13 18:47:12 INFO  : Path1 checking for diffs
+2026/12/13 18:47:12 INFO  : - Path1             File changed: size (larger), time (newer)   - TEMP NOTE.txt
+2026/12/13 18:47:12 INFO  : - Path1             File was deleted                            - TEMP NOTE.txt.conflict1
+2026/12/13 18:47:12 INFO  : Path1:    2 changes:    0 new,    1 modified,    1 deleted
+2026/12/13 18:47:12 INFO  : (Modified:    1 newer,    0 older,    1 larger,    0 smaller)
+2026/12/13 18:47:12 INFO  : Path2 checking for diffs
+2026/12/13 18:47:12 INFO  : Applying changes
+2026/12/13 18:47:12 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/TEMP NOTE.txt
+2026/12/13 18:47:12 INFO  : - Path2             Queue delete                                - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/TEMP NOTE.txt.conflict1
+2026/12/13 18:47:12 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/13 18:47:14 INFO  : TEMP NOTE.txt: Copied (replaced existing)
+2026/12/13 18:47:15 INFO  : TEMP NOTE.txt.conflict1: Deleted
+2026/12/13 18:47:15 INFO  : Updating listings
+2026/12/13 18:47:15 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/13 18:47:15 INFO  : Bisync successful
+2026/12/13 18:47:15 INFO  : 
+Transferred:   	   78.997 KiB / 78.997 KiB, 100%, 39.457 KiB/s, ETA 0s
+Checks:               555 / 555, 100%, Listed 791
+Deleted:                1 (files), 0 (dirs), 50.496 KiB (freed)
+Transferred:            1 / 1, 100%
+Elapsed time:         7.2s
+

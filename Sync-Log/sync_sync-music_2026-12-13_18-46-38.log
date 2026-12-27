@@ -1,0 +1,69 @@
+2026/12/13 18:46:40 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/13 18:46:40 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/13 18:46:40 INFO  : Synching Path1 "C:\Users\Administrator\Music\" with Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/13 18:46:40 INFO  : Building Path1 and Path2 listings
+2026/12/13 18:46:41 INFO  : Path1 checking for diffs
+2026/12/13 18:46:41 INFO  : - Path1             File was deleted                            - Sentak/list.txt
+2026/12/13 18:46:41 INFO  : - Path1             File is new                                 - Sentak/BETA GAYA GAYA_PARTY SENTAK 🌴 RIZAL NHARCKY 2026.mp3
+2026/12/13 18:46:41 INFO  : Path1:    2 changes:    1 new,    0 modified,    1 deleted
+2026/12/13 18:46:41 INFO  : Path2 checking for diffs
+2026/12/13 18:46:41 INFO  : - Path2             File changed: time (newer)                  - .thumbnails/.database_uuid
+2026/12/13 18:46:41 INFO  : - Path2             File changed: time (newer)                  - .thumbnails/.nomedia
+2026/12/13 18:46:41 INFO  : - Path2             File was deleted                            - Sentak/list.txt
+2026/12/13 18:46:41 INFO  : - Path2             File is new                                 - Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 | Most Viral Phonk Songs 2026 | AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/13 18:46:41 INFO  : - Path2             File is new                                 - Chill House Music/20b712da458748a68fb04040670c0f10.ini
+2026/12/13 18:46:41 INFO  : - Path2             File is new                                 - English Mix/guilty as sin x about you || taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/13 18:46:41 INFO  : - Path2             File is new                                 - Mix/JAKARTA HARI INI X SERANA || FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/13 18:46:41 INFO  : - Path2             File is new                                 - Mix/Last Child X For Revenge - Duka X Serana | Mashup (Lirik) [J8GZdWTIlII].mp3
+2026/12/13 18:46:41 INFO  : - Path2             File is new                                 - au_uu_SzH34yR2.mp3
+2026/12/13 18:46:41 INFO  : Path2:    9 changes:    6 new,    2 modified,    1 deleted
+2026/12/13 18:46:41 INFO  : (Modified:    2 newer,    0 older)
+2026/12/13 18:46:41 INFO  : Applying changes
+2026/12/13 18:46:41 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/Sentak/BETA GAYA GAYA_PARTY SENTAK 🌴 RIZAL NHARCKY 2026.mp3
+2026/12/13 18:46:41 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\.thumbnails/.database_uuid
+2026/12/13 18:46:41 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\.thumbnails/.nomedia
+2026/12/13 18:46:41 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 | Most Viral Phonk Songs 2026 | AURA FARMING PHONK [mbSp4gsKaU0].mp3
+2026/12/13 18:46:41 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Chill House Music/20b712da458748a68fb04040670c0f10.ini
+2026/12/13 18:46:41 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\English Mix/guilty as sin x about you || taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/13 18:46:41 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Mix/JAKARTA HARI INI X SERANA || FOR REVENGE - LIRIK [vxuds2i657o].mp3
+2026/12/13 18:46:41 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Mix/Last Child X For Revenge - Duka X Serana | Mashup (Lirik) [J8GZdWTIlII].mp3
+2026/12/13 18:46:41 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\au_uu_SzH34yR2.mp3
+2026/12/13 18:46:41 INFO  : - Path2             Do queued copies to                         - Path1
+2026/12/13 18:46:42 INFO  : Chill House Music: Set directory modification time (using SetModTime)
+2026/12/13 18:46:42 INFO  : .thumbnails/.nomedia: Updated modification time in destination
+2026/12/13 18:46:43 INFO  : au_uu_SzH34yR2.mp3: Copied (new)
+2026/12/13 18:46:43 INFO  : Chill House Music/20b712da458748a68fb04040670c0f10.ini: Copied (new)
+2026/12/13 18:46:44 INFO  : .thumbnails/.database_uuid: Copied (replaced existing)
+2026/12/13 18:46:45 INFO  : Aura/REVENGE ( Super Slowed ) -1HXSX,wnorg17 | Most Viral Phonk Songs 2026 | AURA FARMING PHONK [mbSp4gsKaU0].mp3: Copied (new)
+2026/12/13 18:46:47 INFO  : Mix/Last Child X For Revenge - Duka X Serana | Mashup (Lirik) [J8GZdWTIlII].mp3: Copied (new)
+2026/12/13 18:46:51 INFO  : Mix/JAKARTA HARI INI X SERANA || FOR REVENGE - LIRIK [vxuds2i657o].mp3: Copied (new)
+2026/12/13 18:46:52 INFO  : English Mix/guilty as sin x about you || taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm: Copied (new)
+2026/12/13 18:46:52 INFO  : Chill House Music: Set directory modification time (using SetModTime)
+2026/12/13 18:46:52 INFO  : Aura: Set directory modification time (using SetModTime)
+2026/12/13 18:46:52 INFO  : English Mix: Set directory modification time (using SetModTime)
+2026/12/13 18:46:52 INFO  : Mix: Set directory modification time (using SetModTime)
+2026/12/13 18:46:52 INFO  : .thumbnails: Set directory modification time (using SetModTime)
+2026/12/13 18:46:52 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/13 18:46:54 INFO  : Sentak: Set directory modification time (using SetModTime)
+2026/12/13 18:46:59 INFO  : Sentak/BETA GAYA GAYA_PARTY SENTAK 🌴 RIZAL NHARCKY 2026.mp3: Copied (new)
+2026/12/13 18:47:00 INFO  : Sentak: Set directory modification time (using SetModTime)
+2026/12/13 18:47:00 INFO  : Updating listings
+2026/12/13 18:47:00 INFO  : Validating listings for Path1 "C:\Users\Administrator\Music\" vs Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/13 18:47:00 INFO  : Bisync successful
+2026/12/13 18:47:00 INFO  : 
+Transferred:   	   27.828 MiB / 27.828 MiB, 100%, 2.141 MiB/s, ETA 0s
+Checks:              1009 / 1009, 100%, Listed 2014
+Transferred:            8 / 8, 100%
+Elapsed time:        20.0s
+

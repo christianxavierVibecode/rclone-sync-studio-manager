@@ -1,0 +1,1303 @@
+2026/12/11 18:49:05 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/11 18:49:05 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/11 18:49:05 INFO  : Synching Path1 "C:\CostumFiles\KULIAH\" with Path2 "GDrive-xavier-student{OgfZc}:UTDI/KULIAH/"
+2026/12/11 18:49:05 INFO  : Building Path1 and Path2 listings
+2026/12/11 18:49:32 INFO  : Path1 checking for diffs
+2026/12/11 18:49:32 INFO  : - Path1             File changed: size (smaller), time (newer)  - Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR/PRAKTIKUM MODUL 8 & 9/MODUL 9/SOURCE CODE JAVA/modul9_PRAKTIK_03.java
+2026/12/11 18:49:32 INFO  : - Path1             File changed: size (smaller), time (newer)  - Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR/PRAKTIKUM MODUL 8 & 9/MODUL 9/SOURCE CODE JAVA/modul9_PRAKTIK_04.java
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/COMMIT_EDITMSG
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/HEAD
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/config
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/description
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/gk/config
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/applypatch-msg.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/commit-msg.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/fsmonitor-watchman.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/post-update.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/pre-applypatch.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/pre-commit.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/pre-merge-commit.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/pre-push.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/pre-rebase.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/pre-receive.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/prepare-commit-msg.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/push-to-checkout.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/sendemail-validate.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/hooks/update.sample
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/index
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/info/exclude
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/logs/HEAD
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/logs/refs/heads/main
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/logs/refs/remotes/origin/main
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/00/4df9fa4a1d87fd93d460b600014df482b7d221
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/00/8205ba89e1caccfa5aa407c406fa5e55a25655
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/00/a2671143eb28be419d400d8f7961c6d048f86c
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/01/d0fc2a17b2659d6510bb549f2351c9820056a1
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/03/ae6ccec691b7c35a58312afa99c0d08d88892e
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/0a/3add03ddd4681f9e39d61f2e2ae73335026e65
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/0a/a8b8e90452a1f01c5f5491135920a9e02c0a07
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/0c/72bdc6000f775f35df0fc1fa4a1b43745fe6c5
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/0e/274d4bd8a9582900a229eaf8b763d8905cf407
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/0e/53c5ca58a3deb248c31fd0a1f68b6012e438e1
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/10/e755da65d2645067c7b11f2e9c02dc7cfac00f
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/10/f8042b9eed9300966118c422fc6b303cd116cb
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/12/658b332ebff4881ea1871741185fe77dec9da6
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/17/35694ad075ca9176b9066cab12a57395d66754
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/17/56da5e5bbda1368f976e7e4a84e993abeb2f4b
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/1c/3d46c3098ede6157c12447d8bc731ef1851d6c
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/1c/bb68b2c29b9e6082e73ff668f3054ae273f3f7
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/1d/4c444f1edc8e89da074a1df824a5926c559419
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/1d/a0bfaff6b0aa62fdf4a7e337182fc9bf4dc96d
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/1e/caac4a4024fa0b1df0077d06712b1fe69b9885
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/1f/ffec7030846a72240911fe3c1c59024325f598
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/20/4e489c53e29c96c7af0580edefbf8910e44b4a
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/20/76bd0ac2a4279c2f20b94be4ffc454466a4a40
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/25/eebd000fa9c9858e7c59c2f84fc31b4157cccf
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/26/8765b530a0838f0f19fab96194af945e26f269
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/26/96a6053c2ef7307dcb09e3b018a925bc48c102
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/26/aa89b5cef198959ebf2a7ddc55690f5deb38b9
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/29/dfefcedcbb77899ce5953a264be4900e1bbe86
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/2b/64666124ae4571ca3a690cbfc5eb76f3aedd67
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/2c/544b7e26a684564fd885d2a72c1472f3f0a26d
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/2d/8db61b2c0c142d2dee448cdf1a466be9c5f61a
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/32/64361366daef7eee652fb4cf0a1cc4a718ef46
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/34/4aa562b981c00b0481f44309dacaa3ebbbf7b9
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/34/68f229caf5582708d00159e370f941e541054e
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/35/ea64153d2bdb689c38276ffb545385b451f7a5
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/38/d525adaffe89e2319f9334d47d7a41a4cd4049
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/3a/f5957e547e44b90bf965fd48604a46c29b6951
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/41/60dc6e63ee6893bbf53476f3489fa319569bea
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/42/7c177be27323e4ae9dbc8c171e5c56b86a6523
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/42/b74f12ecd48641b63f486e008736fd8f61ba95
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/42/c280bc2901228ee471b1bb6c96c322d19f4897
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/43/78088afaeb893a5a0491375129afc1e44a0047
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/46/35aad2209f38637c6138b01f96da8efcc117eb
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/48/58a9fe8d229d8d98f88755edc54703d7dd7586
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/4c/24479fba7bb9cc0437ef80f55ef614b5814862
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/4d/56e4e519162554e88ad66fb8015ea133011840
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/53/b6baa04df5bff73c0b1c8c6b92a3025d576d54
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/54/0a98d4aad2390f4375b98d6c262e9f4f7584ce
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/54/96a72919c59fc6203100fa37954bce0e07309a
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/55/942274adae9e32d88b701b9cc45d9d77dc6c47
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/56/0fc414478f651fb187f9367ff6721de97d20a4
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/58/96ede4ecafe82080a187fae00db3f43eca4baf
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/59/2875014892cd68387b6528e4a8791287f36db7
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/59/291145901d500b0fddb2215ad63f79a96e13df
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/59/70f0c0f9a25acc9205e7fa17595adbe98230e8
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/59/7a93777d01393d95916ec1ddfdf514ba8fad4b
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/5a/1fc4d86546547e3f623d3ab9d49f84ecc737df
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/5b/85405900d4a162a574a303184c960133e0313f
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/5d/1a37b3d7e12f6d019813283213a2d5d4512b7d
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/5d/6ab6e6b3efbe1653f0abfb9c2ab87aee27e534
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/5e/c15285ab071167865bd41229f0616e2ad50b13
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/64/11d7f84b835a9cd21fcb7881d59dc04752a873
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/68/c3bc038f80c09203045ff6c029253968c6aa6c
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/6a/a4309f59eea4a82edafe98285645a63334189a
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/6a/aaa36d31372854ff68608aa226536b900f46d9
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/6e/35ffe200a32579ecc80232ac2137a3694af37f
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/6e/a9dc7651e772e3b6ceb628401e95d901862654
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/71/16a08a363d27a847c42332695d46b064b3195b
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/71/6089515d178416b59819df3886d3af2e6bccc8
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/73/1eb2f82672313780d74985bd368aad8c56c4a9
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/7b/563f679a680162f1c59de4c818fc20477896ed
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/7b/6070557c8f15bbc0b6526bad58feb8867f485b
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/7c/261c9a58f9ece74eab083b414230b97dfd0bed
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/7d/396d19d8454cde25d4327fcecfba3559dad8bd
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/7f/1072db97a87edfe66219a120b2ddadf9f4c0c0
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/80/239dd67c67f9a7a126cb46de8bd607c71c8d34
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/80/5c46ecc14cdcd75478401f43bcfb896d102bd8
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/83/c22c9773ada856b3759b6cf06ab407c216fd68
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/84/7b0257a6e0b4c85f5bc5e6fc9d045780384f0a
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/85/4a6943bb4d8cac4d1b87c2c9d375688cce4484
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/86/1b0a32d485a96209cdeb80c9a69313e747c642
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/89/93521acccd789201c148383f7ef2e70991346d
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/8b/6c9dc301e781a46c1c2113c18185b4067ba3ac
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/8b/7a37efb36bd5d11ec6181a60de10ce4d1a9812
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/8b/8860629a5020b2d73b09bc66f5a4859476990a
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/8e/0093dbdc1d50dba4ebb1a55ceb9005d8b6d39b
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/94/eab9c38125b2afe05bed602ec41a36c12995cd
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/95/07ebfe7df0baa75036fb9b91246f2f15abb4d6
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/95/f69f60bcc2ffd860b5b2399ef354d76501b4bb
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/99/9174be6c1c422bda2f28dbf68b0912bda14b52
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/a1/1a29a975e546fa3d0fad2d959108d07f40850f
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/a1/c1ce153ae18150f18c959b6d82264d39f26549
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/a4/d5ef6fa28cf3f1877fb473ddf19aa463101345
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/a5/d7d0a5f05f2b6dc9479ae1ed1dad571bd21082
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/a7/65a9d1a3cbe7ea76fa49f7ec03684f0825e9fe
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/a8/188fbe2aa7e8ee89283422ff7cb7eb51f8f429
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/aa/42cb92fcbc32922ac7817d7667d4ab5fc52131
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/aa/4ada4e41f7923843accaf33a020c477b28a480
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/ab/097ff1ba44c7ac8b73c8a3986d9e0284995e07
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/ae/b75472f6c630f4c4fac4c793a234089dbab3e6
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/af/293fadc08d1eb7aedb91081d53a3d70f2e2644
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/b2/1a77851d5629dc85eb0eb7dfd4d0b22b5cbe2f
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/b7/f70253cabf475042cd6482ead46cd835ed31dd
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/b9/5a65e4a4904df793d86a4ab88fa87d5d9e5ce2
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/ba/182929dc83bf1f5fadd1189f0b5cc9c8e34e2c
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/bb/ec763ffbf8e316730fd319bb6116e6caf7436c
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/bc/0a4e03fd16d662827bb4e77e7fdd40115dc780
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/bc/f746675804075ff41184de6c037771502d9e7b
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/bd/4407c91ebb871dab499afead1ef6bcfd33da4b
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/bd/5af71b8b6dd83e40282413fe54d26050bf18ec
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/be/1b29ff3f3ceec81bbcd75d852b4f150e366fee
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/bf/0bb24500e0b770b3a906db0b9196f045c169ac
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/bf/cd78bcbd1a4f35d212dad7a3fe293fd60c0a7a
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/c0/6b5f6aff195857478024ce8b18d3568478843f
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/c1/0bf6b2a3dbe964adc3b8a4f67fbaa0a9f8bc7d
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/c3/7efd2d9b5fab2f8c3673022f1075f3038fd025
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/c4/5008121c8e9c7c97e9751b47060237a0aa779c
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/c4/a75660058b7d7a921e5910b322cde8d458e907
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/c4/e48bff5d20e7ae99e43a18e34b54e336fe0612
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/c6/f9c9dd1cf9f70d1f6b32cbb345e1d14d6197c2
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/ca/3c273586449f92f155864d30500eedd31cdcc4
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/ca/d15b64d5d69cf102ce3b28fbbf2efab82e5695
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/cb/a7e741da99d7b79c6c6a0c709eee777ebfd00e
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/cb/c148511377590b9ea356fe3278ba5aa0b30100
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/cd/5ebee15719d6fdbea73a087796eb6c1e783aea
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/ce/59ed2aeaffbd262b43f4d2e3b7453b3c217ec8
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/cf/503229eaffa9dff8368d9d9c9cfc4a2be06d34
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/cf/649f7b0ee38d2284ef503f7054220d7fd880bb
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/d4/cf3deee45fd16597c05a500a03c8276d811f11
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/d4/d94aab5e6155a65ca1d5a70c7e6496670db50c
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/d9/d870e8472148be140b5d966f861e013556f7f1
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/dd/cf75d19c29b8af4e2a64c9a392359c948209a4
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/de/8f2301d3008ac0033bc65dadf3505f3f0e6851
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/df/0f87869477b15e4402ea0c631af92e8fea0a48
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/e1/16135baa7111a8ecb557958e0e76da855bcd32
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/e1/816017bc35bf07bce047ed1e828ca9b5522324
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/e2/17241a7677653237c72b39b9fa137edffedc14
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/e3/1a1ff06d7cc68218f7864b429a2250de3da95a
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/e7/ee867c1ce75beb7227d8d328e9ad77b08212c3
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/e9/44aa96bf9074765b3d0749bd9557a11b34f812
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/e9/b0d9fa4d55f874fc4f013e97415276f8ae49cd
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/ea/081ca6ae2510befbee627194fc649f91b8aea1
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/eb/60a335bb5b9050c224b45894d8651f246f9913
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/ee/9e50c35ebc64fe089f3f28760012d8216245c3
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/f0/df0f9830f1f9b4dae770e5079da9a0d2b8241f
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/f1/613316ad5d339eaec331ecda81b6708f2a8615
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/f9/e101ca18f105f64afda3369945878af315f4df
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/fb/7606d403652361393352bb8e5f2e83d69bc63e
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/fe/15d6672a93b84513caa90f72dcc2ad2120f9c5
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/objects/ff/0f91eb5ef8b0ce1175d477266faabb02f5020d
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/refs/heads/main
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/.git/refs/remotes/origin/main
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-DocMakerRuler.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-FixPesan.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-PenjelasanLaporan.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-PraktikumMaker/Referensi Laporan Praktikum 1 (SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI).docx
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-PraktikumMaker/Referensi Laporan Praktikum 2 (PARADIGMA PEMOGRAMAN).docx
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-PraktikumMaker/SKILL-PraktikumMaker.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-ReviewLaporanPKL/FORMAT LAPORAN PKL.pdf
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-ReviewLaporanPKL/REFERENSI LAPORAN PKL.pdf
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-ReviewLaporanPKL/SKILL-ReviewLaporanPKL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/non-tech/SKILL-penulisanFunction.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/Git-Commit-Standard.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/Implementation-Plan.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/apk-redteam-pipeline/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bb-local-toolkit/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bb-methodology/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bug-bounty/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bugcrowd-reporting/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/cloud-iam-deep/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/enterprise-vpn-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/evidence-hygiene/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-api-misconfig/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-aspnet/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ato/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-auth-bypass/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-business-logic/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-cache-poison/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-cloud-misconfig/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-csrf/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-dispatch/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-file-upload/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-graphql/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-http-smuggling/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-idor/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-llm-ai/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-mfa-bypass/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-misc/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ntlm-info/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-oauth/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-race-condition/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-rce/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-saml/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-sharepoint/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-sqli/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ssrf/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ssti/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-subdomain/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-xss/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-xxe/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/m365-entra-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/meme-coin-audit/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/mid-engagement-ir-detection/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/README.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/breach-and-credentials.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/dork-corpus.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/helpers-and-automation.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/identity-fabric.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/people-osint.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/probes-and-wordlists.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/recon-stack.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/recon-techniques.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/saas-public-surfaces.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/secret-patterns.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/secret-validators.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/sector-notes.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/severity-matrix.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/specialized-osint.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/tooling-install.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/scripts/secret_scan.py
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/okta-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/osint-methodology/README.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/osint-methodology/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/redteam-mindset/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/redteam-report-template/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/report-writing/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/security-arsenal/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/supply-chain-attack-recon/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/triage-validation/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/vmware-vcenter-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/web2-recon/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/apk-redteam-pipeline/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/bb-local-toolkit/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/bb-methodology/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/bug-bounty/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/bugcrowd-reporting/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/cloud-iam-deep/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/enterprise-vpn-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/evidence-hygiene/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-api-misconfig/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-aspnet/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-ato/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-auth-bypass/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-business-logic/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-cache-poison/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-cloud-misconfig/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-csrf/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-dispatch/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-file-upload/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-graphql/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-http-smuggling/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-idor/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-llm-ai/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-mfa-bypass/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-misc/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-ntlm-info/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-oauth/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-race-condition/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-rce/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-saml/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-sharepoint/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-sqli/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-ssrf/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-ssti/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-subdomain/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-xss/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/hunt-xxe/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/m365-entra-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/meme-coin-audit/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/mid-engagement-ir-detection/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/README.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/breach-and-credentials.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/dork-corpus.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/helpers-and-automation.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/identity-fabric.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/people-osint.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/probes-and-wordlists.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/recon-stack.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/recon-techniques.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/saas-public-surfaces.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/secret-patterns.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/secret-validators.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/sector-notes.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/severity-matrix.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/specialized-osint.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/references/tooling-install.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/offensive-osint/scripts/secret_scan.py
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/okta-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/osint-methodology/README.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/osint-methodology/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/redteam-mindset/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/redteam-report-template/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/report-writing/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/security-arsenal/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/supply-chain-attack-recon/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/triage-validation/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/vmware-vcenter-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - AISkills/tech/web2/web2-recon/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 1/Tugas 1.jpg
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 1/kuliah1-latar blk-dik kwn.ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 10/Kuliah10-RULE OF LAW.ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 11/Kuliah 11 -Geostrategi (TANNAS).ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 2/kuliah2-identitas nasional.ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 3/Kuliah3-Integrasi Nasional.ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 4/kuliah4-Neg_konstitusi.ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 5/Kuliah5-hak-kewajiban-WN.ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 6/kuliah 6 bela negara.ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 8/Kuliah 7 Geopolitik(WASANTARA).ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 9/Kuliah 11 -Geostrategi (TANNAS).ppt
+2026/12/11 18:49:32 INFO  : - Path1             File is new                                 - Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 9/Kuliah9-Geostrategi (TANNAS).ppt
+2026/12/11 18:49:32 INFO  : Path1:  338 changes:  336 new,    2 modified,    0 deleted
+2026/12/11 18:49:32 INFO  : (Modified:    2 newer,    0 older,    0 larger,    2 smaller)
+2026/12/11 18:49:32 INFO  : Path2 checking for diffs
+2026/12/11 18:49:32 INFO  : Applying changes
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/COMMIT_EDITMSG
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/HEAD
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/config
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/description
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/gk/config
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/applypatch-msg.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/commit-msg.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/fsmonitor-watchman.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/post-update.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/pre-applypatch.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/pre-commit.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/pre-merge-commit.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/pre-push.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/pre-rebase.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/pre-receive.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/prepare-commit-msg.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/push-to-checkout.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/sendemail-validate.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/hooks/update.sample
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/index
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/info/exclude
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/logs/HEAD
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/logs/refs/heads/main
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/logs/refs/remotes/origin/main
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/00/4df9fa4a1d87fd93d460b600014df482b7d221
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/00/8205ba89e1caccfa5aa407c406fa5e55a25655
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/00/a2671143eb28be419d400d8f7961c6d048f86c
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/01/d0fc2a17b2659d6510bb549f2351c9820056a1
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/03/ae6ccec691b7c35a58312afa99c0d08d88892e
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/0a/3add03ddd4681f9e39d61f2e2ae73335026e65
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/0a/a8b8e90452a1f01c5f5491135920a9e02c0a07
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/0c/72bdc6000f775f35df0fc1fa4a1b43745fe6c5
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/0e/274d4bd8a9582900a229eaf8b763d8905cf407
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/0e/53c5ca58a3deb248c31fd0a1f68b6012e438e1
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/10/e755da65d2645067c7b11f2e9c02dc7cfac00f
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/10/f8042b9eed9300966118c422fc6b303cd116cb
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/12/658b332ebff4881ea1871741185fe77dec9da6
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/17/35694ad075ca9176b9066cab12a57395d66754
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/17/56da5e5bbda1368f976e7e4a84e993abeb2f4b
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/1c/3d46c3098ede6157c12447d8bc731ef1851d6c
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/1c/bb68b2c29b9e6082e73ff668f3054ae273f3f7
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/1d/4c444f1edc8e89da074a1df824a5926c559419
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/1d/a0bfaff6b0aa62fdf4a7e337182fc9bf4dc96d
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/1e/caac4a4024fa0b1df0077d06712b1fe69b9885
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/1f/ffec7030846a72240911fe3c1c59024325f598
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/20/4e489c53e29c96c7af0580edefbf8910e44b4a
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/20/76bd0ac2a4279c2f20b94be4ffc454466a4a40
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/25/eebd000fa9c9858e7c59c2f84fc31b4157cccf
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/26/8765b530a0838f0f19fab96194af945e26f269
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/26/96a6053c2ef7307dcb09e3b018a925bc48c102
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/26/aa89b5cef198959ebf2a7ddc55690f5deb38b9
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/29/dfefcedcbb77899ce5953a264be4900e1bbe86
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/2b/64666124ae4571ca3a690cbfc5eb76f3aedd67
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/2c/544b7e26a684564fd885d2a72c1472f3f0a26d
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/2d/8db61b2c0c142d2dee448cdf1a466be9c5f61a
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/32/64361366daef7eee652fb4cf0a1cc4a718ef46
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/34/4aa562b981c00b0481f44309dacaa3ebbbf7b9
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/34/68f229caf5582708d00159e370f941e541054e
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/35/ea64153d2bdb689c38276ffb545385b451f7a5
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/38/d525adaffe89e2319f9334d47d7a41a4cd4049
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/3a/f5957e547e44b90bf965fd48604a46c29b6951
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/41/60dc6e63ee6893bbf53476f3489fa319569bea
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/42/7c177be27323e4ae9dbc8c171e5c56b86a6523
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/42/b74f12ecd48641b63f486e008736fd8f61ba95
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/42/c280bc2901228ee471b1bb6c96c322d19f4897
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/43/78088afaeb893a5a0491375129afc1e44a0047
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/46/35aad2209f38637c6138b01f96da8efcc117eb
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/48/58a9fe8d229d8d98f88755edc54703d7dd7586
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/4c/24479fba7bb9cc0437ef80f55ef614b5814862
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/4d/56e4e519162554e88ad66fb8015ea133011840
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/53/b6baa04df5bff73c0b1c8c6b92a3025d576d54
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/54/0a98d4aad2390f4375b98d6c262e9f4f7584ce
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/54/96a72919c59fc6203100fa37954bce0e07309a
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/55/942274adae9e32d88b701b9cc45d9d77dc6c47
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/56/0fc414478f651fb187f9367ff6721de97d20a4
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/58/96ede4ecafe82080a187fae00db3f43eca4baf
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/59/2875014892cd68387b6528e4a8791287f36db7
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/59/291145901d500b0fddb2215ad63f79a96e13df
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/59/70f0c0f9a25acc9205e7fa17595adbe98230e8
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/59/7a93777d01393d95916ec1ddfdf514ba8fad4b
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/5a/1fc4d86546547e3f623d3ab9d49f84ecc737df
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/5b/85405900d4a162a574a303184c960133e0313f
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/5d/1a37b3d7e12f6d019813283213a2d5d4512b7d
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/5d/6ab6e6b3efbe1653f0abfb9c2ab87aee27e534
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/5e/c15285ab071167865bd41229f0616e2ad50b13
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/64/11d7f84b835a9cd21fcb7881d59dc04752a873
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/68/c3bc038f80c09203045ff6c029253968c6aa6c
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/6a/a4309f59eea4a82edafe98285645a63334189a
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/6a/aaa36d31372854ff68608aa226536b900f46d9
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/6e/35ffe200a32579ecc80232ac2137a3694af37f
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/6e/a9dc7651e772e3b6ceb628401e95d901862654
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/71/16a08a363d27a847c42332695d46b064b3195b
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/71/6089515d178416b59819df3886d3af2e6bccc8
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/73/1eb2f82672313780d74985bd368aad8c56c4a9
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/7b/563f679a680162f1c59de4c818fc20477896ed
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/7b/6070557c8f15bbc0b6526bad58feb8867f485b
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/7c/261c9a58f9ece74eab083b414230b97dfd0bed
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/7d/396d19d8454cde25d4327fcecfba3559dad8bd
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/7f/1072db97a87edfe66219a120b2ddadf9f4c0c0
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/80/239dd67c67f9a7a126cb46de8bd607c71c8d34
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/80/5c46ecc14cdcd75478401f43bcfb896d102bd8
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/83/c22c9773ada856b3759b6cf06ab407c216fd68
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/84/7b0257a6e0b4c85f5bc5e6fc9d045780384f0a
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/85/4a6943bb4d8cac4d1b87c2c9d375688cce4484
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/86/1b0a32d485a96209cdeb80c9a69313e747c642
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/89/93521acccd789201c148383f7ef2e70991346d
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/8b/6c9dc301e781a46c1c2113c18185b4067ba3ac
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/8b/7a37efb36bd5d11ec6181a60de10ce4d1a9812
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/8b/8860629a5020b2d73b09bc66f5a4859476990a
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/8e/0093dbdc1d50dba4ebb1a55ceb9005d8b6d39b
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/94/eab9c38125b2afe05bed602ec41a36c12995cd
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/95/07ebfe7df0baa75036fb9b91246f2f15abb4d6
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/95/f69f60bcc2ffd860b5b2399ef354d76501b4bb
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/99/9174be6c1c422bda2f28dbf68b0912bda14b52
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/a1/1a29a975e546fa3d0fad2d959108d07f40850f
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/a1/c1ce153ae18150f18c959b6d82264d39f26549
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/a4/d5ef6fa28cf3f1877fb473ddf19aa463101345
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/a5/d7d0a5f05f2b6dc9479ae1ed1dad571bd21082
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/a7/65a9d1a3cbe7ea76fa49f7ec03684f0825e9fe
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/a8/188fbe2aa7e8ee89283422ff7cb7eb51f8f429
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/aa/42cb92fcbc32922ac7817d7667d4ab5fc52131
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/aa/4ada4e41f7923843accaf33a020c477b28a480
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/ab/097ff1ba44c7ac8b73c8a3986d9e0284995e07
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/ae/b75472f6c630f4c4fac4c793a234089dbab3e6
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/af/293fadc08d1eb7aedb91081d53a3d70f2e2644
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/b2/1a77851d5629dc85eb0eb7dfd4d0b22b5cbe2f
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/b7/f70253cabf475042cd6482ead46cd835ed31dd
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/b9/5a65e4a4904df793d86a4ab88fa87d5d9e5ce2
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/ba/182929dc83bf1f5fadd1189f0b5cc9c8e34e2c
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/bb/ec763ffbf8e316730fd319bb6116e6caf7436c
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/bc/0a4e03fd16d662827bb4e77e7fdd40115dc780
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/bc/f746675804075ff41184de6c037771502d9e7b
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/bd/4407c91ebb871dab499afead1ef6bcfd33da4b
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/bd/5af71b8b6dd83e40282413fe54d26050bf18ec
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/be/1b29ff3f3ceec81bbcd75d852b4f150e366fee
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/bf/0bb24500e0b770b3a906db0b9196f045c169ac
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/bf/cd78bcbd1a4f35d212dad7a3fe293fd60c0a7a
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/c0/6b5f6aff195857478024ce8b18d3568478843f
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/c1/0bf6b2a3dbe964adc3b8a4f67fbaa0a9f8bc7d
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/c3/7efd2d9b5fab2f8c3673022f1075f3038fd025
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/c4/5008121c8e9c7c97e9751b47060237a0aa779c
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/c4/a75660058b7d7a921e5910b322cde8d458e907
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/c4/e48bff5d20e7ae99e43a18e34b54e336fe0612
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/c6/f9c9dd1cf9f70d1f6b32cbb345e1d14d6197c2
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/ca/3c273586449f92f155864d30500eedd31cdcc4
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/ca/d15b64d5d69cf102ce3b28fbbf2efab82e5695
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/cb/a7e741da99d7b79c6c6a0c709eee777ebfd00e
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/cb/c148511377590b9ea356fe3278ba5aa0b30100
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/cd/5ebee15719d6fdbea73a087796eb6c1e783aea
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/ce/59ed2aeaffbd262b43f4d2e3b7453b3c217ec8
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/cf/503229eaffa9dff8368d9d9c9cfc4a2be06d34
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/cf/649f7b0ee38d2284ef503f7054220d7fd880bb
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/d4/cf3deee45fd16597c05a500a03c8276d811f11
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/d4/d94aab5e6155a65ca1d5a70c7e6496670db50c
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/d9/d870e8472148be140b5d966f861e013556f7f1
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/dd/cf75d19c29b8af4e2a64c9a392359c948209a4
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/de/8f2301d3008ac0033bc65dadf3505f3f0e6851
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/df/0f87869477b15e4402ea0c631af92e8fea0a48
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/e1/16135baa7111a8ecb557958e0e76da855bcd32
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/e1/816017bc35bf07bce047ed1e828ca9b5522324
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/e2/17241a7677653237c72b39b9fa137edffedc14
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/e3/1a1ff06d7cc68218f7864b429a2250de3da95a
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/e7/ee867c1ce75beb7227d8d328e9ad77b08212c3
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/e9/44aa96bf9074765b3d0749bd9557a11b34f812
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/e9/b0d9fa4d55f874fc4f013e97415276f8ae49cd
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/ea/081ca6ae2510befbee627194fc649f91b8aea1
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/eb/60a335bb5b9050c224b45894d8651f246f9913
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/ee/9e50c35ebc64fe089f3f28760012d8216245c3
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/f0/df0f9830f1f9b4dae770e5079da9a0d2b8241f
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/f1/613316ad5d339eaec331ecda81b6708f2a8615
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/f9/e101ca18f105f64afda3369945878af315f4df
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/fb/7606d403652361393352bb8e5f2e83d69bc63e
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/fe/15d6672a93b84513caa90f72dcc2ad2120f9c5
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/objects/ff/0f91eb5ef8b0ce1175d477266faabb02f5020d
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/refs/heads/main
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/.git/refs/remotes/origin/main
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-DocMakerRuler.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-FixPesan.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-PenjelasanLaporan.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-PraktikumMaker/Referensi Laporan Praktikum 1 (SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI).docx
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-PraktikumMaker/Referensi Laporan Praktikum 2 (PARADIGMA PEMOGRAMAN).docx
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-PraktikumMaker/SKILL-PraktikumMaker.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-ReviewLaporanPKL/FORMAT LAPORAN PKL.pdf
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-ReviewLaporanPKL/REFERENSI LAPORAN PKL.pdf
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-ReviewLaporanPKL/SKILL-ReviewLaporanPKL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/non-tech/SKILL-penulisanFunction.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/Git-Commit-Standard.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/Implementation-Plan.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/apk-redteam-pipeline/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bb-local-toolkit/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bb-methodology/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bug-bounty/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bugcrowd-reporting/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/cloud-iam-deep/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/enterprise-vpn-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/evidence-hygiene/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-api-misconfig/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-aspnet/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ato/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-auth-bypass/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-business-logic/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-cache-poison/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-cloud-misconfig/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-csrf/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-dispatch/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-file-upload/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-graphql/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-http-smuggling/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-idor/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-llm-ai/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-mfa-bypass/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-misc/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ntlm-info/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-oauth/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-race-condition/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-rce/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-saml/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-sharepoint/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-sqli/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ssrf/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ssti/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-subdomain/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-xss/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-xxe/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/m365-entra-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/meme-coin-audit/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/mid-engagement-ir-detection/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/README.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/breach-and-credentials.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/dork-corpus.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/helpers-and-automation.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/identity-fabric.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/people-osint.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/probes-and-wordlists.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/recon-stack.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/recon-techniques.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/saas-public-surfaces.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/secret-patterns.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/secret-validators.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/sector-notes.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/severity-matrix.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/specialized-osint.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/tooling-install.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/scripts/secret_scan.py
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/okta-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/osint-methodology/README.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/osint-methodology/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/redteam-mindset/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/redteam-report-template/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/report-writing/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/security-arsenal/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/supply-chain-attack-recon/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/triage-validation/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/vmware-vcenter-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/web2-recon/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/apk-redteam-pipeline/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/bb-local-toolkit/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/bb-methodology/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/bug-bounty/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/bugcrowd-reporting/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/cloud-iam-deep/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/enterprise-vpn-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/evidence-hygiene/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-api-misconfig/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-aspnet/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-ato/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-auth-bypass/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-business-logic/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-cache-poison/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-cloud-misconfig/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-csrf/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-dispatch/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-file-upload/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-graphql/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-http-smuggling/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-idor/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-llm-ai/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-mfa-bypass/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-misc/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-ntlm-info/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-oauth/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-race-condition/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-rce/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-saml/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-sharepoint/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-sqli/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-ssrf/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-ssti/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-subdomain/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-xss/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/hunt-xxe/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/m365-entra-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/meme-coin-audit/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/mid-engagement-ir-detection/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/README.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/breach-and-credentials.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/dork-corpus.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/helpers-and-automation.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/identity-fabric.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/people-osint.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/probes-and-wordlists.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/recon-stack.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/recon-techniques.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/saas-public-surfaces.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/secret-patterns.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/secret-validators.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/sector-notes.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/severity-matrix.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/specialized-osint.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/references/tooling-install.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/offensive-osint/scripts/secret_scan.py
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/okta-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/osint-methodology/README.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/osint-methodology/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/redteam-mindset/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/redteam-report-template/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/report-writing/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/security-arsenal/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/supply-chain-attack-recon/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/triage-validation/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/vmware-vcenter-attack/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/AISkills/tech/web2/web2-recon/SKILL.md
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR/PRAKTIKUM MODUL 8 & 9/MODUL 9/SOURCE CODE JAVA/modul9_PRAKTIK_03.java
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR/PRAKTIKUM MODUL 8 & 9/MODUL 9/SOURCE CODE JAVA/modul9_PRAKTIK_04.java
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 1/Tugas 1.jpg
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 1/kuliah1-latar blk-dik kwn.ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 10/Kuliah10-RULE OF LAW.ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 11/Kuliah 11 -Geostrategi (TANNAS).ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 2/kuliah2-identitas nasional.ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 3/Kuliah3-Integrasi Nasional.ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 4/kuliah4-Neg_konstitusi.ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 5/Kuliah5-hak-kewajiban-WN.ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 6/kuliah 6 bela negara.ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 8/Kuliah 7 Geopolitik(WASANTARA).ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 9/Kuliah 11 -Geostrategi (TANNAS).ppt
+2026/12/11 18:49:32 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/KULIAH/Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 9/Kuliah9-Geostrategi (TANNAS).ppt
+2026/12/11 18:49:32 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/11 18:49:36 INFO  : Semester 3/2. KEWARGANEGARAAN: Set directory modification time (using SetModTime)
+2026/12/11 18:49:36 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 2: Set directory modification time (using SetModTime)
+2026/12/11 18:49:37 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 3: Set directory modification time (using SetModTime)
+2026/12/11 18:49:38 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 4: Set directory modification time (using SetModTime)
+2026/12/11 18:49:39 INFO  : AISkills/.git/HEAD: Copied (new)
+2026/12/11 18:49:41 INFO  : Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR/PRAKTIKUM MODUL 8 & 9/MODUL 9/SOURCE CODE JAVA/modul9_PRAKTIK_03.java: Copied (replaced existing)
+2026/12/11 18:49:44 INFO  : AISkills/tech/Git-Commit-Standard.md: Copied (new)
+2026/12/11 18:49:44 INFO  : AISkills/tech/Implementation-Plan.md: Copied (new)
+2026/12/11 18:49:45 INFO  : AISkills/.git/config: Copied (new)
+2026/12/11 18:49:45 INFO  : AISkills/non-tech/SKILL-FixPesan.md: Copied (new)
+2026/12/11 18:49:45 INFO  : AISkills/non-tech/SKILL-PenjelasanLaporan.md: Copied (new)
+2026/12/11 18:49:45 INFO  : AISkills/non-tech/SKILL-DocMakerRuler.md: Copied (new)
+2026/12/11 18:49:45 INFO  : Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR/PRAKTIKUM MODUL 8 & 9/MODUL 9/SOURCE CODE JAVA/modul9_PRAKTIK_04.java: Copied (replaced existing)
+2026/12/11 18:49:45 INFO  : AISkills/non-tech/SKILL-penulisanFunction.md: Copied (new)
+2026/12/11 18:49:46 INFO  : AISkills/.git/description: Copied (new)
+2026/12/11 18:49:46 INFO  : AISkills/non-tech/SKILL-ReviewLaporanPKL/FORMAT LAPORAN PKL.pdf: Copied (new)
+2026/12/11 18:49:46 INFO  : AISkills/.git/COMMIT_EDITMSG: Copied (new)
+2026/12/11 18:49:46 INFO  : AISkills/non-tech/SKILL-ReviewLaporanPKL/SKILL-ReviewLaporanPKL.md: Copied (new)
+2026/12/11 18:49:46 INFO  : AISkills/non-tech/SKILL-PraktikumMaker/Referensi Laporan Praktikum 1 (SISTEM TERDISTRIBUSI DAN TERDESENTRALISASI).docx: Copied (new)
+2026/12/11 18:49:46 INFO  : AISkills/non-tech/SKILL-PraktikumMaker/Referensi Laporan Praktikum 2 (PARADIGMA PEMOGRAMAN).docx: Copied (new)
+2026/12/11 18:49:46 INFO  : AISkills/non-tech/SKILL-PraktikumMaker/SKILL-PraktikumMaker.md: Copied (new)
+2026/12/11 18:49:47 INFO  : AISkills/non-tech/SKILL-ReviewLaporanPKL/REFERENSI LAPORAN PKL.pdf: Copied (new)
+2026/12/11 18:49:48 INFO  : AISkills/.git/index: Copied (new)
+2026/12/11 18:49:49 INFO  : AISkills/.git/gk/config: Copied (new)
+2026/12/11 18:49:52 INFO  : AISkills/.git/info/exclude: Copied (new)
+2026/12/11 18:49:53 INFO  : AISkills/.git/logs/HEAD: Copied (new)
+2026/12/11 18:49:56 INFO  : AISkills/.git/refs/remotes/origin/main: Copied (new)
+2026/12/11 18:49:58 INFO  : AISkills/.git/logs/refs/heads/main: Copied (new)
+2026/12/11 18:50:00 INFO  : AISkills/.git/hooks/applypatch-msg.sample: Copied (new)
+2026/12/11 18:50:00 INFO  : AISkills/.git/hooks/post-update.sample: Copied (new)
+2026/12/11 18:50:00 INFO  : AISkills/.git/hooks/commit-msg.sample: Copied (new)
+2026/12/11 18:50:00 INFO  : AISkills/.git/hooks/fsmonitor-watchman.sample: Copied (new)
+2026/12/11 18:50:01 INFO  : AISkills/.git/refs/heads/main: Copied (new)
+2026/12/11 18:50:03 INFO  : AISkills/.git/logs/refs/remotes/origin/main: Copied (new)
+2026/12/11 18:50:05 INFO  : AISkills/tech/web2/hunt-race-condition/SKILL.md: Copied (new)
+2026/12/11 18:50:06 INFO  : AISkills/tech/web2/hunt-saml/SKILL.md: Copied (new)
+2026/12/11 18:50:07 INFO  : AISkills/tech/web2/enterprise-vpn-attack/SKILL.md: Copied (new)
+2026/12/11 18:50:09 INFO  : AISkills/tech/web2/hunt-file-upload/SKILL.md: Copied (new)
+2026/12/11 18:50:10 INFO  : AISkills/tech/web2/evidence-hygiene/SKILL.md: Copied (new)
+2026/12/11 18:50:11 INFO  : AISkills/tech/web2/hunt-ssrf/SKILL.md: Copied (new)
+2026/12/11 18:50:14 INFO  : AISkills/tech/web2/hunt-ssti/SKILL.md: Copied (new)
+2026/12/11 18:50:15 INFO  : AISkills/tech/web2/hunt-llm-ai/SKILL.md: Copied (new)
+2026/12/11 18:50:17 INFO  : AISkills/tech/web2/hunt-xss/SKILL.md: Copied (new)
+2026/12/11 18:50:18 INFO  : AISkills/tech/web2/hunt-xxe/SKILL.md: Copied (new)
+2026/12/11 18:50:19 INFO  : AISkills/tech/web2/bb-local-toolkit/SKILL.md: Copied (new)
+2026/12/11 18:50:21 INFO  : AISkills/tech/web2/m365-entra-attack/SKILL.md: Copied (new)
+2026/12/11 18:50:22 INFO  : AISkills/tech/web2/meme-coin-audit/SKILL.md: Copied (new)
+2026/12/11 18:50:23 INFO  : AISkills/tech/web2/hunt-cloud-misconfig/SKILL.md: Copied (new)
+2026/12/11 18:50:24 INFO  : AISkills/tech/web2/mid-engagement-ir-detection/SKILL.md: Copied (new)
+2026/12/11 18:50:25 INFO  : AISkills/tech/web2/osint-methodology/README.md: Copied (new)
+2026/12/11 18:50:25 INFO  : AISkills/tech/web2/osint-methodology/SKILL.md: Copied (new)
+2026/12/11 18:50:27 INFO  : AISkills/tech/web2/hunt-api-misconfig/SKILL.md: Copied (new)
+2026/12/11 18:50:28 INFO  : AISkills/tech/web2/redteam-report-template/SKILL.md: Copied (new)
+2026/12/11 18:50:30 INFO  : AISkills/tech/web2/hunt-misc/SKILL.md: Copied (new)
+2026/12/11 18:50:31 INFO  : AISkills/tech/web2/security-arsenal/SKILL.md: Copied (new)
+2026/12/11 18:50:32 INFO  : AISkills/tech/web2/hunt-business-logic/SKILL.md: Copied (new)
+2026/12/11 18:50:35 INFO  : AISkills/tech/web2/redteam-mindset/SKILL.md: Copied (new)
+2026/12/11 18:50:35 INFO  : AISkills/tech/web2/cloud-iam-deep/SKILL.md: Copied (new)
+2026/12/11 18:50:37 INFO  : AISkills/tech/web2/hunt-cache-poison/SKILL.md: Copied (new)
+2026/12/11 18:50:39 INFO  : AISkills/tech/web2/hunt-http-smuggling/SKILL.md: Copied (new)
+2026/12/11 18:50:40 INFO  : AISkills/tech/web2/bugcrowd-reporting/SKILL.md: Copied (new)
+2026/12/11 18:50:42 INFO  : AISkills/tech/web2/bb-methodology/SKILL.md: Copied (new)
+2026/12/11 18:50:42 INFO  : AISkills/tech/web2/hunt-mfa-bypass/SKILL.md: Copied (new)
+2026/12/11 18:50:44 INFO  : AISkills/tech/web2/hunt-auth-bypass/SKILL.md: Copied (new)
+2026/12/11 18:50:46 INFO  : AISkills/tech/web2/hunt-sharepoint/SKILL.md: Copied (new)
+2026/12/11 18:50:46 INFO  : AISkills/tech/web2/bug-bounty/SKILL.md: Copied (new)
+2026/12/11 18:50:47 INFO  : AISkills/tech/web2/triage-validation/SKILL.md: Copied (new)
+2026/12/11 18:50:50 INFO  : AISkills/tech/web2/hunt-subdomain/SKILL.md: Copied (new)
+2026/12/11 18:50:51 INFO  : AISkills/tech/web2/offensive-osint/README.md: Copied (new)
+2026/12/11 18:50:52 INFO  : AISkills/tech/web2/offensive-osint/SKILL.md: Copied (new)
+2026/12/11 18:50:53 INFO  : AISkills/tech/web2/hunt-aspnet/SKILL.md: Copied (new)
+2026/12/11 18:50:54 INFO  : AISkills/tech/web2/hunt-csrf/SKILL.md: Copied (new)
+2026/12/11 18:50:58 INFO  : AISkills/tech/web2/hunt-dispatch/SKILL.md: Copied (new)
+2026/12/11 18:51:01 INFO  : AISkills/tech/web2/apk-redteam-pipeline/SKILL.md: Copied (new)
+2026/12/11 18:51:04 INFO  : AISkills/.git/hooks/pre-applypatch.sample: Copied (new)
+2026/12/11 18:51:04 INFO  : AISkills/tech/web2/hunt-sqli/SKILL.md: Copied (new)
+2026/12/11 18:51:05 INFO  : AISkills/tech/web2/hunt-rce/SKILL.md: Copied (new)
+2026/12/11 18:51:07 INFO  : AISkills/tech/web2/okta-attack/SKILL.md: Copied (new)
+2026/12/11 18:51:08 INFO  : AISkills/tech/web2/hunt-idor/SKILL.md: Copied (new)
+2026/12/11 18:51:09 INFO  : AISkills/tech/web2/hunt-ntlm-info/SKILL.md: Copied (new)
+2026/12/11 18:51:10 INFO  : AISkills/tech/web2/report-writing/SKILL.md: Copied (new)
+2026/12/11 18:51:11 INFO  : AISkills/tech/web2/supply-chain-attack-recon/SKILL.md: Copied (new)
+2026/12/11 18:51:12 INFO  : AISkills/tech/web2/hunt-graphql/SKILL.md: Copied (new)
+2026/12/11 18:51:13 INFO  : AISkills/tech/web2/hunt-ato/SKILL.md: Copied (new)
+2026/12/11 18:51:15 INFO  : AISkills/tech/web2/web2-recon/SKILL.md: Copied (new)
+2026/12/11 18:51:16 INFO  : AISkills/tech/web2/vmware-vcenter-attack/SKILL.md: Copied (new)
+2026/12/11 18:51:17 INFO  : AISkills/.git/hooks/pre-commit.sample: Copied (new)
+2026/12/11 18:51:17 INFO  : AISkills/tech/web2/hunt-oauth/SKILL.md: Copied (new)
+2026/12/11 18:51:18 INFO  : AISkills/.git/hooks/pre-rebase.sample: Copied (new)
+2026/12/11 18:51:18 INFO  : AISkills/.git/hooks/pre-merge-commit.sample: Copied (new)
+2026/12/11 18:51:18 INFO  : AISkills/.git/hooks/pre-push.sample: Copied (new)
+2026/12/11 18:51:18 INFO  : AISkills/.git/hooks/pre-receive.sample: Copied (new)
+2026/12/11 18:51:19 INFO  : AISkills/tech/web2/offensive-osint/scripts/secret_scan.py: Copied (new)
+2026/12/11 18:51:23 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-race-condition/SKILL.md: Copied (new)
+2026/12/11 18:51:24 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-http-smuggling/SKILL.md: Copied (new)
+2026/12/11 18:51:26 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-saml/SKILL.md: Copied (new)
+2026/12/11 18:51:27 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bb-local-toolkit/SKILL.md: Copied (new)
+2026/12/11 18:51:28 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-sharepoint/SKILL.md: Copied (new)
+2026/12/11 18:51:29 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-sqli/SKILL.md: Copied (new)
+2026/12/11 18:51:33 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-idor/SKILL.md: Copied (new)
+2026/12/11 18:51:34 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ssti/SKILL.md: Copied (new)
+2026/12/11 18:51:35 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-subdomain/SKILL.md: Copied (new)
+2026/12/11 18:51:37 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bb-methodology/SKILL.md: Copied (new)
+2026/12/11 18:51:38 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-xxe/SKILL.md: Copied (new)
+2026/12/11 18:51:40 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/m365-entra-attack/SKILL.md: Copied (new)
+2026/12/11 18:51:41 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/meme-coin-audit/SKILL.md: Copied (new)
+2026/12/11 18:51:42 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/mid-engagement-ir-detection/SKILL.md: Copied (new)
+2026/12/11 18:51:43 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/README.md: Copied (new)
+2026/12/11 18:51:44 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/osint-methodology/README.md: Copied (new)
+2026/12/11 18:51:44 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/SKILL.md: Copied (new)
+2026/12/11 18:51:45 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/osint-methodology/SKILL.md: Copied (new)
+2026/12/11 18:51:46 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bug-bounty/SKILL.md: Copied (new)
+2026/12/11 18:51:47 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/redteam-mindset/SKILL.md: Copied (new)
+2026/12/11 18:51:49 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ntlm-info/SKILL.md: Copied (new)
+2026/12/11 18:51:54 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/report-writing/SKILL.md: Copied (new)
+2026/12/11 18:51:55 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/security-arsenal/SKILL.md: Copied (new)
+2026/12/11 18:51:56 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-cache-poison/SKILL.md: Copied (new)
+2026/12/11 18:51:57 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/triage-validation/SKILL.md: Copied (new)
+2026/12/11 18:51:58 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/vmware-vcenter-attack/SKILL.md: Copied (new)
+2026/12/11 18:51:59 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/web2-recon/SKILL.md: Copied (new)
+2026/12/11 18:52:01 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/redteam-report-template/SKILL.md: Copied (new)
+2026/12/11 18:52:01 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-misc/SKILL.md: Copied (new)
+2026/12/11 18:52:02 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-business-logic/SKILL.md: Copied (new)
+2026/12/11 18:52:03 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-rce/SKILL.md: Copied (new)
+2026/12/11 18:52:05 INFO  : AISkills/.git/hooks/prepare-commit-msg.sample: Copied (new)
+2026/12/11 18:52:05 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/okta-attack/SKILL.md: Copied (new)
+2026/12/11 18:52:05 INFO  : AISkills/.git/hooks/update.sample: Copied (new)
+2026/12/11 18:52:05 INFO  : AISkills/.git/hooks/sendemail-validate.sample: Copied (new)
+2026/12/11 18:52:06 INFO  : AISkills/.git/hooks/push-to-checkout.sample: Copied (new)
+2026/12/11 18:52:08 INFO  : AISkills/tech/web2/offensive-osint/references/dork-corpus.md: Copied (new)
+2026/12/11 18:52:08 INFO  : AISkills/tech/web2/offensive-osint/references/breach-and-credentials.md: Copied (new)
+2026/12/11 18:52:10 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-llm-ai/SKILL.md: Copied (new)
+2026/12/11 18:52:10 INFO  : AISkills/tech/web2/offensive-osint/references/helpers-and-automation.md: Copied (new)
+2026/12/11 18:52:10 INFO  : AISkills/tech/web2/offensive-osint/references/people-osint.md: Copied (new)
+2026/12/11 18:52:10 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/cloud-iam-deep/SKILL.md: Copied (new)
+2026/12/11 18:52:10 INFO  : AISkills/tech/web2/offensive-osint/references/identity-fabric.md: Copied (new)
+2026/12/11 18:52:11 INFO  : AISkills/tech/web2/offensive-osint/references/probes-and-wordlists.md: Copied (new)
+2026/12/11 18:52:12 INFO  : AISkills/tech/web2/offensive-osint/references/recon-techniques.md: Copied (new)
+2026/12/11 18:52:12 INFO  : AISkills/tech/web2/offensive-osint/references/recon-stack.md: Copied (new)
+2026/12/11 18:52:13 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-cloud-misconfig/SKILL.md: Copied (new)
+2026/12/11 18:52:13 INFO  : AISkills/tech/web2/offensive-osint/references/saas-public-surfaces.md: Copied (new)
+2026/12/11 18:52:15 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/supply-chain-attack-recon/SKILL.md: Copied (new)
+2026/12/11 18:52:16 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-auth-bypass/SKILL.md: Copied (new)
+2026/12/11 18:52:17 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-aspnet/SKILL.md: Copied (new)
+2026/12/11 18:52:19 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/apk-redteam-pipeline/SKILL.md: Copied (new)
+2026/12/11 18:52:22 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-oauth/SKILL.md: Copied (new)
+2026/12/11 18:52:23 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-api-misconfig/SKILL.md: Copied (new)
+2026/12/11 18:52:23 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ato/SKILL.md: Copied (new)
+2026/12/11 18:52:25 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-xss/SKILL.md: Copied (new)
+2026/12/11 18:52:26 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/scripts/secret_scan.py: Copied (new)
+2026/12/11 18:52:27 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/enterprise-vpn-attack/SKILL.md: Copied (new)
+2026/12/11 18:52:29 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-csrf/SKILL.md: Copied (new)
+2026/12/11 18:52:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-mfa-bypass/SKILL.md: Copied (new)
+2026/12/11 18:52:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bugcrowd-reporting/SKILL.md: Copied (new)
+2026/12/11 18:52:32 INFO  : AISkills/tech/web2/offensive-osint/references/secret-patterns.md: Copied (new)
+2026/12/11 18:52:32 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/evidence-hygiene/SKILL.md: Copied (new)
+2026/12/11 18:52:33 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ssrf/SKILL.md: Copied (new)
+2026/12/11 18:52:34 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-graphql/SKILL.md: Copied (new)
+2026/12/11 18:52:35 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/breach-and-credentials.md: Copied (new)
+2026/12/11 18:52:36 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-file-upload/SKILL.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-dispatch/SKILL.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/web2/offensive-osint/references/secret-validators.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/web2/offensive-osint/references/tooling-install.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/helpers-and-automation.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/web2/offensive-osint/references/sector-notes.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/identity-fabric.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/web2/offensive-osint/references/severity-matrix.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/web2/offensive-osint/references/specialized-osint.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/dork-corpus.md: Copied (new)
+2026/12/11 18:52:37 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/saas-public-surfaces.md: Copied (new)
+2026/12/11 18:52:38 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/probes-and-wordlists.md: Copied (new)
+2026/12/11 18:52:38 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/people-osint.md: Copied (new)
+2026/12/11 18:52:38 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/recon-techniques.md: Copied (new)
+2026/12/11 18:52:38 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/recon-stack.md: Copied (new)
+2026/12/11 18:52:38 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/secret-patterns.md: Copied (new)
+2026/12/11 18:52:38 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/secret-validators.md: Copied (new)
+2026/12/11 18:52:39 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/sector-notes.md: Copied (new)
+2026/12/11 18:52:41 INFO  : AISkills/.git/objects/4c/24479fba7bb9cc0437ef80f55ef614b5814862: Copied (new)
+2026/12/11 18:52:43 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/tooling-install.md: Copied (new)
+2026/12/11 18:52:43 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/severity-matrix.md: Copied (new)
+2026/12/11 18:52:43 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references/specialized-osint.md: Copied (new)
+2026/12/11 18:52:46 INFO  : AISkills/.git/objects/43/78088afaeb893a5a0491375129afc1e44a0047: Copied (new)
+2026/12/11 18:52:48 INFO  : AISkills/.git/objects/4d/56e4e519162554e88ad66fb8015ea133011840: Copied (new)
+2026/12/11 18:52:49 INFO  : AISkills/.git/objects/29/dfefcedcbb77899ce5953a264be4900e1bbe86: Copied (new)
+2026/12/11 18:52:50 INFO  : AISkills/.git/objects/54/0a98d4aad2390f4375b98d6c262e9f4f7584ce: Copied (new)
+2026/12/11 18:52:50 INFO  : AISkills/.git/objects/54/96a72919c59fc6203100fa37954bce0e07309a: Copied (new)
+2026/12/11 18:52:51 INFO  : AISkills/.git/objects/35/ea64153d2bdb689c38276ffb545385b451f7a5: Copied (new)
+2026/12/11 18:52:52 INFO  : AISkills/.git/objects/48/58a9fe8d229d8d98f88755edc54703d7dd7586: Copied (new)
+2026/12/11 18:52:53 INFO  : AISkills/.git/objects/55/942274adae9e32d88b701b9cc45d9d77dc6c47: Copied (new)
+2026/12/11 18:52:55 INFO  : AISkills/.git/objects/56/0fc414478f651fb187f9367ff6721de97d20a4: Copied (new)
+2026/12/11 18:52:56 INFO  : AISkills/.git/objects/58/96ede4ecafe82080a187fae00db3f43eca4baf: Copied (new)
+2026/12/11 18:52:57 INFO  : AISkills/.git/objects/5a/1fc4d86546547e3f623d3ab9d49f84ecc737df: Copied (new)
+2026/12/11 18:52:58 INFO  : AISkills/.git/objects/5b/85405900d4a162a574a303184c960133e0313f: Copied (new)
+2026/12/11 18:53:00 INFO  : AISkills/.git/objects/5d/1a37b3d7e12f6d019813283213a2d5d4512b7d: Copied (new)
+2026/12/11 18:53:02 INFO  : AISkills/.git/objects/5d/6ab6e6b3efbe1653f0abfb9c2ab87aee27e534: Copied (new)
+2026/12/11 18:53:03 INFO  : AISkills/.git/objects/00/4df9fa4a1d87fd93d460b600014df482b7d221: Copied (new)
+2026/12/11 18:53:03 INFO  : AISkills/.git/objects/00/8205ba89e1caccfa5aa407c406fa5e55a25655: Copied (new)
+2026/12/11 18:53:04 INFO  : AISkills/.git/objects/00/a2671143eb28be419d400d8f7961c6d048f86c: Copied (new)
+2026/12/11 18:53:06 INFO  : AISkills/.git/objects/2c/544b7e26a684564fd885d2a72c1472f3f0a26d: Copied (new)
+2026/12/11 18:53:07 INFO  : AISkills/.git/objects/53/b6baa04df5bff73c0b1c8c6b92a3025d576d54: Copied (new)
+2026/12/11 18:53:08 INFO  : AISkills/.git/objects/26/8765b530a0838f0f19fab96194af945e26f269: Copied (new)
+2026/12/11 18:53:09 INFO  : AISkills/.git/objects/59/2875014892cd68387b6528e4a8791287f36db7: Copied (new)
+2026/12/11 18:53:09 INFO  : AISkills/.git/objects/26/96a6053c2ef7307dcb09e3b018a925bc48c102: Copied (new)
+2026/12/11 18:53:10 INFO  : AISkills/.git/objects/25/eebd000fa9c9858e7c59c2f84fc31b4157cccf: Copied (new)
+2026/12/11 18:53:10 INFO  : AISkills/.git/objects/26/aa89b5cef198959ebf2a7ddc55690f5deb38b9: Copied (new)
+2026/12/11 18:53:11 INFO  : AISkills/.git/objects/6e/35ffe200a32579ecc80232ac2137a3694af37f: Copied (new)
+2026/12/11 18:53:12 INFO  : AISkills/.git/objects/6e/a9dc7651e772e3b6ceb628401e95d901862654: Copied (new)
+2026/12/11 18:53:12 INFO  : AISkills/.git/objects/5e/c15285ab071167865bd41229f0616e2ad50b13: Copied (new)
+2026/12/11 18:53:14 INFO  : AISkills/.git/objects/42/7c177be27323e4ae9dbc8c171e5c56b86a6523: Copied (new)
+2026/12/11 18:53:15 INFO  : AISkills/.git/objects/42/b74f12ecd48641b63f486e008736fd8f61ba95: Copied (new)
+2026/12/11 18:53:16 INFO  : AISkills/.git/objects/01/d0fc2a17b2659d6510bb549f2351c9820056a1: Copied (new)
+2026/12/11 18:53:18 INFO  : AISkills/.git/objects/42/c280bc2901228ee471b1bb6c96c322d19f4897: Copied (new)
+2026/12/11 18:53:19 INFO  : AISkills/.git/objects/46/35aad2209f38637c6138b01f96da8efcc117eb: Copied (new)
+2026/12/11 18:53:21 INFO  : AISkills/.git/objects/7d/396d19d8454cde25d4327fcecfba3559dad8bd: Copied (new)
+2026/12/11 18:53:21 INFO  : AISkills/.git/objects/32/64361366daef7eee652fb4cf0a1cc4a718ef46: Copied (new)
+2026/12/11 18:53:22 INFO  : AISkills/.git/objects/80/239dd67c67f9a7a126cb46de8bd607c71c8d34: Copied (new)
+2026/12/11 18:53:23 INFO  : AISkills/.git/objects/2b/64666124ae4571ca3a690cbfc5eb76f3aedd67: Copied (new)
+2026/12/11 18:53:24 INFO  : AISkills/.git/objects/80/5c46ecc14cdcd75478401f43bcfb896d102bd8: Copied (new)
+2026/12/11 18:53:25 INFO  : AISkills/.git/objects/1c/3d46c3098ede6157c12447d8bc731ef1851d6c: Copied (new)
+2026/12/11 18:53:25 INFO  : AISkills/.git/objects/1c/bb68b2c29b9e6082e73ff668f3054ae273f3f7: Copied (new)
+2026/12/11 18:53:26 INFO  : AISkills/.git/objects/64/11d7f84b835a9cd21fcb7881d59dc04752a873: Copied (new)
+2026/12/11 18:53:27 INFO  : AISkills/.git/objects/85/4a6943bb4d8cac4d1b87c2c9d375688cce4484: Copied (new)
+2026/12/11 18:53:28 INFO  : AISkills/.git/objects/73/1eb2f82672313780d74985bd368aad8c56c4a9: Copied (new)
+2026/12/11 18:53:30 INFO  : AISkills/.git/objects/8e/0093dbdc1d50dba4ebb1a55ceb9005d8b6d39b: Copied (new)
+2026/12/11 18:53:31 INFO  : AISkills/.git/objects/95/07ebfe7df0baa75036fb9b91246f2f15abb4d6: Copied (new)
+2026/12/11 18:53:32 INFO  : AISkills/.git/objects/95/f69f60bcc2ffd860b5b2399ef354d76501b4bb: Copied (new)
+2026/12/11 18:53:33 INFO  : AISkills/.git/objects/6a/a4309f59eea4a82edafe98285645a63334189a: Copied (new)
+2026/12/11 18:53:34 INFO  : AISkills/.git/objects/6a/aaa36d31372854ff68608aa226536b900f46d9: Copied (new)
+2026/12/11 18:53:35 INFO  : AISkills/.git/objects/84/7b0257a6e0b4c85f5bc5e6fc9d045780384f0a: Copied (new)
+2026/12/11 18:53:36 INFO  : AISkills/.git/objects/99/9174be6c1c422bda2f28dbf68b0912bda14b52: Copied (new)
+2026/12/11 18:53:37 INFO  : AISkills/.git/objects/a1/1a29a975e546fa3d0fad2d959108d07f40850f: Copied (new)
+2026/12/11 18:53:39 INFO  : AISkills/.git/objects/a4/d5ef6fa28cf3f1877fb473ddf19aa463101345: Copied (new)
+2026/12/11 18:53:39 INFO  : AISkills/.git/objects/1d/4c444f1edc8e89da074a1df824a5926c559419: Copied (new)
+2026/12/11 18:53:39 INFO  : AISkills/.git/objects/1d/a0bfaff6b0aa62fdf4a7e337182fc9bf4dc96d: Copied (new)
+2026/12/11 18:53:41 INFO  : AISkills/.git/objects/71/6089515d178416b59819df3886d3af2e6bccc8: Copied (new)
+2026/12/11 18:53:41 INFO  : AISkills/.git/objects/71/16a08a363d27a847c42332695d46b064b3195b: Copied (new)
+2026/12/11 18:53:42 INFO  : AISkills/.git/objects/0e/274d4bd8a9582900a229eaf8b763d8905cf407: Copied (new)
+2026/12/11 18:53:42 INFO  : AISkills/.git/objects/0e/53c5ca58a3deb248c31fd0a1f68b6012e438e1: Copied (new)
+2026/12/11 18:53:43 INFO  : AISkills/.git/objects/10/e755da65d2645067c7b11f2e9c02dc7cfac00f: Copied (new)
+2026/12/11 18:53:44 INFO  : AISkills/.git/objects/10/f8042b9eed9300966118c422fc6b303cd116cb: Copied (new)
+2026/12/11 18:53:45 INFO  : AISkills/.git/objects/ae/b75472f6c630f4c4fac4c793a234089dbab3e6: Copied (new)
+2026/12/11 18:53:46 INFO  : AISkills/.git/objects/20/4e489c53e29c96c7af0580edefbf8910e44b4a: Copied (new)
+2026/12/11 18:53:47 INFO  : AISkills/.git/objects/20/76bd0ac2a4279c2f20b94be4ffc454466a4a40: Copied (new)
+2026/12/11 18:53:49 INFO  : AISkills/.git/objects/ab/097ff1ba44c7ac8b73c8a3986d9e0284995e07: Copied (new)
+2026/12/11 18:53:50 INFO  : AISkills/.git/objects/12/658b332ebff4881ea1871741185fe77dec9da6: Copied (new)
+2026/12/11 18:53:51 INFO  : AISkills/.git/objects/b2/1a77851d5629dc85eb0eb7dfd4d0b22b5cbe2f: Copied (new)
+2026/12/11 18:53:52 INFO  : AISkills/.git/objects/b7/f70253cabf475042cd6482ead46cd835ed31dd: Copied (new)
+2026/12/11 18:53:53 INFO  : AISkills/.git/objects/b9/5a65e4a4904df793d86a4ab88fa87d5d9e5ce2: Copied (new)
+2026/12/11 18:53:55 INFO  : AISkills/.git/objects/af/293fadc08d1eb7aedb91081d53a3d70f2e2644: Copied (new)
+2026/12/11 18:53:55 INFO  : AISkills/.git/objects/bb/ec763ffbf8e316730fd319bb6116e6caf7436c: Copied (new)
+2026/12/11 18:53:57 INFO  : AISkills/.git/objects/bc/0a4e03fd16d662827bb4e77e7fdd40115dc780: Copied (new)
+2026/12/11 18:53:57 INFO  : AISkills/.git/objects/a5/d7d0a5f05f2b6dc9479ae1ed1dad571bd21082: Copied (new)
+2026/12/11 18:53:58 INFO  : AISkills/.git/objects/bc/f746675804075ff41184de6c037771502d9e7b: Copied (new)
+2026/12/11 18:53:59 INFO  : AISkills/.git/objects/be/1b29ff3f3ceec81bbcd75d852b4f150e366fee: Copied (new)
+2026/12/11 18:54:01 INFO  : AISkills/.git/objects/ba/182929dc83bf1f5fadd1189f0b5cc9c8e34e2c: Copied (new)
+2026/12/11 18:54:01 INFO  : AISkills/.git/objects/bf/0bb24500e0b770b3a906db0b9196f045c169ac: Copied (new)
+2026/12/11 18:54:02 INFO  : AISkills/.git/objects/bf/cd78bcbd1a4f35d212dad7a3fe293fd60c0a7a: Copied (new)
+2026/12/11 18:54:04 INFO  : AISkills/.git/objects/c0/6b5f6aff195857478024ce8b18d3568478843f: Copied (new)
+2026/12/11 18:54:05 INFO  : AISkills/.git/objects/c3/7efd2d9b5fab2f8c3673022f1075f3038fd025: Copied (new)
+2026/12/11 18:54:07 INFO  : AISkills/.git/objects/c6/f9c9dd1cf9f70d1f6b32cbb345e1d14d6197c2: Copied (new)
+2026/12/11 18:54:08 INFO  : AISkills/.git/objects/03/ae6ccec691b7c35a58312afa99c0d08d88892e: Copied (new)
+2026/12/11 18:54:09 INFO  : AISkills/.git/objects/ca/d15b64d5d69cf102ce3b28fbbf2efab82e5695: Copied (new)
+2026/12/11 18:54:09 INFO  : AISkills/.git/objects/ca/3c273586449f92f155864d30500eedd31cdcc4: Copied (new)
+2026/12/11 18:54:10 INFO  : AISkills/.git/objects/c4/a75660058b7d7a921e5910b322cde8d458e907: Copied (new)
+2026/12/11 18:54:10 INFO  : AISkills/.git/objects/c4/5008121c8e9c7c97e9751b47060237a0aa779c: Copied (new)
+2026/12/11 18:54:11 INFO  : AISkills/.git/objects/c4/e48bff5d20e7ae99e43a18e34b54e336fe0612: Copied (new)
+2026/12/11 18:54:12 INFO  : AISkills/.git/objects/cb/a7e741da99d7b79c6c6a0c709eee777ebfd00e: Copied (new)
+2026/12/11 18:54:13 INFO  : AISkills/.git/objects/cb/c148511377590b9ea356fe3278ba5aa0b30100: Copied (new)
+2026/12/11 18:54:13 INFO  : AISkills/.git/objects/ce/59ed2aeaffbd262b43f4d2e3b7453b3c217ec8: Copied (new)
+2026/12/11 18:54:15 INFO  : AISkills/.git/objects/bd/4407c91ebb871dab499afead1ef6bcfd33da4b: Copied (new)
+2026/12/11 18:54:16 INFO  : AISkills/.git/objects/d4/cf3deee45fd16597c05a500a03c8276d811f11: Copied (new)
+2026/12/11 18:54:17 INFO  : AISkills/.git/objects/d4/d94aab5e6155a65ca1d5a70c7e6496670db50c: Copied (new)
+2026/12/11 18:54:18 INFO  : AISkills/.git/objects/c1/0bf6b2a3dbe964adc3b8a4f67fbaa0a9f8bc7d: Copied (new)
+2026/12/11 18:54:18 INFO  : AISkills/.git/objects/bd/5af71b8b6dd83e40282413fe54d26050bf18ec: Copied (new)
+2026/12/11 18:54:20 INFO  : AISkills/.git/objects/3a/f5957e547e44b90bf965fd48604a46c29b6951: Copied (new)
+2026/12/11 18:54:21 INFO  : AISkills/.git/objects/a8/188fbe2aa7e8ee89283422ff7cb7eb51f8f429: Copied (new)
+2026/12/11 18:54:23 INFO  : AISkills/.git/objects/de/8f2301d3008ac0033bc65dadf3505f3f0e6851: Copied (new)
+2026/12/11 18:54:23 INFO  : AISkills/.git/objects/e1/816017bc35bf07bce047ed1e828ca9b5522324: Copied (new)
+2026/12/11 18:54:24 INFO  : AISkills/.git/objects/e1/16135baa7111a8ecb557958e0e76da855bcd32: Copied (new)
+2026/12/11 18:54:25 INFO  : AISkills/.git/objects/a1/c1ce153ae18150f18c959b6d82264d39f26549: Copied (new)
+2026/12/11 18:54:25 INFO  : AISkills/.git/objects/e2/17241a7677653237c72b39b9fa137edffedc14: Copied (new)
+2026/12/11 18:54:26 INFO  : AISkills/.git/objects/df/0f87869477b15e4402ea0c631af92e8fea0a48: Copied (new)
+2026/12/11 18:54:27 INFO  : AISkills/.git/objects/e9/44aa96bf9074765b3d0749bd9557a11b34f812: Copied (new)
+2026/12/11 18:54:28 INFO  : AISkills/.git/objects/ea/081ca6ae2510befbee627194fc649f91b8aea1: Copied (new)
+2026/12/11 18:54:29 INFO  : AISkills/.git/objects/41/60dc6e63ee6893bbf53476f3489fa319569bea: Copied (new)
+2026/12/11 18:54:30 INFO  : AISkills/.git/objects/ee/9e50c35ebc64fe089f3f28760012d8216245c3: Copied (new)
+2026/12/11 18:54:31 INFO  : AISkills/.git/objects/e9/b0d9fa4d55f874fc4f013e97415276f8ae49cd: Copied (new)
+2026/12/11 18:54:33 INFO  : AISkills/.git/objects/f0/df0f9830f1f9b4dae770e5079da9a0d2b8241f: Copied (new)
+2026/12/11 18:54:34 INFO  : AISkills/.git/objects/f1/613316ad5d339eaec331ecda81b6708f2a8615: Copied (new)
+2026/12/11 18:54:36 INFO  : AISkills/.git/objects/f9/e101ca18f105f64afda3369945878af315f4df: Copied (new)
+2026/12/11 18:54:37 INFO  : AISkills/.git/objects/7c/261c9a58f9ece74eab083b414230b97dfd0bed: Copied (new)
+2026/12/11 18:54:38 INFO  : AISkills/.git/objects/a7/65a9d1a3cbe7ea76fa49f7ec03684f0825e9fe: Copied (new)
+2026/12/11 18:54:39 INFO  : AISkills/.git/objects/fb/7606d403652361393352bb8e5f2e83d69bc63e: Copied (new)
+2026/12/11 18:54:40 INFO  : AISkills/.git/objects/fe/15d6672a93b84513caa90f72dcc2ad2120f9c5: Copied (new)
+2026/12/11 18:54:42 INFO  : AISkills/.git/objects/86/1b0a32d485a96209cdeb80c9a69313e747c642: Copied (new)
+2026/12/11 18:54:43 INFO  : AISkills/.git/objects/94/eab9c38125b2afe05bed602ec41a36c12995cd: Copied (new)
+2026/12/11 18:54:44 INFO  : AISkills/.git/objects/0c/72bdc6000f775f35df0fc1fa4a1b43745fe6c5: Copied (new)
+2026/12/11 18:54:46 INFO  : AISkills/.git/objects/7b/563f679a680162f1c59de4c818fc20477896ed: Copied (new)
+2026/12/11 18:54:46 INFO  : AISkills/.git/objects/83/c22c9773ada856b3759b6cf06ab407c216fd68: Copied (new)
+2026/12/11 18:54:48 INFO  : AISkills/.git/objects/59/291145901d500b0fddb2215ad63f79a96e13df: Copied (new)
+2026/12/11 18:54:48 INFO  : AISkills/.git/objects/2d/8db61b2c0c142d2dee448cdf1a466be9c5f61a: Copied (new)
+2026/12/11 18:54:49 INFO  : AISkills/.git/objects/68/c3bc038f80c09203045ff6c029253968c6aa6c: Copied (new)
+2026/12/11 18:54:51 INFO  : AISkills/.git/objects/34/4aa562b981c00b0481f44309dacaa3ebbbf7b9: Copied (new)
+2026/12/11 18:54:53 INFO  : AISkills/.git/objects/17/35694ad075ca9176b9066cab12a57395d66754: Copied (new)
+2026/12/11 18:54:54 INFO  : AISkills/.git/objects/1e/caac4a4024fa0b1df0077d06712b1fe69b9885: Copied (new)
+2026/12/11 18:54:55 INFO  : AISkills/.git/objects/1f/ffec7030846a72240911fe3c1c59024325f598: Copied (new)
+2026/12/11 18:54:56 INFO  : AISkills/.git/objects/0a/3add03ddd4681f9e39d61f2e2ae73335026e65: Copied (new)
+2026/12/11 18:54:57 INFO  : AISkills/.git/objects/7f/1072db97a87edfe66219a120b2ddadf9f4c0c0: Copied (new)
+2026/12/11 18:54:59 INFO  : AISkills/.git/objects/38/d525adaffe89e2319f9334d47d7a41a4cd4049: Copied (new)
+2026/12/11 18:55:00 INFO  : AISkills/.git/objects/89/93521acccd789201c148383f7ef2e70991346d: Copied (new)
+2026/12/11 18:55:01 INFO  : AISkills/.git/objects/8b/6c9dc301e781a46c1c2113c18185b4067ba3ac: Copied (new)
+2026/12/11 18:55:03 INFO  : AISkills/.git/objects/aa/42cb92fcbc32922ac7817d7667d4ab5fc52131: Copied (new)
+2026/12/11 18:55:03 INFO  : AISkills/.git/objects/cd/5ebee15719d6fdbea73a087796eb6c1e783aea: Copied (new)
+2026/12/11 18:55:05 INFO  : AISkills/.git/objects/cf/503229eaffa9dff8368d9d9c9cfc4a2be06d34: Copied (new)
+2026/12/11 18:55:06 INFO  : AISkills/.git/objects/d9/d870e8472148be140b5d966f861e013556f7f1: Copied (new)
+2026/12/11 18:55:07 INFO  : AISkills/.git/objects/dd/cf75d19c29b8af4e2a64c9a392359c948209a4: Copied (new)
+2026/12/11 18:55:09 INFO  : AISkills/.git/objects/e7/ee867c1ce75beb7227d8d328e9ad77b08212c3: Copied (new)
+2026/12/11 18:55:09 INFO  : AISkills/.git/objects/e3/1a1ff06d7cc68218f7864b429a2250de3da95a: Copied (new)
+2026/12/11 18:55:10 INFO  : AISkills/.git/objects/eb/60a335bb5b9050c224b45894d8651f246f9913: Copied (new)
+2026/12/11 18:55:10 INFO  : AISkills/.git/objects/ff/0f91eb5ef8b0ce1175d477266faabb02f5020d: Copied (new)
+2026/12/11 18:55:11 INFO  : AISkills/.git/objects/7b/6070557c8f15bbc0b6526bad58feb8867f485b: Copied (new)
+2026/12/11 18:55:11 INFO  : AISkills/.git/objects/59/7a93777d01393d95916ec1ddfdf514ba8fad4b: Copied (new)
+2026/12/11 18:55:11 INFO  : AISkills/.git/objects/34/68f229caf5582708d00159e370f941e541054e: Copied (new)
+2026/12/11 18:55:11 INFO  : AISkills/.git/objects/59/70f0c0f9a25acc9205e7fa17595adbe98230e8: Copied (new)
+2026/12/11 18:55:11 INFO  : AISkills/.git/objects/0a/a8b8e90452a1f01c5f5491135920a9e02c0a07: Copied (new)
+2026/12/11 18:55:11 INFO  : AISkills/.git/objects/17/56da5e5bbda1368f976e7e4a84e993abeb2f4b: Copied (new)
+2026/12/11 18:55:11 INFO  : AISkills/.git/objects/8b/7a37efb36bd5d11ec6181a60de10ce4d1a9812: Copied (new)
+2026/12/11 18:55:12 INFO  : AISkills/.git/objects/aa/4ada4e41f7923843accaf33a020c477b28a480: Copied (new)
+2026/12/11 18:55:13 INFO  : AISkills/.git/objects/cf/649f7b0ee38d2284ef503f7054220d7fd880bb: Copied (new)
+2026/12/11 18:55:13 INFO  : AISkills/.git/objects/8b/8860629a5020b2d73b09bc66f5a4859476990a: Copied (new)
+2026/12/11 18:55:17 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 10/Kuliah10-RULE OF LAW.ppt: Copied (new)
+2026/12/11 18:55:18 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 1/Tugas 1.jpg: Copied (new)
+2026/12/11 18:55:18 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 9/Kuliah 11 -Geostrategi (TANNAS).ppt: Copied (new)
+2026/12/11 18:55:19 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 1/kuliah1-latar blk-dik kwn.ppt: Copied (new)
+2026/12/11 18:55:19 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 2/kuliah2-identitas nasional.ppt: Copied (new)
+2026/12/11 18:55:19 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 5/Kuliah5-hak-kewajiban-WN.ppt: Copied (new)
+2026/12/11 18:55:19 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 4/kuliah4-Neg_konstitusi.ppt: Copied (new)
+2026/12/11 18:55:20 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 9/Kuliah9-Geostrategi (TANNAS).ppt: Copied (new)
+2026/12/11 18:55:24 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 11/Kuliah 11 -Geostrategi (TANNAS).ppt: Copied (new)
+2026/12/11 18:55:25 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 8/Kuliah 7 Geopolitik(WASANTARA).ppt: Copied (new)
+2026/12/11 18:55:25 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 3/Kuliah3-Integrasi Nasional.ppt: Copied (new)
+2026/12/11 18:55:28 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 6/kuliah 6 bela negara.ppt: Copied (new)
+2026/12/11 18:55:29 INFO  : Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR/PRAKTIKUM MODUL 8 & 9/MODUL 9/SOURCE CODE JAVA: Set directory modification time (using SetModTime)
+2026/12/11 18:55:30 INFO  : Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR/PRAKTIKUM MODUL 8 & 9/MODUL 9: Set directory modification time (using SetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/references: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/.git/logs/refs/remotes/origin: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint/scripts: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-sqli: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bug-bounty: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ntlm-info: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bb-local-toolkit: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ato: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bb-methodology: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-dispatch: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-file-upload: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-csrf: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-auth-bypass: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-sharepoint: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-saml: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR/PRAKTIKUM MODUL 8 & 9: Set directory modification time (using SetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/cloud-iam-deep: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/bugcrowd-reporting: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-race-condition: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-mfa-bypass: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-api-misconfig: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/enterprise-vpn-attack: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-http-smuggling: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-llm-ai: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/evidence-hygiene: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-misc: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-rce: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-graphql: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-idor: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-aspnet: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-business-logic: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-cache-poison: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-oauth: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-cloud-misconfig: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:30 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/apk-redteam-pipeline: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ssti: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-subdomain: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/m365-entra-attack: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-xss: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/meme-coin-audit: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-xxe: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/redteam-mindset: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/okta-attack: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/hunt-ssrf: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/osint-methodology: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/supply-chain-attack-recon: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/offensive-osint: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/report-writing: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/mid-engagement-ir-detection: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/web2/offensive-osint/references: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/.git/refs/remotes/origin: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/web2-recon: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/web2/offensive-osint/scripts: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/.git/logs/refs/heads: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/.git/logs/refs/remotes: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/triage-validation: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/vmware-vcenter-attack: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/security-arsenal: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:31 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main/redteam-report-template: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-cloud-misconfig: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-misc: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/apk-redteam-pipeline: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-csrf: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-business-logic: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-api-misconfig: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-graphql: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/evidence-hygiene: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-oauth: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-sharepoint: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-race-condition: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-mfa-bypass: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-aspnet: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/cloud-iam-deep: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/bb-local-toolkit: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-llm-ai: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/bugcrowd-reporting: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/skills-bugbounty-main/skills-bugbounty-main: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-cache-poison: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-auth-bypass: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-ntlm-info: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-http-smuggling: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-saml: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-dispatch: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/bb-methodology: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-idor: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/bug-bounty: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-rce: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK/DASAR: Set directory modification time (using SetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-ato: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/enterprise-vpn-attack: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-file-upload: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/.git/refs/remotes: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-sqli: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-ssti: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/.git/logs/refs: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/m365-entra-attack: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/mid-engagement-ir-detection: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/offensive-osint: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/okta-attack: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/report-writing: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/.git/objects/01: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/supply-chain-attack-recon: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/.git/objects/0e: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/redteam-report-template: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/security-arsenal: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/.git/objects/0c: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/osint-methodology: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/.git/refs/heads: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/redteam-mindset: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-ssrf: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/hunt-xss: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/vmware-vcenter-attack: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/web2-recon: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/.git/objects/0a: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/tech/web2/triage-validation: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/.git/objects/10: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:32 INFO  : AISkills/.git/objects/03: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/tech/web2/hunt-subdomain: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/12: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/1d: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/1c: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/1f: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/20: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/17: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/00: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/1e: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/26: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/2b: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/25: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/3a: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/43: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/48: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/35: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/2c: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/4c: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/34: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/41: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/46: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/32: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/42: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/38: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/2d: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/53: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/tech/web2/meme-coin-audit: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/4d: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/29: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/tech/web2/hunt-xxe: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/56: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/54: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/58: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/5a: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/55: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/59: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/5b: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/5d: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/64: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/5e: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/68: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/6a: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/7b: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/7c: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/73: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/6e: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/7d: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:33 INFO  : AISkills/.git/objects/71: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:35 INFO  : AISkills/.git/objects/7f: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:37 INFO  : AISkills/.git/objects/80: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:38 INFO  : AISkills/.git/objects/c4: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:38 INFO  : AISkills/.git/objects/c6: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/ca: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/b2: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/bb: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/95: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/99: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/c1: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/ba: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/bc: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/a1: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/c0: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/b7: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/83: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/a4: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/a8: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/bd: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/8b: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/a5: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/b9: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/89: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/94: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/be: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/c3: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/a7: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/ab: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/8e: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/aa: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/86: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/84: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/bf: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/af: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/ae: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:39 INFO  : AISkills/.git/objects/85: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/cb: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/cd: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/d9: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/ce: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/d4: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/cf: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/e1: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/e9: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/fe: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/de: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/e3: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/e2: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/fb: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/dd: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/e7: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/df: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/f9: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/ff: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/f1: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/ea: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/ee: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/eb: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/.git/objects/f0: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:40 INFO  : AISkills/tech/skills-bugbounty-main: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:43 INFO  : Semester 1/LAPORAN/01. ALGORITMA DAN PEMOGRAMAN - PRAK: Set directory modification time (using SetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/tech/web2: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 10: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 2: Set directory modification time (using SetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/.git/gk: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 1: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 4: Set directory modification time (using SetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/.git/info: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 5: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/.git/logs: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/.git/refs: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 11: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/non-tech/SKILL-ReviewLaporanPKL: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/.git/hooks: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/non-tech/SKILL-PraktikumMaker: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 9: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 8: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/.git/objects: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 3: Set directory modification time (using SetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN/PERTEMUAN 6: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 3/2. KEWARGANEGARAAN: Set directory modification time (using SetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/.git: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/non-tech: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:45 INFO  : Semester 1/LAPORAN: Set directory modification time (using SetModTime)
+2026/12/11 18:55:45 INFO  : AISkills/tech: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:46 INFO  : Semester 1: Set directory modification time (using SetModTime)
+2026/12/11 18:55:46 INFO  : AISkills: Set directory modification time (using DirSetModTime)
+2026/12/11 18:55:46 INFO  : Semester 3: Set directory modification time (using SetModTime)
+2026/12/11 18:55:46 INFO  : Updating listings
+2026/12/11 18:55:46 INFO  : Validating listings for Path1 "C:\CostumFiles\KULIAH\" vs Path2 "GDrive-xavier-student{OgfZc}:UTDI/KULIAH/"
+2026/12/11 18:55:47 INFO  : Bisync successful
+2026/12/11 18:55:47 INFO  : 
+Transferred:   	   85.166 MiB / 85.166 MiB, 100%, 2.642 MiB/s, ETA 0s
+Checks:             12830 / 12830, 100%, Listed 17146
+Transferred:          338 / 338, 100%
+Elapsed time:      6m41.6s
+

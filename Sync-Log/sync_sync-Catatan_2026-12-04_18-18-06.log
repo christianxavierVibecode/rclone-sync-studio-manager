@@ -1,0 +1,38 @@
+2026/12/04 18:18:08 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/04 18:18:08 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/04 18:18:08 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/04 18:18:08 INFO  : Building Path1 and Path2 listings
+2026/12/04 18:18:12 INFO  : Path1 checking for diffs
+2026/12/04 18:18:12 INFO  : - Path1             File was deleted                            - ZINITESTING.txt.conflict1
+2026/12/04 18:18:12 INFO  : - Path1             File is new                                 - ZINITESTING.txt
+2026/12/04 18:18:12 INFO  : Path1:    2 changes:    1 new,    0 modified,    1 deleted
+2026/12/04 18:18:12 INFO  : Path2 checking for diffs
+2026/12/04 18:18:12 INFO  : - Path2             File was deleted                            - ZINITESTING.txt.conflict1
+2026/12/04 18:18:12 INFO  : - Path2             File is new                                 - ZINITESTING.txt
+2026/12/04 18:18:12 INFO  : Path2:    2 changes:    1 new,    0 modified,    1 deleted
+2026/12/04 18:18:12 INFO  : Applying changes
+2026/12/04 18:18:12 INFO  : Checking potential conflicts...
+2026/12/04 18:18:13 NOTICE: Google drive root 'PersonalFiles/sync-CATATAN': 0 differences found
+2026/12/04 18:18:13 NOTICE: Google drive root 'PersonalFiles/sync-CATATAN': 1 matching files
+2026/12/04 18:18:13 INFO  : Finished checking the potential conflicts. %!s(<nil>)
+2026/12/04 18:18:13 NOTICE: - WARNING           New or changed in both paths                - ZINITESTING.txt
+2026/12/04 18:18:13 INFO  : Files are equal! Skipping: ZINITESTING.txt
+2026/12/04 18:18:13 INFO  : Updating listings
+2026/12/04 18:18:31 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/04 18:18:31 INFO  : Bisync successful
+2026/12/04 18:18:31 INFO  : 
+Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Checks:               543 / 543, 100%, Listed 1524
+Elapsed time:        22.5s
+

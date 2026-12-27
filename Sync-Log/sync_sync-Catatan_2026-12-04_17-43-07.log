@@ -1,0 +1,27 @@
+2026/12/04 17:43:09 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/04 17:43:09 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/04 17:43:09 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/04 17:43:09 ERROR : Bisync critical error: cannot find prior Path1 or Path2 listings, likely due to critical error on prior run 
+Tip: here are the filenames we were looking for. Do they exist? 
+Path1: C:\Users\Administrator\AppData\Local\rclone\bisync\C__Users_Administrator_Desktop_CATATAN..GDrive-xavier-vibecode_PersonalFiles_sync-CATATAN.path1.lst
+Path2: C:\Users\Administrator\AppData\Local\rclone\bisync\C__Users_Administrator_Desktop_CATATAN..GDrive-xavier-vibecode_PersonalFiles_sync-CATATAN.path2.lst
+Try running this command to inspect the work dir: 
+rclone lsl "C:\Users\Administrator\AppData\Local\rclone\bisync"
+2026/12/04 17:43:09 ERROR : Bisync aborted. Must run --resync to recover.
+2026/12/04 17:43:09 INFO  : 
+Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Errors:                 1 (fatal error encountered)
+Elapsed time:         0.0s
+
+2026/12/04 17:43:09 NOTICE: Failed to bisync: bisync aborted

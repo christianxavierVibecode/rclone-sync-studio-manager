@@ -1,0 +1,84 @@
+2026/12/02 06:34:58 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/02 06:34:58 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/02 06:34:58 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-student:UTDI/CATATAN/"
+2026/12/02 06:34:58 INFO  : Building Path1 and Path2 listings
+2026/12/02 06:35:04 INFO  : Path1 checking for diffs
+2026/12/02 06:35:04 INFO  : - Path1             File changed: size (larger), time (newer)   - SNIPET CODE.txt
+2026/12/02 06:35:04 INFO  : - Path1             File changed: size (larger), time (newer)   - TEMP NOTE.txt
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - Analisis_Framework_Komunikasi_Leadership_Penjualan.pdf
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - KUMPULAN FRAMEWORK.docx
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - KUMPULAN FRAMEWORK.pdf
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - Rangkuman_Framework_Komunikasi_Leadership_dan_Penjualan.docx
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - Rangkuman_Framework_Komunikasi_Leadership_dan_Penjualan.pdf
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - github-recovery-codes/github-recovery-codes-christianxavier.vibecode@gmail.com.txt
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - github-recovery-codes/github-recovery-codes-ukmikdev@gmail.com.txt
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - others/List Profile brave.txt
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - others/cegah-reset-form/1. menggunakan localstorage/index.html
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - others/cegah-reset-form/1. menggunakan localstorage/note.txt
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - others/cegah-reset-form/2. menggunakan beforeload/index.html
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - others/cegah-reset-form/2. menggunakan beforeload/note.txt
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - others/cegah-reset-form/3. menggunakan sweetalert2 (tidak bisa menutupi fungsionalitas dari beforeunload)/index.html
+2026/12/02 06:35:04 INFO  : - Path1             File is new                                 - others/rclone-cheatsheet.html
+2026/12/02 06:35:04 INFO  : Path1:   16 changes:   14 new,    2 modified,    0 deleted
+2026/12/02 06:35:04 INFO  : (Modified:    2 newer,    0 older,    2 larger,    0 smaller)
+2026/12/02 06:35:04 INFO  : Path2 checking for diffs
+2026/12/02 06:35:04 INFO  : Applying changes
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/Analisis_Framework_Komunikasi_Leadership_Penjualan.pdf
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/KUMPULAN FRAMEWORK.docx
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/KUMPULAN FRAMEWORK.pdf
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/Rangkuman_Framework_Komunikasi_Leadership_dan_Penjualan.docx
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/Rangkuman_Framework_Komunikasi_Leadership_dan_Penjualan.pdf
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/SNIPET CODE.txt
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/TEMP NOTE.txt
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/github-recovery-codes/github-recovery-codes-christianxavier.vibecode@gmail.com.txt
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/github-recovery-codes/github-recovery-codes-ukmikdev@gmail.com.txt
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/others/List Profile brave.txt
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/others/cegah-reset-form/1. menggunakan localstorage/index.html
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/others/cegah-reset-form/1. menggunakan localstorage/note.txt
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/others/cegah-reset-form/2. menggunakan beforeload/index.html
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/others/cegah-reset-form/2. menggunakan beforeload/note.txt
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/others/cegah-reset-form/3. menggunakan sweetalert2 (tidak bisa menutupi fungsionalitas dari beforeunload)/index.html
+2026/12/02 06:35:04 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student:UTDI/CATATAN/others/rclone-cheatsheet.html
+2026/12/02 06:35:04 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/02 06:35:07 INFO  : Rangkuman_Framework_Komunikasi_Leadership_dan_Penjualan.docx: Copied (new)
+2026/12/02 06:35:07 INFO  : Analisis_Framework_Komunikasi_Leadership_Penjualan.pdf: Copied (new)
+2026/12/02 06:35:07 INFO  : KUMPULAN FRAMEWORK.docx: Copied (new)
+2026/12/02 06:35:08 INFO  : KUMPULAN FRAMEWORK.pdf: Copied (new)
+2026/12/02 06:35:09 INFO  : Rangkuman_Framework_Komunikasi_Leadership_dan_Penjualan.pdf: Copied (new)
+2026/12/02 06:35:09 INFO  : TEMP NOTE.txt: Copied (replaced existing)
+2026/12/02 06:35:09 INFO  : SNIPET CODE.txt: Copied (replaced existing)
+2026/12/02 06:35:10 INFO  : others/List Profile brave.txt: Copied (new)
+2026/12/02 06:35:12 INFO  : github-recovery-codes/github-recovery-codes-christianxavier.vibecode@gmail.com.txt: Copied (new)
+2026/12/02 06:35:12 INFO  : github-recovery-codes/github-recovery-codes-ukmikdev@gmail.com.txt: Copied (new)
+2026/12/02 06:35:14 INFO  : others/cegah-reset-form/3. menggunakan sweetalert2 (tidak bisa menutupi fungsionalitas dari beforeunload)/index.html: Copied (new)
+2026/12/02 06:35:14 INFO  : others/rclone-cheatsheet.html: Copied (new)
+2026/12/02 06:35:15 INFO  : others/cegah-reset-form/1. menggunakan localstorage/index.html: Copied (new)
+2026/12/02 06:35:16 INFO  : others/cegah-reset-form/1. menggunakan localstorage/note.txt: Copied (new)
+2026/12/02 06:35:17 INFO  : others/cegah-reset-form/2. menggunakan beforeload/index.html: Copied (new)
+2026/12/02 06:35:17 INFO  : others/cegah-reset-form/2. menggunakan beforeload/note.txt: Copied (new)
+2026/12/02 06:35:18 INFO  : others/cegah-reset-form/1. menggunakan localstorage: Set directory modification time (using DirSetModTime)
+2026/12/02 06:35:18 INFO  : others/cegah-reset-form/2. menggunakan beforeload: Set directory modification time (using DirSetModTime)
+2026/12/02 06:35:18 INFO  : others/cegah-reset-form/3. menggunakan sweetalert2 (tidak bisa menutupi fungsionalitas dari beforeunload): Set directory modification time (using DirSetModTime)
+2026/12/02 06:35:19 INFO  : others/cegah-reset-form: Set directory modification time (using DirSetModTime)
+2026/12/02 06:35:19 INFO  : others: Set directory modification time (using DirSetModTime)
+2026/12/02 06:35:19 INFO  : github-recovery-codes: Set directory modification time (using DirSetModTime)
+2026/12/02 06:35:19 INFO  : Updating listings
+2026/12/02 06:35:19 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-student:UTDI/CATATAN/"
+2026/12/02 06:35:19 INFO  : Bisync successful
+2026/12/02 06:35:19 INFO  : 
+Transferred:   	    1.503 MiB / 1.503 MiB, 100%, 128.260 KiB/s, ETA 0s
+Checks:               524 / 524, 100%, Listed 741
+Transferred:           16 / 16, 100%
+Elapsed time:        21.2s
+

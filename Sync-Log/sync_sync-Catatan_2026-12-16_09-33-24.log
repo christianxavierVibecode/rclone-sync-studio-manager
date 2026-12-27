@@ -1,0 +1,34 @@
+2026/12/16 09:33:26 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/16 09:33:26 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/16 09:33:26 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/16 09:33:26 INFO  : Building Path1 and Path2 listings
+2026/12/16 09:33:30 INFO  : Path1 checking for diffs
+2026/12/16 09:33:30 INFO  : - Path1             File changed: size (larger), time (newer)   - Dokumentasi/2. codespace VPS Setup Commands.txt
+2026/12/16 09:33:30 INFO  : Path1:    1 changes:    0 new,    1 modified,    0 deleted
+2026/12/16 09:33:30 INFO  : (Modified:    1 newer,    0 older,    1 larger,    0 smaller)
+2026/12/16 09:33:30 INFO  : Path2 checking for diffs
+2026/12/16 09:33:30 INFO  : Applying changes
+2026/12/16 09:33:30 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/Dokumentasi/2. codespace VPS Setup Commands.txt
+2026/12/16 09:33:30 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/16 09:33:33 INFO  : Dokumentasi/2. codespace VPS Setup Commands.txt: Copied (replaced existing)
+2026/12/16 09:33:34 INFO  : Dokumentasi: Set directory modification time (using SetModTime)
+2026/12/16 09:33:34 INFO  : Updating listings
+2026/12/16 09:33:34 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-vibecode{OgfZc}:PersonalFiles/sync-CATATAN/"
+2026/12/16 09:33:34 INFO  : Bisync successful
+2026/12/16 09:33:34 INFO  : 
+Transferred:   	        625 B / 625 B, 100%, 312 B/s, ETA 0s
+Checks:               553 / 553, 100%, Listed 792
+Transferred:            1 / 1, 100%
+Elapsed time:         7.9s
+

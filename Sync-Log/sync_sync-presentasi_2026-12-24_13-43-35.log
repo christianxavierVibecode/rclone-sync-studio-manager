@@ -1,0 +1,250 @@
+2026/12/24 13:43:37 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/24 13:43:37 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/24 13:43:37 INFO  : Synching Path1 "C:\Users\Administrator\Documents\FILE PRESENTASI\" with Path2 "GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/"
+2026/12/24 13:43:37 INFO  : Building Path1 and Path2 listings
+2026/12/24 13:43:38 INFO  : Path1 checking for diffs
+2026/12/24 13:43:38 INFO  : - Path1             File was deleted                            - MOTIVASI - Ready For Luck/DUA ORANG HEBAT.docx
+2026/12/24 13:43:38 INFO  : - Path1             File was deleted                            - MOTIVASI - Ready For Luck/READY FOR LUCK.pptx
+2026/12/24 13:43:38 INFO  : - Path1             File was deleted                            - Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/Brainstorming_Design_Presentasi_Motivasi_Siswa_PKL.md
+2026/12/24 13:43:38 INFO  : - Path1             File was deleted                            - Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File was deleted                            - Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pptx
+2026/12/24 13:43:38 INFO  : - Path1             File was deleted                            - Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/TUGAS DESIGN YOUR FUTURE.docx
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - GIT, GITHUB, DAN DEPLOYMENT/Breakdown_Materi_Study_Club_Meet_3.docx
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - GIT, GITHUB, DAN DEPLOYMENT/XAVIER - Cheat Sheet Git A4.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - GIT, GITHUB, DAN DEPLOYMENT/XAVIER - Study Club IK Meet 3 - Git dan Deployment.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/DESIGN.md
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/assets/9 karakteristik utama kualitas produk perangkat lunak berdasarkan ISO_IEC 25010_2023.webp
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/COMMIT_EDITMSG
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/HEAD
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/config
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/description
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/applypatch-msg.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/commit-msg.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/fsmonitor-watchman.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/post-update.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-applypatch.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-commit.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-merge-commit.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-push.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-rebase.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-receive.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/prepare-commit-msg.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/push-to-checkout.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/sendemail-validate.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/hooks/update.sample
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/index
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/info/exclude
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/logs/HEAD
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/logs/refs/heads/master
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/objects/4d/e46688fa52e8e64bb0b561a4538a4f998ef8df
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/objects/6d/92436b6a8bcb8373471192719979e0529e6f17
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/objects/7e/9ec4e7ce266be200f6a917a8985c608f9f8e50
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/objects/90/e6c91db3f6b7e614e3bda956606bfb9f037ced
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/objects/b3/39b79b46d2bc5dac156e122dbe3fa34adaec20
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/objects/cb/f4999305235266316a8a4b68811aba26d77b70
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/objects/d0/fa2c639cd1d599f63f4c0c91914858abcc881c
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/objects/fe/0aa6ba711519b6f4208f0a4c8a0f2e00e40938
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/objects/fe/e051bbcf5b02415d33fb4c17696b59c1a94c62
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/.git/refs/heads/master
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/Week 08 Web Application Security dan OWASP Top 10.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/Week-08-Web-Application-Security-OWASP-Top-10.md
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/materi/design.md
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/sandbox/Slide-Perkenalan-Xavier-Christian-Rihi.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/sandbox/Slide_02_Apa_itu_Cyber_Security.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/sandbox/Slide_Session_Rak_di_Server.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/sandbox/Week 08 Web Application Security dan OWASP Top 10.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/.temp/sandbox/Week-08-Web-Application-Security-OWASP-Top-10.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/DVWA.zip
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/Laporan_Vulnerability_VUL-001.docx
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/Week 08 Web Application Security dan OWASP Top 10.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/iniGambar.php
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/jebakan.html
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - INTRODUCE TO SECURITY/links.txt
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - Ready For Luck x Self Leadership/SMK PKL/DUA ORANG HEBAT.docx
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/Brainstorming_Design_Presentasi_Motivasi_Siswa_PKL.md
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pdf
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pptx
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/TUGAS DESIGN YOUR FUTURE.docx
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - Ready For Luck x Self Leadership/SMK PKL/READY FOR LUCK.pptx
+2026/12/24 13:43:38 INFO  : - Path1             File is new                                 - Ready For Luck x Self Leadership/Xavier - Ready For Luck x Self Leadership.pptx
+2026/12/24 13:43:38 INFO  : Path1:   64 changes:   58 new,    0 modified,    6 deleted
+2026/12/24 13:43:38 INFO  : Path2 checking for diffs
+2026/12/24 13:43:38 INFO  : Applying changes
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/GIT, GITHUB, DAN DEPLOYMENT/Breakdown_Materi_Study_Club_Meet_3.docx
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/GIT, GITHUB, DAN DEPLOYMENT/XAVIER - Cheat Sheet Git A4.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/GIT, GITHUB, DAN DEPLOYMENT/XAVIER - Study Club IK Meet 3 - Git dan Deployment.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/DESIGN.md
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/assets/9 karakteristik utama kualitas produk perangkat lunak berdasarkan ISO_IEC 25010_2023.webp
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/COMMIT_EDITMSG
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/HEAD
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/config
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/description
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/applypatch-msg.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/commit-msg.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/fsmonitor-watchman.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/post-update.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-applypatch.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-commit.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-merge-commit.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-push.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-rebase.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-receive.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/prepare-commit-msg.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/push-to-checkout.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/sendemail-validate.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/hooks/update.sample
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/index
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/info/exclude
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/logs/HEAD
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/logs/refs/heads/master
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/objects/4d/e46688fa52e8e64bb0b561a4538a4f998ef8df
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/objects/6d/92436b6a8bcb8373471192719979e0529e6f17
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/objects/7e/9ec4e7ce266be200f6a917a8985c608f9f8e50
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/objects/90/e6c91db3f6b7e614e3bda956606bfb9f037ced
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/objects/b3/39b79b46d2bc5dac156e122dbe3fa34adaec20
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/objects/cb/f4999305235266316a8a4b68811aba26d77b70
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/objects/d0/fa2c639cd1d599f63f4c0c91914858abcc881c
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/objects/fe/0aa6ba711519b6f4208f0a4c8a0f2e00e40938
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/objects/fe/e051bbcf5b02415d33fb4c17696b59c1a94c62
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/.git/refs/heads/master
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/Week 08 Web Application Security dan OWASP Top 10.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/Week-08-Web-Application-Security-OWASP-Top-10.md
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/materi/design.md
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/sandbox/Slide-Perkenalan-Xavier-Christian-Rihi.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/sandbox/Slide_02_Apa_itu_Cyber_Security.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/sandbox/Slide_Session_Rak_di_Server.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/sandbox/Week 08 Web Application Security dan OWASP Top 10.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/.temp/sandbox/Week-08-Web-Application-Security-OWASP-Top-10.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/DVWA.zip
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/Laporan_Vulnerability_VUL-001.docx
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/Week 08 Web Application Security dan OWASP Top 10.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/iniGambar.php
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/jebakan.html
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/INTRODUCE TO SECURITY/links.txt
+2026/12/24 13:43:38 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/MOTIVASI - Ready For Luck/DUA ORANG HEBAT.docx
+2026/12/24 13:43:38 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/MOTIVASI - Ready For Luck/READY FOR LUCK.pptx
+2026/12/24 13:43:38 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/Brainstorming_Design_Presentasi_Motivasi_Siswa_PKL.md
+2026/12/24 13:43:38 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pdf
+2026/12/24 13:43:38 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pptx
+2026/12/24 13:43:38 INFO  : - Path2             Queue delete                                - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/TUGAS DESIGN YOUR FUTURE.docx
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Ready For Luck x Self Leadership/SMK PKL/DUA ORANG HEBAT.docx
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/Brainstorming_Design_Presentasi_Motivasi_Siswa_PKL.md
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pdf
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pptx
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/TUGAS DESIGN YOUR FUTURE.docx
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Ready For Luck x Self Leadership/SMK PKL/READY FOR LUCK.pptx
+2026/12/24 13:43:38 INFO  : - Path1             Queue copy to Path2                         - GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/Ready For Luck x Self Leadership/Xavier - Ready For Luck x Self Leadership.pptx
+2026/12/24 13:43:38 INFO  : - Path1             Do queued copies to                         - Path2
+2026/12/24 13:43:45 INFO  : Ready For Luck x Self Leadership/Xavier - Ready For Luck x Self Leadership.pptx: Copied (new)
+2026/12/24 13:43:49 INFO  : GIT, GITHUB, DAN DEPLOYMENT/Breakdown_Materi_Study_Club_Meet_3.docx: Copied (new)
+2026/12/24 13:43:49 INFO  : GIT, GITHUB, DAN DEPLOYMENT/XAVIER - Cheat Sheet Git A4.pdf: Copied (new)
+2026/12/24 13:43:49 INFO  : GIT, GITHUB, DAN DEPLOYMENT/XAVIER - Study Club IK Meet 3 - Git dan Deployment.pdf: Copied (new)
+2026/12/24 13:43:50 INFO  : INTRODUCE TO SECURITY/DVWA.zip: Copied (new)
+2026/12/24 13:43:50 INFO  : INTRODUCE TO SECURITY/Laporan_Vulnerability_VUL-001.docx: Copied (new)
+2026/12/24 13:43:51 INFO  : INTRODUCE TO SECURITY/links.txt: Copied (new)
+2026/12/24 13:43:51 INFO  : Ready For Luck x Self Leadership/SMK PKL/DUA ORANG HEBAT.docx: Copied (new)
+2026/12/24 13:43:51 INFO  : INTRODUCE TO SECURITY/iniGambar.php: Copied (new)
+2026/12/24 13:43:51 INFO  : INTRODUCE TO SECURITY/jebakan.html: Copied (new)
+2026/12/24 13:43:51 INFO  : Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/Brainstorming_Design_Presentasi_Motivasi_Siswa_PKL.md: Copied (new)
+2026/12/24 13:43:52 INFO  : Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pdf: Copied (new)
+2026/12/24 13:43:53 INFO  : Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/TUGAS DESIGN YOUR FUTURE.docx: Copied (new)
+2026/12/24 13:43:54 INFO  : Ready For Luck x Self Leadership/SMK PKL/READY FOR LUCK.pptx: Copied (new)
+2026/12/24 13:43:56 INFO  : Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pptx: Copied (new)
+2026/12/24 13:43:57 INFO  : INTRODUCE TO SECURITY/.temp/DESIGN.md: Copied (new)
+2026/12/24 13:43:58 INFO  : INTRODUCE TO SECURITY/Week 08 Web Application Security dan OWASP Top 10.pdf: Copied (new)
+2026/12/24 13:43:59 INFO  : INTRODUCE TO SECURITY/.temp/sandbox/Slide-Perkenalan-Xavier-Christian-Rihi.pdf: Copied (new)
+2026/12/24 13:43:59 INFO  : INTRODUCE TO SECURITY/.temp/assets/9 karakteristik utama kualitas produk perangkat lunak berdasarkan ISO_IEC 25010_2023.webp: Copied (new)
+2026/12/24 13:43:59 INFO  : INTRODUCE TO SECURITY/.temp/sandbox/Slide_02_Apa_itu_Cyber_Security.pdf: Copied (new)
+2026/12/24 13:44:00 INFO  : INTRODUCE TO SECURITY/.temp/materi/Week 08 Web Application Security dan OWASP Top 10.pdf: Copied (new)
+2026/12/24 13:44:01 INFO  : INTRODUCE TO SECURITY/.temp/materi/Week-08-Web-Application-Security-OWASP-Top-10.md: Copied (new)
+2026/12/24 13:44:01 INFO  : INTRODUCE TO SECURITY/.temp/sandbox/Week 08 Web Application Security dan OWASP Top 10.pdf: Copied (new)
+2026/12/24 13:44:01 INFO  : INTRODUCE TO SECURITY/.temp/materi/design.md: Copied (new)
+2026/12/24 13:44:01 INFO  : INTRODUCE TO SECURITY/.temp/sandbox/Slide_Session_Rak_di_Server.pdf: Copied (new)
+2026/12/24 13:44:02 INFO  : INTRODUCE TO SECURITY/.temp/sandbox/Week-08-Web-Application-Security-OWASP-Top-10.pdf: Copied (new)
+2026/12/24 13:44:03 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/HEAD: Copied (new)
+2026/12/24 13:44:03 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/COMMIT_EDITMSG: Copied (new)
+2026/12/24 13:44:04 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/config: Copied (new)
+2026/12/24 13:44:04 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/description: Copied (new)
+2026/12/24 13:44:04 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/index: Copied (new)
+2026/12/24 13:44:05 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/info/exclude: Copied (new)
+2026/12/24 13:44:06 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/applypatch-msg.sample: Copied (new)
+2026/12/24 13:44:07 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/commit-msg.sample: Copied (new)
+2026/12/24 13:44:07 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-commit.sample: Copied (new)
+2026/12/24 13:44:07 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-applypatch.sample: Copied (new)
+2026/12/24 13:44:07 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/fsmonitor-watchman.sample: Copied (new)
+2026/12/24 13:44:07 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/post-update.sample: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-rebase.sample: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/logs/HEAD: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-push.sample: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-merge-commit.sample: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/refs/heads/master: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/sendemail-validate.sample: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/pre-receive.sample: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/update.sample: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/push-to-checkout.sample: Copied (new)
+2026/12/24 13:44:10 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks/prepare-commit-msg.sample: Copied (new)
+2026/12/24 13:44:14 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/logs/refs/heads/master: Copied (new)
+2026/12/24 13:44:15 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/6d/92436b6a8bcb8373471192719979e0529e6f17: Copied (new)
+2026/12/24 13:44:16 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/cb/f4999305235266316a8a4b68811aba26d77b70: Copied (new)
+2026/12/24 13:44:18 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/d0/fa2c639cd1d599f63f4c0c91914858abcc881c: Copied (new)
+2026/12/24 13:44:19 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/b3/39b79b46d2bc5dac156e122dbe3fa34adaec20: Copied (new)
+2026/12/24 13:44:20 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/4d/e46688fa52e8e64bb0b561a4538a4f998ef8df: Copied (new)
+2026/12/24 13:44:21 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/fe/e051bbcf5b02415d33fb4c17696b59c1a94c62: Copied (new)
+2026/12/24 13:44:21 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/fe/0aa6ba711519b6f4208f0a4c8a0f2e00e40938: Copied (new)
+2026/12/24 13:44:22 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/90/e6c91db3f6b7e614e3bda956606bfb9f037ced: Copied (new)
+2026/12/24 13:44:23 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/7e/9ec4e7ce266be200f6a917a8985c608f9f8e50: Copied (new)
+2026/12/24 13:44:23 INFO  : MOTIVASI - Ready For Luck/READY FOR LUCK.pptx: Deleted
+2026/12/24 13:44:23 INFO  : Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/TUGAS DESIGN YOUR FUTURE.docx: Deleted
+2026/12/24 13:44:23 INFO  : Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pptx: Deleted
+2026/12/24 13:44:23 INFO  : MOTIVASI - Ready For Luck/DUA ORANG HEBAT.docx: Deleted
+2026/12/24 13:44:23 INFO  : Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/READY FOR LUCK.pdf: Deleted
+2026/12/24 13:44:23 INFO  : Presentasi Motivasi Keberuntungan x Tingkat Pemahaman/Brainstorming_Design_Presentasi_Motivasi_Siswa_PKL.md: Deleted
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/logs/refs/heads: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/cb: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/4d: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/6d: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/refs/heads: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/d0: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/b3: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/90: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/7e: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/logs/refs: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:24 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects/fe: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:25 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/logs: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:25 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/info: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:25 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/hooks: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:25 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/objects: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:25 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git/refs: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:25 INFO  : INTRODUCE TO SECURITY/.temp/materi/.git: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:26 INFO  : INTRODUCE TO SECURITY/.temp/assets: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:26 INFO  : INTRODUCE TO SECURITY/.temp/materi: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:26 INFO  : Ready For Luck x Self Leadership/SMK PKL/Presentasi Motivasi Keberuntungan x Tingkat Pemahaman: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:26 INFO  : INTRODUCE TO SECURITY/.temp/sandbox: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:27 INFO  : Ready For Luck x Self Leadership/SMK PKL: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:27 INFO  : INTRODUCE TO SECURITY/.temp: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:27 INFO  : GIT, GITHUB, DAN DEPLOYMENT: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:27 INFO  : Ready For Luck x Self Leadership: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:27 INFO  : INTRODUCE TO SECURITY: Set directory modification time (using DirSetModTime)
+2026/12/24 13:44:27 INFO  : Presentasi Motivasi Keberuntungan x Tingkat Pemahaman: Removing directory
+2026/12/24 13:44:28 INFO  : MOTIVASI - Ready For Luck: Removing directory
+2026/12/24 13:44:29 INFO  : Updating listings
+2026/12/24 13:44:29 INFO  : Validating listings for Path1 "C:\Users\Administrator\Documents\FILE PRESENTASI\" vs Path2 "GDrive-xavier-student{OgfZc}:UTDI/sync-File Presentasi/"
+2026/12/24 13:44:29 INFO  : Bisync successful
+2026/12/24 13:44:29 INFO  : 
+Transferred:   	   62.591 MiB / 62.591 MiB, 100%, 725.636 KiB/s, ETA 0s
+Checks:               154 / 154, 100%, Listed 327
+Deleted:                6 (files), 2 (dirs), 24.353 MiB (freed)
+Transferred:           58 / 58, 100%
+Elapsed time:        52.5s
+

@@ -1,0 +1,26 @@
+2026/11/16 11:55:32 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/11/16 11:55:32 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/11/16 11:55:32 INFO  : Synching Path1 "C:\Users\Administrator\Desktop\CATATAN\" with Path2 "GDrive-xavier-student:UTDI/CATATAN/"
+2026/11/16 11:55:32 INFO  : Building Path1 and Path2 listings
+2026/11/16 11:55:47 INFO  : Path1 checking for diffs
+2026/11/16 11:55:47 INFO  : Path2 checking for diffs
+2026/11/16 11:55:47 INFO  : No changes found
+2026/11/16 11:55:47 INFO  : Updating listings
+2026/11/16 11:55:47 INFO  : Validating listings for Path1 "C:\Users\Administrator\Desktop\CATATAN\" vs Path2 "GDrive-xavier-student:UTDI/CATATAN/"
+2026/11/16 11:55:47 INFO  : Bisync successful
+2026/11/16 11:55:47 INFO  : 
+Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
+Checks:               508 / 508, 100%, Listed 679
+Elapsed time:        15.1s
+

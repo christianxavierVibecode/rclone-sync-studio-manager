@@ -1,0 +1,89 @@
+2026/12/04 20:12:43 INFO  : Setting --ignore-listing-checksum as neither --checksum nor --compare checksum are set.
+2026/12/04 20:12:43 INFO  : Bisyncing with Comparison Settings: 
+{
+	"Modtime": true,
+	"Size": true,
+	"Checksum": false,
+	"HashType1": 0,
+	"HashType2": 0,
+	"NoSlowHash": false,
+	"SlowHashSyncOnly": false,
+	"SlowHashDetected": true,
+	"DownloadHash": false
+}
+2026/12/04 20:12:43 INFO  : Synching Path1 "C:\Users\Administrator\Music\" with Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/04 20:12:43 INFO  : Building Path1 and Path2 listings
+2026/12/04 20:12:44 INFO  : Path1 checking for diffs
+2026/12/04 20:12:44 INFO  : Path2 checking for diffs
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - .thumbnails/.database_uuid
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - .thumbnails/.nomedia
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - Aura/Legend Struct – Gozaka ｜ Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - English Mix/guilty as sin x about you ｜｜ taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - Indonesia Mix/01 - Satu Hari Lagi.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - Indonesia Mix/02 - Secukupnya.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - Indonesia Mix/03 - Rumah Ke Rumah.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - Indonesia Mix/04 - Rudi (Wawancara Liar) feat. Matter Mos.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - Indonesia Mix/05 - Kita Ke Sana.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - Indonesia Mix/06 - Evaluasi.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - Indonesia Mix/07 - Berdansalah.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - Indonesia Mix/08 - Cincin.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - remix/DJ ALIVE KREWELLA X FADED X MELODY CAMPURAN OLD BARAT SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [AYH3Q6Eu470] - Salin.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - remix/DJ BARAT TERBARU LET ME LOVE YOU X MELODY MENGKANE FULL SONG STYLE TANTE V2 ｜ KHARIS SOPAN [b6RkQdhb7kU].mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 ｜ KHARIS SOPAN [Edjm3Jj16WA].webm
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - remix/DJ NEVADA X MELODY KANE X MASHUP SUKA PADAKU CAMPURAN BARAT STYLE TANTE V2 ｜ KHARIS SOPAN.mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - remix/DJ SEPI TANPA KO VOC Elga Natasya & Kkz D Blg FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [jstYuQ0K_2E].mp3
+2026/12/04 20:12:44 INFO  : - Path2             File is new                                 - remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [rcNArx0eCjI].webm
+2026/12/04 20:12:44 INFO  : Path2:   18 changes:   18 new,    0 modified,    0 deleted
+2026/12/04 20:12:44 INFO  : Applying changes
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\.thumbnails/.database_uuid
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\.thumbnails/.nomedia
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Aura/Legend Struct – Gozaka ｜ Space Edit (Official Music Video) [tLyoHbnWXJU].mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\English Mix/guilty as sin x about you ｜｜ taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Indonesia Mix/01 - Satu Hari Lagi.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Indonesia Mix/02 - Secukupnya.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Indonesia Mix/03 - Rumah Ke Rumah.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Indonesia Mix/04 - Rudi (Wawancara Liar) feat. Matter Mos.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Indonesia Mix/05 - Kita Ke Sana.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Indonesia Mix/06 - Evaluasi.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Indonesia Mix/07 - Berdansalah.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\Indonesia Mix/08 - Cincin.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\remix/DJ ALIVE KREWELLA X FADED X MELODY CAMPURAN OLD BARAT SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [AYH3Q6Eu470] - Salin.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\remix/DJ BARAT TERBARU LET ME LOVE YOU X MELODY MENGKANE FULL SONG STYLE TANTE V2 ｜ KHARIS SOPAN [b6RkQdhb7kU].mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 ｜ KHARIS SOPAN [Edjm3Jj16WA].webm
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\remix/DJ NEVADA X MELODY KANE X MASHUP SUKA PADAKU CAMPURAN BARAT STYLE TANTE V2 ｜ KHARIS SOPAN.mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\remix/DJ SEPI TANPA KO VOC Elga Natasya & Kkz D Blg FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [jstYuQ0K_2E].mp3
+2026/12/04 20:12:44 INFO  : - Path2             Queue copy to Path1                         - C:\Users\Administrator\Music\remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [rcNArx0eCjI].webm
+2026/12/04 20:12:44 INFO  : - Path2             Do queued copies to                         - Path1
+2026/12/04 20:12:46 INFO  : Indonesia Mix: Set directory modification time (using SetModTime)
+2026/12/04 20:12:46 INFO  : .thumbnails/.nomedia: Copied (new)
+2026/12/04 20:12:47 INFO  : .thumbnails/.database_uuid: Copied (new)
+2026/12/04 20:12:51 INFO  : Aura/Legend Struct – Gozaka ｜ Space Edit (Official Music Video) [tLyoHbnWXJU].mp3: Copied (new)
+2026/12/04 20:12:54 INFO  : remix/DJ TIMBUL RASA - Vel Bass, LanzLx, Elga Natasya FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [rcNArx0eCjI].webm: Copied (new)
+2026/12/04 20:12:56 INFO  : remix/DJ KASIH ARAHAN - LIKIN BREAT FULL SONG SLOW BASS STYLE TANTE V2 VIRAL 2026 ｜ KHARIS SOPAN [Edjm3Jj16WA].webm: Copied (new)
+2026/12/04 20:12:56 INFO  : Indonesia Mix/07 - Berdansalah.mp3: Copied (new)
+2026/12/04 20:13:00 INFO  : Indonesia Mix/03 - Rumah Ke Rumah.mp3: Copied (new)
+2026/12/04 20:13:00 INFO  : Indonesia Mix/02 - Secukupnya.mp3: Copied (new)
+2026/12/04 20:13:02 INFO  : Indonesia Mix/06 - Evaluasi.mp3: Copied (new)
+2026/12/04 20:13:02 INFO  : Indonesia Mix/04 - Rudi (Wawancara Liar) feat. Matter Mos.mp3: Copied (new)
+2026/12/04 20:13:02 INFO  : remix/DJ SEPI TANPA KO VOC Elga Natasya & Kkz D Blg FULL SONG SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [jstYuQ0K_2E].mp3: Copied (new)
+2026/12/04 20:13:02 INFO  : Indonesia Mix/08 - Cincin.mp3: Copied (new)
+2026/12/04 20:13:03 INFO  : Indonesia Mix/05 - Kita Ke Sana.mp3: Copied (new)
+2026/12/04 20:13:03 INFO  : Indonesia Mix/01 - Satu Hari Lagi.mp3: Copied (new)
+2026/12/04 20:13:03 INFO  : English Mix/guilty as sin x about you ｜｜ taylor swift & the 1975 (transition) [cHSSAwUnPbI].webm: Copied (new)
+2026/12/04 20:13:05 INFO  : remix/DJ NEVADA X MELODY KANE X MASHUP SUKA PADAKU CAMPURAN BARAT STYLE TANTE V2 ｜ KHARIS SOPAN.mp3: Copied (new)
+2026/12/04 20:13:05 INFO  : remix/DJ ALIVE KREWELLA X FADED X MELODY CAMPURAN OLD BARAT SLOW BASS STYLE TANTE V2 ｜ KHARIS SOPAN [AYH3Q6Eu470] - Salin.mp3: Copied (new)
+2026/12/04 20:13:06 INFO  : remix/DJ BARAT TERBARU LET ME LOVE YOU X MELODY MENGKANE FULL SONG STYLE TANTE V2 ｜ KHARIS SOPAN [b6RkQdhb7kU].mp3: Copied (new)
+2026/12/04 20:13:06 INFO  : .thumbnails: Set directory modification time (using DirSetModTime)
+2026/12/04 20:13:06 INFO  : remix: Set directory modification time (using SetModTime)
+2026/12/04 20:13:06 INFO  : Aura: Set directory modification time (using SetModTime)
+2026/12/04 20:13:06 INFO  : English Mix: Set directory modification time (using SetModTime)
+2026/12/04 20:13:06 INFO  : Indonesia Mix: Set directory modification time (using SetModTime)
+2026/12/04 20:13:06 INFO  : Updating listings
+2026/12/04 20:13:06 INFO  : Validating listings for Path1 "C:\Users\Administrator\Music\" vs Path2 "GDrive-xavier-student{OgfZc}:SHARED FILES/sync-musicMaster/"
+2026/12/04 20:13:06 INFO  : Bisync successful
+2026/12/04 20:13:06 INFO  : 
+Transferred:   	   95.727 MiB / 95.727 MiB, 100%, 4.728 MiB/s, ETA 0s
+Checks:               928 / 928, 100%, Listed 1089
+Transferred:           18 / 18, 100%
+Elapsed time:        23.0s
+
