@@ -272,4 +272,14 @@ Keep in mind:
 
 ## 📄 9. License & Author
 
+### License
+
+This project is licensed under the [MIT License](LICENSE).
+
+### Author
+
+**Christian Xavier**
+
+- GitHub: [@christianxavierVibecode](https://github.com/christianxavierVibecode)
+
 <!-- TODO: Add the repository license and author/project links when they are confirmed. -->
