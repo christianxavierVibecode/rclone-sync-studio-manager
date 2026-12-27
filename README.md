@@ -124,11 +124,9 @@ No third-party Python dependencies are required.
 Clone or download this repository, then open a terminal in the project directory.
 
 ```sh
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/christianxavierVibecode/rclone-sync-studio-manager.git
 cd rclone-sync-studio-python
 ```
-
-> Replace `<YOUR_REPOSITORY_URL>` with the repository URL after publishing the project.
 
 ### Run on Windows
 
